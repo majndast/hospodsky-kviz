@@ -40,7 +40,7 @@ AKT_DIR = WEB / "aktuality"
 BANKA = WEB / "otazky.json"
 PRAHA = ZoneInfo("Europe/Prague")
 DRZET_DNI = 21
-MODEL = "claude-opus-5-5"
+MODEL = os.environ.get("KVIZ_MODEL", "claude-sonnet-5-5")  # levnější než Opus, na kvízové otázky stačí
 SOUBEH = int(os.environ.get("SOUBEH", "6"))  # kolik dávek posílat Claudovi najednou
 POCET_AKTUALIT = 15  # v kvízu se z nich náhodně vybere 5
 
