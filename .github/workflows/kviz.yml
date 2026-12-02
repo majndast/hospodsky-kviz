@@ -8,13 +8,13 @@ on:
       prikaz:
         description: "Co spustit"
         type: choice
-        options: [auto, aktuality, archiv, temata, banka]
+        options: [auto, aktuality, archiv, generuj, temata, banka]
         default: auto
       tyden:
         description: "Týden pro aktuality (např. 2026-W48), prázdné = minulý"
         required: false
       pocet:
-        description: "Kolik nových otázek (archiv: celkem, banka: na kategorii)"
+        description: "Kolik semínek zpracovat (archiv/generuj) nebo otázek na kategorii (banka)"
         default: "60"
 
 concurrency:
@@ -27,7 +27,7 @@ permissions:
 jobs:
   kviz:
     runs-on: ubuntu-latest
-    timeout-minutes: 150
+    timeout-minutes: 340
     env:
       ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
       PRIKAZ: ${{ inputs.prikaz || 'auto' }}
@@ -49,6 +49,7 @@ jobs:
             auto)      python kviz/stahni.py --auto ;;
             aktuality) python kviz/stahni.py sber && python kviz/stahni.py aktuality ${TYDEN:+--tyden "$TYDEN"} ;;
             banka)     python kviz/stahni.py banka --pocet "$POCET" ;;
+            generuj)   python kviz/stahni.py archiv --pocet "$POCET" ;;
             temata)    python kviz/stahni.py temata && python kviz/analyza.py ;;
           esac
 
@@ -78,6 +79,7 @@ jobs:
           python kviz/stahni.py archiv --pocet "$POCET"
 
       - name: Uložit
+        if: always()
         run: |
           git config user.name "kviz-bot"
           git config user.email "kviz-bot@users.noreply.github.com"

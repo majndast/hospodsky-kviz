@@ -28,6 +28,7 @@ import sys
 import unicodedata
 import urllib.request
 import xml.etree.ElementTree as ET
+from concurrent.futures import ThreadPoolExecutor, as_completed
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
@@ -40,6 +41,7 @@ BANKA = WEB / "otazky.json"
 PRAHA = ZoneInfo("Europe/Prague")
 DRZET_DNI = 21
 MODEL = "claude-opus-5-5"
+SOUBEH = int(os.environ.get("SOUBEH", "6"))  # kolik dávek posílat Claudovi najednou
 POCET_AKTUALIT = 15  # v kvízu se z nich náhodně vybere 5
 
 KATEGORIE = {
@@ -491,7 +493,8 @@ def otazky_z_archivu(pocet: int, davka: int = 30):
     banka = nacti_json(BANKA, {"verze": 1, "otazky": []})
     existujici = {o["q"] for o in banka["otazky"]}
     pridano = 0
-    for i in range(0, len(fronta), davka):
+
+    def zpracuj(i):
         cast = fronta[i:i + davka]
         radky = [f"[{j}] začátek: „{x['q']}“ | správná odpověď: {x['a']} | znalo {x.get('uspesnost') or '?'} % týmů"
                  for j, x in enumerate(cast)]
@@ -503,28 +506,36 @@ def otazky_z_archivu(pocet: int, davka: int = 30):
             "(např. jen „A“, slovo z přesmyčky, poznávačka obrázku), položku vynech. Používej jen fakta, kterými "
             "si jsi jistý. V poli „zprava“ uveď číslo položky v hranatých závorkách.\n\n" + "\n".join(radky)
         )
-        try:
-            nove = zavolej_clauda(STYL, prompt)
-        except Exception as e:
-            log(f"  ! dávka {i // davka + 1}: {e}")
-            continue
-        for o in nove:
-            j = o.pop("zprava", -1)
-            uprav_moznosti(o)
-            if o["q"] in existujici or o.get("kat") not in KATEGORIE or o["kat"] == "aktuality":
+        return cast, zavolej_clauda(STYL, prompt)
+
+    davky = list(range(0, len(fronta), davka))
+    log(f"Semínek k zpracování: {len(fronta)} v {len(davky)} dávkách, souběžně {SOUBEH}.")
+    with ThreadPoolExecutor(max_workers=SOUBEH) as ex:
+        budouci = {ex.submit(zpracuj, i): i for i in davky}
+        for hotovo, f in enumerate(as_completed(budouci), 1):
+            try:
+                cast, nove = f.result()
+            except Exception as e:
+                log(f"  ! dávka {budouci[f] // davka + 1}: {e}")
                 continue
-            if 0 <= j < len(cast):
-                x = cast[j]
-                if x.get("uspesnost") is not None:
-                    o["uspesnost"] = x["uspesnost"]
-                o["puvod"] = f"HK {x['datum']}"
-            o.update(id=o["kat"][:3] + "-" + hashlib.sha1(o["q"].encode()).hexdigest()[:8], zdroj="archiv")
-            banka["otazky"].append(o)
-            existujici.add(o["q"])
-            pridano += 1
-        pouzita.update(f"{x['tyden']}-{x['c']}" for x in cast)
-        uloz_json(POUZITA, sorted(pouzita), indent=0)
-        uloz_json(BANKA, banka, indent=0)
+            for o in nove:
+                j = o.pop("zprava", -1)
+                uprav_moznosti(o)
+                if o["q"] in existujici or o.get("kat") not in KATEGORIE or o["kat"] == "aktuality":
+                    continue
+                if 0 <= j < len(cast):
+                    x = cast[j]
+                    if x.get("uspesnost") is not None:
+                        o["uspesnost"] = x["uspesnost"]
+                    o["puvod"] = f"HK {x['datum']}"
+                o.update(id=o["kat"][:3] + "-" + hashlib.sha1(o["q"].encode()).hexdigest()[:8], zdroj="archiv")
+                banka["otazky"].append(o)
+                existujici.add(o["q"])
+                pridano += 1
+            pouzita.update(f"{x['tyden']}-{x['c']}" for x in cast)
+            uloz_json(POUZITA, sorted(pouzita), indent=0)
+            uloz_json(BANKA, banka, indent=0)
+            log(f"  dávka {hotovo}/{len(davky)} hotová, celkem přidáno {pridano}")
     log(f"Z archivu přidáno {pridano} otázek.")
 
 
@@ -555,24 +566,29 @@ def zarad_archiv(davka: int = 120, max_davek: int = 1000):
         "zarazeni": {"type": "array", "items": {"type": "object", "additionalProperties": False, "required": ["i", "kat"],
                                                "properties": {"i": {"type": "integer"}, "kat": {"type": "string", "enum": kat}}}}}}
     popis = ", ".join(f"{k} = {KATEGORIE.get(k, 'nelze určit')}" for k in kat)
-    log(f"K zařazení {len(polozky)} otázek.")
-    for n, i in enumerate(range(0, len(polozky), davka)):
-        if n >= max_davek:
-            break
+    log(f"K zařazení {len(polozky)} otázek, souběžně {SOUBEH}.")
+
+    def zpracuj(i):
         cast = polozky[i:i + davka]
         prompt = ("Zařaď otázky z Hospodského kvízu do témat. Máš jen začátek znění (~30 znaků) a správnou odpověď. "
                   f"Témata: {popis}. Použij „mix“ jen tehdy, když opravdu nejde odhadnout.\n\n" +
                   "\n".join(f"[{j}] {q} → {a or '?'}" for j, (_, q, a) in enumerate(cast)))
-        try:
-            vys = zavolej_clauda("Jsi pečlivý redaktor kvízových otázek.", prompt, schema, "zarazeni")
-        except Exception as e:
-            log(f"  ! dávka {n + 1}: {e}")
-            continue
-        for z in vys:
-            if 0 <= z["i"] < len(cast):
-                temata[cast[z["i"]][0]] = z["kat"]
-        uloz_json(TEMATA, temata, indent=0)
-        log(f"  dávka {n + 1}: zařazeno {len(temata)}")
+        return cast, zavolej_clauda("Jsi pečlivý redaktor kvízových otázek.", prompt, schema, "zarazeni")
+
+    davky = list(range(0, len(polozky), davka))[:max_davek]
+    with ThreadPoolExecutor(max_workers=SOUBEH) as ex:
+        budouci = {ex.submit(zpracuj, i): i for i in davky}
+        for hotovo, f in enumerate(as_completed(budouci), 1):
+            try:
+                cast, vys = f.result()
+            except Exception as e:
+                log(f"  ! dávka {budouci[f] // davka + 1}: {e}")
+                continue
+            for z in vys:
+                if 0 <= z["i"] < len(cast):
+                    temata[cast[z["i"]][0]] = z["kat"]
+            uloz_json(TEMATA, temata, indent=0)
+            log(f"  dávka {hotovo}/{len(davky)}: zařazeno {len(temata)}")
 
 
 # ---------------------------------------------------------------- CLI
