@@ -1,0 +1,6 @@
+__pycache__/
+.DS_Store
+.vercel
+node_modules/
+kviz/data/archiv/*.log
+kviz/data/archiv/log_*.txt

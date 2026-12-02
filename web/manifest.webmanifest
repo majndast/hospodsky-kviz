@@ -1,0 +1,10 @@
+{
+  "name": "Trénink hospodského kvízu",
+  "short_name": "Kvíz",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f5f2ec",
+  "theme_color": "#b9441b",
+  "lang": "cs",
+  "icons": [{ "src": "/ikona.svg", "sizes": "any", "type": "image/svg+xml" }]
+}

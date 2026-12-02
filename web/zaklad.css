@@ -1,0 +1,66 @@
+/* Trénink hospodského kvízu – písma, barevné tokeny (světlý i tmavý režim) a základ. */
+
+@font-face { font-family: "Bricolage Grotesque"; font-style: normal; font-weight: 500 800; font-display: swap;
+  src: url(/fonts/bricolage-latin-ext.woff2) format("woff2");
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+@font-face { font-family: "Bricolage Grotesque"; font-style: normal; font-weight: 500 800; font-display: swap;
+  src: url(/fonts/bricolage-latin.woff2) format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: "Instrument Sans"; font-style: normal; font-weight: 400 600; font-display: swap;
+  src: url(/fonts/instrument-latin-ext.woff2) format("woff2");
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+@font-face { font-family: "Instrument Sans"; font-style: normal; font-weight: 400 600; font-display: swap;
+  src: url(/fonts/instrument-latin.woff2) format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+/* záložní písmo s upravenou velikostí, ať text při načtení neposkočí */
+@font-face { font-family: "Instrument fallback"; src: local("Helvetica Neue"), local("Arial"); size-adjust: 97%; }
+@font-face { font-family: "Bricolage fallback"; src: local("Avenir Next"), local("Arial"); size-adjust: 96%; }
+
+:root {
+  --bg: #f5f2ec;
+  --surface: #fffdf9;
+  --ink: #17150f;
+  --muted: #655f55;
+  --line: #e2dccf;
+  --chip: #ebe5da;
+  --accent: #b9441b;
+  --accent-fg: #fffaf5;
+  --good: #16794a;
+  --good-bg: #dcefe1;
+  --bad: #b0321d;
+  --bad-bg: #f6e0d8;
+  --warn: #a9740c;
+  --font-display: "Bricolage Grotesque", "Bricolage fallback", system-ui, sans-serif;
+  --font-body: "Instrument Sans", "Instrument fallback", system-ui, sans-serif;
+  --r: 6px;
+  --okraj: clamp(1rem, 4vw, 3.5rem);
+  --lista: 64px;
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #100f0d; --surface: #1a1815; --ink: #f1ece3; --muted: #a59e92; --line: #2b2824; --chip: #25221e;
+    --accent: #f07a48; --accent-fg: #170d07; --good: #5fd394; --good-bg: #14301f; --bad: #ff8a72; --bad-bg: #3b1c15; --warn: #e3b04b;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #100f0d; --surface: #1a1815; --ink: #f1ece3; --muted: #a59e92; --line: #2b2824; --chip: #25221e;
+  --accent: #f07a48; --accent-fg: #170d07; --good: #5fd394; --good-bg: #14301f; --bad: #ff8a72; --bad-bg: #3b1c15; --warn: #e3b04b;
+  color-scheme: dark;
+}
+
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+html { -webkit-text-size-adjust: 100%; scroll-padding-top: calc(var(--lista) + 16px); }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 17px/1.55 var(--font-body); min-height: 100vh; }
+img { max-width: 100%; display: block; }
+button, select, input { font: inherit; color: inherit; }
+a { color: inherit; text-underline-offset: .2em; text-decoration-thickness: 1px; }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 4px; }
+.num { font-variant-numeric: tabular-nums; }
+.tlumene { color: var(--muted); }
+.vnitr { max-width: 1440px; margin: 0 auto;
+         padding-left: max(var(--okraj), env(safe-area-inset-left, 0px)); padding-right: max(var(--okraj), env(safe-area-inset-right, 0px)); }
+h2 { font: 700 clamp(1.9rem, 4.2vw, 3.4rem)/1 var(--font-display); letter-spacing: -0.035em; margin: 0; text-wrap: balance; }
+h3 { font: 700 clamp(1.3rem, 2.2vw, 1.75rem)/1.1 var(--font-display); letter-spacing: -0.025em; margin: 0; text-wrap: balance; }

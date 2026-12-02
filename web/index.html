@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#f5f2ec" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#100f0d" media="(prefers-color-scheme: dark)">
+<title>Trénink hospodského kvízu</title>
+<meta name="description" content="Procvičování na Hospodský kvíz: aktuality z minulého týdne, otázky podle skutečných kvízů a rozbor 17 tisíc otázek.">
+<link rel="manifest" href="/manifest.webmanifest">
+<script>try { const m = localStorage.getItem("motiv"); if (m === "light" || m === "dark") document.documentElement.dataset.theme = m; } catch (e) {}</script>
+<link rel="preload" href="/fonts/bricolage-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/zaklad.css">
+<link rel="stylesheet" href="/kviz.css">
+<link rel="icon" href="/ikona.svg" type="image/svg+xml">
+</head>
+<body>
+<main class="kz vnitr" id="obsah">
+
+  <!-- ================================================= ÚVOD -->
+  <section id="uvod" class="kz-obrazovka">
+    <header class="kz-hlava">
+      <p class="kz-stitek">Trénink na hospodský kvíz</p>
+      <h1 class="kz-titul">Deset sad,<br><em>padesát otázek.</em></h1>
+      <p class="kz-perex">Jako v hospodě: první sada jsou <b>aktuality z minulého týdne</b>, pak devět témat po pěti otázkách.
+        Témata se losují podle toho, jak často padají ve skutečných kvízech a kde vám to nejde, a chyby se vrací, dokud je nezvládnete.</p>
+      <p class="kz-archiv-info kz-tlumene" id="archiv-info" hidden></p>
+    </header>
+
+    <div class="kz-start">
+      <button class="kz-btn kz-btn-hlavni" id="b-novy" type="button">Nový kvíz · 50 otázek</button>
+      <button class="kz-btn" id="b-aktuality" type="button">Jen aktuality</button>
+      <button class="kz-btn" id="b-chyby" type="button" hidden>Zopakovat chyby <span class="kz-pocet" id="pocet-chyb"></span></button>
+      <button class="kz-btn" id="b-tezke" type="button" hidden>Těžké otázky z archivu</button>
+    </div>
+
+    <div class="kz-nastaveni">
+      <label class="kz-volba">Čas na sadu
+        <select id="casovac">
+          <option value="0">bez limitu</option>
+          <option value="300">5 min (jako v hospodě)</option>
+          <option value="180">3 min</option>
+          <option value="90">90 s</option>
+        </select>
+      </label>
+      <label class="kz-volba">Týden aktualit
+        <select id="tyden"></select>
+      </label>
+    </div>
+
+    <section class="kz-blok">
+      <h2>Procvičit jedno téma</h2>
+      <p class="kz-tlumene" id="kategorie-pozn" hidden>U každého tématu je, jak často padá ve skutečném kvízu a kolik procent týmů na jeho otázky odpoví.</p>
+      <div class="kz-kategorie" id="kategorie"></div>
+    </section>
+
+    <section class="kz-blok" id="blok-stat" hidden>
+      <h2>Jak vám to jde</h2>
+      <div class="kz-odhad" id="odhad" hidden></div>
+      <dl class="kz-cisla" id="cisla"></dl>
+      <div class="kz-pruhy" id="pruhy"></div>
+      <button class="kz-odkaz" id="b-smazat" type="button">Smazat statistiky</button>
+    </section>
+
+    <section class="kz-blok" id="blok-archiv" hidden>
+      <header class="kz-radek"><h2>Co se ve skutečných kvízech ptají</h2><span class="kz-tlumene" id="archiv-obdobi"></span></header>
+      <p class="kz-tlumene">Rozbor veřejných výsledků Hospodského kvízu: kategorie, typy otázek a kolik procent týmů v republice znalo odpověď.</p>
+      <dl class="kz-cisla" id="archiv-cisla"></dl>
+      <h3 class="kz-mezititul">Kategorie: jak často padají a jak jsou těžké</h3>
+      <div class="kz-pruhy" id="archiv-kat"></div>
+      <h3 class="kz-mezititul">Typy otázek</h3>
+      <div class="kz-pruhy" id="archiv-typy"></div>
+      <label class="kz-volba kz-filtr">Témata v seznamech níže
+        <select id="archiv-tema"><option value="">všechna témata</option></select>
+      </label>
+      <h3 class="kz-mezititul">Úspěšnost podle pořadí otázky</h3>
+      <div class="kz-pozice" id="archiv-pozice" role="img"></div>
+      <details class="kz-rozbal" id="rozbal-evergreeny">
+        <summary><h3 class="kz-mezititul">Odpovědi, které se opakují <span class="kz-pocet" id="pocet-evergreenu"></span></h3></summary>
+        <p class="kz-tlumene">Stejná odpověď padla v různých týdnech. Vyplatí se je mít v malíčku.</p>
+        <input class="kz-hledat" id="hledat-evergreeny" type="search" placeholder="Hledat odpověď…" aria-label="Hledat v opakujících se odpovědích">
+        <ol class="kz-evergreeny" id="evergreeny"></ol>
+      </details>
+      <details class="kz-rozbal">
+        <summary><h3 class="kz-mezititul">Poslední skutečný kvíz</h3></summary>
+        <p class="kz-tlumene">Rozděleno na 10 témat jako v hospodě. Začátky otázek a správné odpovědi (celé znění web pořadatele nezveřejňuje).</p>
+        <ol class="kz-posledni" id="posledni-kviz"></ol>
+      </details>
+      <details class="kz-rozbal">
+        <summary><h3 class="kz-mezititul">Nejtěžší otázky archivu</h3></summary>
+        <ol class="kz-posledni" id="nejtezsi"></ol>
+      </details>
+    </section>
+
+    <section class="kz-blok" id="blok-zpravy" hidden>
+      <header class="kz-radek"><h2>Co se dělo minulý týden</h2><span class="kz-tlumene" id="zpravy-obdobi"></span></header>
+      <p class="kz-tlumene">Před kvízem si projeďte titulky – na tyhle věci se v aktualitách ptají.</p>
+      <ol class="kz-zpravy" id="zpravy"></ol>
+      <button class="kz-odkaz" id="b-vic-zprav" type="button">Zobrazit další</button>
+    </section>
+  </section>
+
+  <!-- ================================================= HRA -->
+  <section id="hra" class="kz-obrazovka" hidden>
+    <header class="kz-hra-hlava">
+      <div>
+        <p class="kz-stitek" id="sada-cislo"></p>
+        <h2 id="sada-tema"></h2>
+      </div>
+      <div class="kz-skore">
+        <span class="kz-cas num" id="cas" hidden></span>
+        <span class="num" id="skore"></span>
+      </div>
+    </header>
+    <div class="kz-postup" id="postup" aria-hidden="true"></div>
+    <p class="kz-pozn" id="sada-pozn" hidden></p>
+
+    <form id="arch" class="kz-arch" autocomplete="off">
+      <ol id="otazky"></ol>
+      <div class="kz-akce">
+        <button class="kz-btn kz-btn-hlavni" id="b-odevzdat" type="submit">Odevzdat sadu</button>
+        <button class="kz-btn kz-btn-hlavni" id="b-dalsi" type="button" hidden>Další sada</button>
+        <button class="kz-odkaz" id="b-konec" type="button">Ukončit kvíz</button>
+      </div>
+    </form>
+  </section>
+
+  <!-- ================================================= VÝSLEDEK -->
+  <section id="vysledek" class="kz-obrazovka" hidden>
+    <header class="kz-hlava">
+      <p class="kz-stitek">Konec kvízu</p>
+      <h1 class="kz-titul"><span class="num" id="v-body"></span> <em class="num" id="v-max"></em></h1>
+      <p class="kz-perex" id="v-komentar"></p>
+    </header>
+    <div class="kz-tabulka" id="v-sady"></div>
+    <div class="kz-start">
+      <button class="kz-btn kz-btn-hlavni" id="b-znovu" type="button">Další kvíz</button>
+      <button class="kz-btn" id="b-domu" type="button">Zpět na úvod</button>
+    </div>
+  </section>
+
+  <p class="kz-paticka kz-tlumene">Otázky: vlastní banka, tréninkové otázky z rozboru veřejných výsledků Hospodského kvízu a aktuality z titulků českých zpravodajských webů.
+    Neoficiální tréninková pomůcka, není spojená s pořadateli Hospodského kvízu.</p>
+</main>
+<script src="/kviz.js" defer></script>
+</body>
+</html>

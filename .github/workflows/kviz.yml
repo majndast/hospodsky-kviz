@@ -1,0 +1,87 @@
+name: Trénink hospodského kvízu
+
+on:
+  schedule:
+    - cron: "41 4,16 * * *"   # 2× denně sběr zpráv; v pondělí aktuality, v úterý archiv minulého kvízu
+  workflow_dispatch:
+    inputs:
+      prikaz:
+        description: "Co spustit"
+        type: choice
+        options: [auto, aktuality, archiv, temata, banka]
+        default: auto
+      tyden:
+        description: "Týden pro aktuality (např. 2026-W48), prázdné = minulý"
+        required: false
+      pocet:
+        description: "Kolik nových otázek (archiv: celkem, banka: na kategorii)"
+        default: "60"
+
+concurrency:
+  group: kviz
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  kviz:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    env:
+      ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+      PRIKAZ: ${{ inputs.prikaz || 'auto' }}
+      TYDEN: ${{ inputs.tyden }}
+      POCET: ${{ inputs.pocet || '60' }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Knihovna pro Claude (použije se jen s klíčem ANTHROPIC_API_KEY)
+        run: pip install --quiet anthropic
+
+      - name: Zprávy a aktuality
+        run: |
+          case "$PRIKAZ" in
+            auto)      python kviz/stahni.py --auto ;;
+            aktuality) python kviz/stahni.py sber && python kviz/stahni.py aktuality ${TYDEN:+--tyden "$TYDEN"} ;;
+            banka)     python kviz/stahni.py banka --pocet "$POCET" ;;
+            temata)    python kviz/stahni.py temata && python kviz/analyza.py ;;
+          esac
+
+      # Archiv skutečných kvízů: v úterý (nebo ručně) se stáhne poslední odehraný týden,
+      # přepočítá rozbor a z nových otázek se vygenerují tréninkové (s klíčem).
+      - name: Je čas na archiv?
+        id: archiv
+        run: |
+          if [ "$PRIKAZ" = "archiv" ] || { [ "$PRIKAZ" = "auto" ] && [ "$(TZ=Europe/Prague date +%u)" = "2" ] && [ "$(TZ=Europe/Prague date +%H)" -lt 12 ]; }; then
+            echo "ano=1" >> "$GITHUB_OUTPUT"
+          fi
+
+      - uses: actions/setup-node@v4
+        if: steps.archiv.outputs.ano
+        with:
+          node-version: "22"
+
+      - name: Archiv – stažení posledních kvízů
+        if: steps.archiv.outputs.ano
+        run: |
+          npm install --no-save --silent playwright@1.63.0
+          npx playwright install --with-deps chromium
+          node kviz/archiv/stahni_archiv.js profily --stran 1
+          node kviz/archiv/stahni_archiv.js otazky --max 3 --detail-od 2000-01-01
+          python kviz/stahni.py temata --davek 15
+          python kviz/analyza.py
+          python kviz/stahni.py archiv --pocet "$POCET"
+
+      - name: Uložit
+        run: |
+          git config user.name "kviz-bot"
+          git config user.email "kviz-bot@users.noreply.github.com"
+          git add kviz/data web
+          git diff --cached --quiet && exit 0
+          git commit -m "Kvíz: data $(date -u +%Y-%m-%dT%H:%MZ)"
+          for i in 1 2 3; do git pull --rebase --quiet && git push && break; sleep 5; done

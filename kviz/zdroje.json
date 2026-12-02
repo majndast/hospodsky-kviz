@@ -1,0 +1,15 @@
+{
+  "_popis": "RSS kanály, ze kterých se sbírají zprávy pro sadu Aktuality. Nefunkční kanál se jen přeskočí; přidat nebo ubrat můžeš libovolně.",
+  "kanaly": [
+    {"nazev": "iROZHLAS", "url": "https://www.irozhlas.cz/rss/irozhlas"},
+    {"nazev": "Novinky.cz", "url": "https://www.novinky.cz/rss"},
+    {"nazev": "Seznam Zprávy", "url": "https://www.seznamzpravy.cz/rss"},
+    {"nazev": "Aktuálně.cz", "url": "https://www.aktualne.cz/rss/"},
+    {"nazev": "iDNES Zprávy", "url": "https://servis.idnes.cz/rss.aspx?c=zpravodaj"},
+    {"nazev": "iDNES Sport", "url": "https://servis.idnes.cz/rss.aspx?c=sport"},
+    {"nazev": "iDNES Kultura", "url": "https://servis.idnes.cz/rss.aspx?c=kultura"},
+    {"nazev": "ČT24", "url": "https://ct24.ceskatelevize.cz/rss/hlavni-zpravy"},
+    {"nazev": "Deník.cz", "url": "https://www.denik.cz/rss/zpravy.html"},
+    {"nazev": "Lidovky", "url": "https://servis.lidovky.cz/rss.aspx?c=ln_domov"}
+  ]
+}
