@@ -1,0 +1,554 @@
+{
+ "tyden": "2026-W49",
+ "od": "2026-11-30",
+ "do": "2026-12-06",
+ "vytvoreno": "2026-12-07T17:16+01:00",
+ "zpusob": "titulky",
+ "otazky": [
+  {
+   "q": "Doplňte titulek z minulého týdne: „„Kultura se nedělá v Nostickém paláci.“ Ochotníci se pustili do Klempíře kvůli odvolání _____“",
+   "a": "B",
+   "alt": [],
+   "info": "Aktuálně.cz, 6. 12.",
+   "odkaz": "https://zpravy.aktualne.cz/domaci/kultura-se-nedela-v-nostickem-palaci-ochotnici-se-pustili-do-klempire-kvuli-odvolani-churtajevy/r~aaa299763c427d855498b7eb5f8dd157/",
+   "moznosti": [
+    "Slavii",
+    "Churtajevy",
+    "Larkinovi",
+    "Čechům"
+   ],
+   "id": "akt-2c109a4c",
+   "kat": "aktuality"
+  },
+  {
+   "q": "Doplňte titulek z minulého týdne: „YouTube zaplatí _____ dolarů za exkluzivní práva na Oscary. Dohoda začne platit v roce 2029“",
+   "a": "415 milionů",
+   "alt": [],
+   "info": "iROZHLAS, 3. 12.",
+   "odkaz": "https://www.irozhlas.cz/kultura/film/youtube-zaplati-415-milionu-dolaru-za-exkluzivni-prava-na-oscary-dohoda-zacne_2612032240_vsn",
+   "id": "akt-aa4efc53",
+   "kat": "aktuality"
+  },
+  {
+   "q": "Doplňte titulek z minulého týdne: „Izraelský opoziční lídr _____ řekl prezidentovi, že je schopen sestavit vládu“",
+   "a": "C",
+   "alt": [],
+   "info": "iDNES Zprávy, 6. 12.",
+   "odkaz": "https://www.idnes.cz/zpravy/zahranicni/izrael-volby-eisenkot-vlada-prezidnet.A261206_202718_zahranicni_kurl#utm_source=rss&utm_medium=feed&utm_campaign=zpravodaj&utm_content=main",
+   "moznosti": [
+    "Plzní",
+    "Artis",
+    "Eisenkot",
+    "Rekord"
+   ],
+   "id": "akt-c8b656d5",
+   "kat": "aktuality"
+  },
+  {
+   "q": "Doplňte titulek z minulého týdne: „Podporu ředitelce fondu audiovize vyjádřilo před schůzkou s Klempířem _____ asociací a institucí“",
+   "a": "18",
+   "alt": [],
+   "info": "iROZHLAS, 6. 12.",
+   "odkaz": "https://www.irozhlas.cz/kultura/film/podporu-reditelce-fondu-audiovize-vyjadrilo-pred-planovanou-schuzkou-s-klempirem_2612061632_jkd",
+   "id": "akt-472fdfa3",
+   "kat": "aktuality"
+  },
+  {
+   "q": "Doplňte titulek z minulého týdne: „Stát zváží zákaz prodeje kratomu. Regulovaný prodej nefunguje, řekl _____“",
+   "a": "B",
+   "alt": [],
+   "info": "Deník.cz, 6. 12.",
+   "odkaz": "https://www.denik.cz/cesko/stat-zvazi-zakaz-prodeje-kratomu-regulovany-prodej-nefunguje-rekl-vojtech/?utm_source=rss&utm_medium=feed-vse&utm_campaign=www.denik.cz&utm_content=cesko",
+   "moznosti": [
+    "Mareš",
+    "Vojtěch",
+    "Ovečkina",
+    "Jablonec"
+   ],
+   "id": "akt-c555e44b",
+   "kat": "aktuality"
+  },
+  {
+   "q": "Doplňte titulek z minulého týdne: „Na místě Zůny bych řekl sbohem, říká exministr obrany _____“",
+   "a": "Stropnický",
+   "alt": [],
+   "info": "Novinky.cz, 5. 12.",
+   "odkaz": "https://www.novinky.cz/clanek/podcasty-na-miste-zuny-bych-rekl-sbohem-rika-exministr-obrany-stropnicky-40612211",
+   "id": "akt-3dd6c813",
+   "kat": "aktuality"
+  },
+  {
+   "q": "Doplňte titulek z minulého týdne: „Nejvyšší soud USA odmítl zarazit sobotní vojenskou popravu střelce z _____“",
+   "a": "A",
+   "alt": [],
+   "info": "Seznam Zprávy, 4. 12.",
+   "odkaz": "https://www.seznamzpravy.cz/clanek/zahranicni-nejvyssi-soud-usa-odmitl-zarazit-sobotni-vojenskou-popravu-strelce-z-fort-hoodu-322259",
+   "moznosti": [
+    "Fort Hoodu",
+    "Nidala Hasana",
+    "Harryho Pottera",
+    "Le Penová"
+   ],
+   "id": "akt-241c8ee2",
+   "kat": "aktuality"
+  },
+  {
+   "q": "Doplňte titulek z minulého týdne: „Rusko nejedná o konci války na _____ vážně, řekl Rubio v NATO“",
+   "a": "Ukrajině",
+   "alt": [],
+   "info": "ČT24, 4. 12.",
+   "odkaz": "https://ct24.ceskatelevize.cz/clanek/svet/rusko-nejedna-o-konci-valky-na-ukrajine-vazne-rekl-rubio-v-nato-380195",
+   "id": "akt-2435ebf5",
+   "kat": "aktuality"
+  },
+  {
+   "q": "Doplňte titulek z minulého týdne: „Německo pošle _____ další rakety pro systém Iris-T, uvedlo jeho ministerstvo“",
+   "a": "A",
+   "alt": [],
+   "info": "Seznam Zprávy, 3. 12.",
+   "odkaz": "https://www.seznamzpravy.cz/clanek/zahranicni-nemecko-posle-ukrajine-dalsi-rakety-pro-system-iris-t-uvedlo-jeho-ministerstvo-322169",
+   "moznosti": [
+    "Ukrajině",
+    "Simonová",
+    "Trumpovi",
+    "Slavia"
+   ],
+   "id": "akt-c1e8bc7d",
+   "kat": "aktuality"
+  },
+  {
+   "q": "Doplňte titulek z minulého týdne: „Čeští volejbalisté už znají soupeře pro příští světový šampionát. Narazí na Itálii, Kanadu a _____“",
+   "a": "Estonsko",
+   "alt": [],
+   "info": "iROZHLAS, 3. 12.",
+   "odkaz": "https://www.irozhlas.cz/sport/ostatni-sporty/cesti-volejbaliste-uz-znaji-soupere-pro-pristi-svetovy-sampionat-narazi-na_2612032104_mim",
+   "id": "akt-f4f276d9",
+   "kat": "aktuality"
+  },
+  {
+   "q": "Doplňte titulek z minulého týdne: „„U _____ se něco děje.“ Na ministerstvu obrany skončila další ředitelka“",
+   "a": "A",
+   "alt": [],
+   "info": "Aktuálně.cz, 2. 12.",
+   "odkaz": "https://zpravy.aktualne.cz/domaci/u-zuny-se-neco-deje-na-ministerstvu-obrany-skoncila-dalsi-reditelka/r~aaa297be71cef6d1862c3435ab47cb77/",
+   "moznosti": [
+    "Zůny",
+    "Ukrajince",
+    "Pavel",
+    "Trevíru"
+   ],
+   "id": "akt-8650f7dc",
+   "kat": "aktuality"
+  },
+  {
+   "q": "Doplňte titulek z minulého týdne: „Znásilnil bývalou manželku, z vězení ho pustili bez varování. Stát pochybil, řekl _____ soud“",
+   "a": "Ústavní",
+   "alt": [],
+   "info": "Novinky.cz, 2. 12.",
+   "odkaz": "https://www.novinky.cz/clanek/krimi-znasilnil-byvalou-manzelku-z-vezeni-ho-pustili-bez-varovani-stat-pochybil-rekl-ustavni-soud-40611741",
+   "id": "akt-309de49a",
+   "kat": "aktuality"
+  },
+  {
+   "q": "Doplňte titulek z minulého týdne: „Rusko útočilo na Kyjev i autobusovou stanici v _____, zemřely desítky lidí“",
+   "a": "B",
+   "alt": [],
+   "info": "iDNES Zprávy, 2. 12.",
+   "odkaz": "https://www.idnes.cz/zpravy/zahranicni/rusko-utocilo-na-kyjev-i-autobusovou-stanici-v-charkove-zemrely-desitky-lidi.A261202_145308_zahranicni_hega#utm_source=rss&utm_medium=feed&utm_campaign=zpravodaj&utm_content=main",
+   "moznosti": [
+    "Čechách",
+    "Charkově",
+    "Rusové",
+    "Vebera"
+   ],
+   "id": "akt-5ff25ff8",
+   "kat": "aktuality"
+  },
+  {
+   "q": "Doplňte titulek z minulého týdne: „Zhasla jedna z největších hvězd Hollywoodu. Zemřel _____“",
+   "a": "Michael Caine",
+   "alt": [],
+   "info": "iDNES Zprávy, 1. 12.",
+   "odkaz": "https://www.idnes.cz/kultura/film-televize/zemrel-sir-michael-caine-britske-filmove-legende-bylo-93-let.A261201_180844_filmvideo_remy#utm_source=rss&utm_medium=feed&utm_campaign=zpravodaj&utm_content=main",
+   "id": "akt-27b21b6c",
+   "kat": "aktuality"
+  },
+  {
+   "q": "Doplňte titulek z minulého týdne: „ODS řeší vymáhání dotací pro Agrofert za sedm miliard. „_____ číslo,“ tvrdí ministr“",
+   "a": "B",
+   "alt": [],
+   "info": "Aktuálně.cz, 1. 12.",
+   "odkaz": "https://zpravy.aktualne.cz/domaci/ods-resi-vymahani-dotaci-pro-agrofert-za-sedm-miliard-vymyslene-cislo-tvrdi-ministr/r~aaa299979e332a923991f76f5e90cc09/",
+   "moznosti": [
+    "Courtoise",
+    "Vymyšlené",
+    "Třebenic",
+    "Artis"
+   ],
+   "id": "akt-bdae2d1d",
+   "kat": "aktuality"
+  }
+ ],
+ "prehled": [
+  {
+   "titulek": "Pivo i víno jen přes den: Vojtěch chce omezit noční prodej alkoholu v obchodech",
+   "zdroj": "Deník.cz",
+   "odkaz": "https://www.denik.cz/cesko/vojtech-chysta-navrh-na-regulaci-casu-prodeje-alkoholu-v-obchodech/?utm_source=rss&utm_medium=feed-vse&utm_campaign=www.denik.cz&utm_content=cesko",
+   "cas": "2026-12-06T11:46+00:00"
+  },
+  {
+   "titulek": "„Kultura se nedělá v Nostickém paláci.“ Ochotníci se pustili do Klempíře kvůli odvolání Churtajevy",
+   "zdroj": "Aktuálně.cz",
+   "odkaz": "https://zpravy.aktualne.cz/domaci/kultura-se-nedela-v-nostickem-palaci-ochotnici-se-pustili-do-klempire-kvuli-odvolani-churtajevy/r~aaa299763c427d855498b7eb5f8dd157/",
+   "cas": "2026-12-06T10:10+00:00"
+  },
+  {
+   "titulek": "VZP při kontrolách s AI našla chyby za miliony, příští rok čeká miliardy",
+   "zdroj": "Seznam Zprávy",
+   "odkaz": "https://www.seznamzpravy.cz/clanek/domaci-zivot-v-cesku-vzp-pri-kontrolach-s-ai-nasla-chyby-za-miliony-pristi-rok-ceka-miliardy-322266",
+   "cas": "2026-12-05T09:08+00:00"
+  },
+  {
+   "titulek": "YouTube zaplatí 415 milionů dolarů za exkluzivní práva na Oscary. Dohoda začne platit v roce 2029",
+   "zdroj": "iROZHLAS",
+   "odkaz": "https://www.irozhlas.cz/kultura/film/youtube-zaplati-415-milionu-dolaru-za-exkluzivni-prava-na-oscary-dohoda-zacne_2612032240_vsn",
+   "cas": "2026-12-03T21:40+00:00"
+  },
+  {
+   "titulek": "Izraelský opoziční lídr Eisenkot řekl prezidentovi, že je schopen sestavit vládu",
+   "zdroj": "iDNES Zprávy",
+   "odkaz": "https://www.idnes.cz/zpravy/zahranicni/izrael-volby-eisenkot-vlada-prezidnet.A261206_202718_zahranicni_kurl#utm_source=rss&utm_medium=feed&utm_campaign=zpravodaj&utm_content=main",
+   "cas": "2026-12-06T20:19+00:00"
+  },
+  {
+   "titulek": "Expertka: Lidé pod vlivem činí město nebezpečným. Regulaci nočního prodeje alkoholu by obce uvítaly",
+   "zdroj": "iROZHLAS",
+   "odkaz": "https://www.irozhlas.cz/zpravy-domov/expertka-lide-pod-vlivem-cini-mesto-nebezpecnym-regulaci-nocniho-prodeje_2612061900_tez",
+   "cas": "2026-12-06T18:00+00:00"
+  },
+  {
+   "titulek": "Podporu ředitelce fondu audiovize vyjádřilo před schůzkou s Klempířem 18 asociací a institucí",
+   "zdroj": "iROZHLAS",
+   "odkaz": "https://www.irozhlas.cz/kultura/film/podporu-reditelce-fondu-audiovize-vyjadrilo-pred-planovanou-schuzkou-s-klempirem_2612061632_jkd",
+   "cas": "2026-12-06T15:32+00:00"
+  },
+  {
+   "titulek": "Stát zváží zákaz prodeje kratomu. Regulovaný prodej nefunguje, řekl Vojtěch",
+   "zdroj": "Deník.cz",
+   "odkaz": "https://www.denik.cz/cesko/stat-zvazi-zakaz-prodeje-kratomu-regulovany-prodej-nefunguje-rekl-vojtech/?utm_source=rss&utm_medium=feed-vse&utm_campaign=www.denik.cz&utm_content=cesko",
+   "cas": "2026-12-06T12:40+00:00"
+  },
+  {
+   "titulek": "Investiční společnost má podnikateli zaplatit sto milionů. Kvůli změně poplatků",
+   "zdroj": "Seznam Zprávy",
+   "odkaz": "https://www.seznamzpravy.cz/clanek/domaci-zivot-v-cesku-investicni-spolecnost-ma-podnikateli-zaplatit-sto-milionu-kvuli-zmene-poplatku-321878",
+   "cas": "2026-12-06T09:41+00:00"
+  },
+  {
+   "titulek": "Zemřel autor fotografie, kterou viděly miliardy lidí",
+   "zdroj": "Seznam Zprávy",
+   "odkaz": "https://www.seznamzpravy.cz/clanek/ekonomika-firmy-zemrel-autor-fotografie-kterou-videly-miliardy-lidi-322273",
+   "cas": "2026-12-05T14:41+00:00"
+  },
+  {
+   "titulek": "Na místě Zůny bych řekl sbohem, říká exministr obrany Stropnický",
+   "zdroj": "Novinky.cz",
+   "odkaz": "https://www.novinky.cz/clanek/podcasty-na-miste-zuny-bych-rekl-sbohem-rika-exministr-obrany-stropnicky-40612211",
+   "cas": "2026-12-05T12:18+00:00"
+  },
+  {
+   "titulek": "Nejvyšší soud USA odmítl zarazit sobotní vojenskou popravu střelce z Fort Hoodu",
+   "zdroj": "Seznam Zprávy",
+   "odkaz": "https://www.seznamzpravy.cz/clanek/zahranicni-nejvyssi-soud-usa-odmitl-zarazit-sobotni-vojenskou-popravu-strelce-z-fort-hoodu-322259",
+   "cas": "2026-12-04T20:22+00:00"
+  },
+  {
+   "titulek": "Bez generálky rovnou před tisíce diváků. Novou arénu za sedm miliard čeká premiéra",
+   "zdroj": "iDNES Sport",
+   "odkaz": "https://www.idnes.cz/brno/zpravy/t-arena-brno-premiera-me-hazena-zen.A261204_132854_brno-zpravy_azu#utm_source=rss&utm_medium=feed&utm_campaign=sport&utm_content=main",
+   "cas": "2026-12-04T13:04+00:00"
+  },
+  {
+   "titulek": "Rusko nejedná o konci války na Ukrajině vážně, řekl Rubio v NATO",
+   "zdroj": "ČT24",
+   "odkaz": "https://ct24.ceskatelevize.cz/clanek/svet/rusko-nejedna-o-konci-valky-na-ukrajine-vazne-rekl-rubio-v-nato-380195",
+   "cas": "2026-12-04T03:01+00:00"
+  },
+  {
+   "titulek": "Německo pošle Ukrajině další rakety pro systém Iris-T, uvedlo jeho ministerstvo",
+   "zdroj": "Seznam Zprávy",
+   "odkaz": "https://www.seznamzpravy.cz/clanek/zahranicni-nemecko-posle-ukrajine-dalsi-rakety-pro-system-iris-t-uvedlo-jeho-ministerstvo-322169",
+   "cas": "2026-12-03T20:56+00:00"
+  },
+  {
+   "titulek": "Čeští volejbalisté už znají soupeře pro příští světový šampionát. Narazí na Itálii, Kanadu a Estonsko",
+   "zdroj": "iROZHLAS",
+   "odkaz": "https://www.irozhlas.cz/sport/ostatni-sporty/cesti-volejbaliste-uz-znaji-soupere-pro-pristi-svetovy-sampionat-narazi-na_2612032104_mim",
+   "cas": "2026-12-03T20:04+00:00"
+  },
+  {
+   "titulek": "„U Zůny se něco děje.“ Na ministerstvu obrany skončila další ředitelka",
+   "zdroj": "Aktuálně.cz",
+   "odkaz": "https://zpravy.aktualne.cz/domaci/u-zuny-se-neco-deje-na-ministerstvu-obrany-skoncila-dalsi-reditelka/r~aaa297be71cef6d1862c3435ab47cb77/",
+   "cas": "2026-12-02T19:00+00:00"
+  },
+  {
+   "titulek": "Znásilnil bývalou manželku, z vězení ho pustili bez varování. Stát pochybil, řekl Ústavní soud",
+   "zdroj": "Novinky.cz",
+   "odkaz": "https://www.novinky.cz/clanek/krimi-znasilnil-byvalou-manzelku-z-vezeni-ho-pustili-bez-varovani-stat-pochybil-rekl-ustavni-soud-40611741",
+   "cas": "2026-12-02T16:00+00:00"
+  },
+  {
+   "titulek": "Rusko útočilo na Kyjev i autobusovou stanici v Charkově, zemřely desítky lidí",
+   "zdroj": "iDNES Zprávy",
+   "odkaz": "https://www.idnes.cz/zpravy/zahranicni/rusko-utocilo-na-kyjev-i-autobusovou-stanici-v-charkove-zemrely-desitky-lidi.A261202_145308_zahranicni_hega#utm_source=rss&utm_medium=feed&utm_campaign=zpravodaj&utm_content=main",
+   "cas": "2026-12-02T15:14+00:00"
+  },
+  {
+   "titulek": "Klíčová bude příští rok inflace, říká ČSOB. Ekonomika mírně zrychlí",
+   "zdroj": "iDNES Zprávy",
+   "odkaz": "https://www.idnes.cz/ekonomika/domaci/klicova-bude-pristi-rok-inflace-rika-csob-ekonomika-mirne-zrychli.A261202_113233_ekonomika_ven#utm_source=rss&utm_medium=feed&utm_campaign=zpravodaj&utm_content=main",
+   "cas": "2026-12-02T15:00+00:00"
+  },
+  {
+   "titulek": "Zhasla jedna z největších hvězd Hollywoodu. Zemřel Michael Caine",
+   "zdroj": "iDNES Zprávy",
+   "odkaz": "https://www.idnes.cz/kultura/film-televize/zemrel-sir-michael-caine-britske-filmove-legende-bylo-93-let.A261201_180844_filmvideo_remy#utm_source=rss&utm_medium=feed&utm_campaign=zpravodaj&utm_content=main",
+   "cas": "2026-12-01T18:28+00:00"
+  },
+  {
+   "titulek": "ODS řeší vymáhání dotací pro Agrofert za sedm miliard. „Vymyšlené číslo,“ tvrdí ministr",
+   "zdroj": "Aktuálně.cz",
+   "odkaz": "https://zpravy.aktualne.cz/domaci/ods-resi-vymahani-dotaci-pro-agrofert-za-sedm-miliard-vymyslene-cislo-tvrdi-ministr/r~aaa299979e332a923991f76f5e90cc09/",
+   "cas": "2026-12-01T18:23+00:00"
+  },
+  {
+   "titulek": "Není možné retroaktivně stát obrat o sedm miliard korun, varovala Decroix",
+   "zdroj": "Lidovky",
+   "odkaz": "https://www.lidovky.cz/domov/neni-mozne-retroaktivne-stat-obrat-o-7-miliard-varovala-decroix-z-ods.A261201_132808_ln_domov_lvot#utm_source=rss&utm_medium=feed&utm_campaign=ln_domov&utm_content=main",
+   "cas": "2026-12-01T13:14+00:00"
+  },
+  {
+   "titulek": "Izrael může mít novou vládu. Někdejší vojenský velitel chce jednat",
+   "zdroj": "Aktuálně.cz",
+   "odkaz": "https://zpravy.aktualne.cz/zahranici/izrael-muze-mit-novou-vladu-nekdejsi-vojensky-velitel-chce-jednat/r~aaa291f0d9f9807633b0a4c3456592a4/",
+   "cas": "2026-12-06T20:22+00:00"
+  },
+  {
+   "titulek": "Francouzský starosta má zaplatit pokutu čtvrt milionu, protože odmítl oddat migranta určeného k deportaci",
+   "zdroj": "Novinky.cz",
+   "odkaz": "https://www.novinky.cz/clanek/zahranicni-evropa-francouzsky-starosta-neoddal-migranta-s-narizenou-deportaci-ma-zaplatit-pokutu-ctvrt-milionu-40612010",
+   "cas": "2026-12-06T14:23+00:00"
+  },
+  {
+   "titulek": "Okamura by v žádném případě nesouhlasil s výměnou Zůny na postu ministra",
+   "zdroj": "ČT24",
+   "odkaz": "https://ct24.ceskatelevize.cz/clanek/domaci/okamura-by-v-zadnem-pripade-nesouhlasil-s-vymenou-zuny-na-postu-ministra-380244",
+   "cas": "2026-12-06T13:11+00:00"
+  },
+  {
+   "titulek": "Klaebo překonal Björgenovou! V Trondheimu vybojoval rekordní 115. triumf ve Světovém poháru",
+   "zdroj": "iDNES Sport",
+   "odkaz": "https://www.idnes.cz/sport/lyzovani-snowboarding/klaebo-vyhral-skiatlon-v-trondheimu-a-ma-115-triumf-ve-svetovem-poharu.A261206_123401_lyzovani_isva#utm_source=rss&utm_medium=feed&utm_campaign=sport&utm_content=main",
+   "cas": "2026-12-06T13:00+00:00"
+  },
+  {
+   "titulek": "Kvóty na cizince snižují Čechům mzdy, míní Okamura. Zůny v čele obrany se nevzdá",
+   "zdroj": "iDNES Zprávy",
+   "odkaz": "https://www.idnes.cz/zpravy/domaci/debata-nacher-kuka-okamura-zuna.A261206_104401_domaci_sahu#utm_source=rss&utm_medium=feed&utm_campaign=zpravodaj&utm_content=main",
+   "cas": "2026-12-06T11:50+00:00"
+  },
+  {
+   "titulek": "Na Českokrumlovsku padl teplotní rekord. Mráz překonal deset let staré minimum",
+   "zdroj": "iDNES Zprávy",
+   "odkaz": "https://www.idnes.cz/zpravy/domaci/v-cerne-posumavi-padl-rekord-nejvic-mrzlo-jih-cech-na-kvilde.A261206_090604_domaci_sahu#utm_source=rss&utm_medium=feed&utm_campaign=zpravodaj&utm_content=main",
+   "cas": "2026-12-06T08:59+00:00"
+  },
+  {
+   "titulek": "Írán nebude mít do konce měsíce žádné příjmy z ropy, řekl šéf CIA Ratcliffe",
+   "zdroj": "Seznam Zprávy",
+   "odkaz": "https://www.seznamzpravy.cz/clanek/zahranicni-iran-nebude-mit-do-konce-mesice-zadne-prijmy-z-ropy-rekl-sef-cia-ratcliffe-322286",
+   "cas": "2026-12-06T06:31+00:00"
+  },
+  {
+   "titulek": "Zajet světový rekord v hale Thialf je něco skvělého. Musím dál trénovat, aby forma vydržela, říká Jílek",
+   "zdroj": "iROZHLAS",
+   "odkaz": "https://www.irozhlas.cz/sport/zimni-sporty/zajet-svetovy-rekord-v-hale-thiaf-je-neco-skveleho-musim-dal-trenovat-aby-forma_2612051747_rej",
+   "cas": "2026-12-05T16:47+00:00"
+  },
+  {
+   "titulek": "ICC už o české specialisty na Ukrajině neprojevil zájem, řekl Zůna Novinkám",
+   "zdroj": "ČT24",
+   "odkaz": "https://ct24.ceskatelevize.cz/clanek/domaci/icc-uz-o-ceske-specialisty-na-ukrajine-neprojevil-zajem-rekl-zuna-novinkam-380232",
+   "cas": "2026-12-05T16:40+00:00"
+  },
+  {
+   "titulek": "Čeští vojenští policisté nebudou vyšetřovat zločiny na Ukrajině",
+   "zdroj": "Seznam Zprávy",
+   "odkaz": "https://www.seznamzpravy.cz/clanek/domaci-politika-cesti-vojensti-policiste-nebudou-vysetrovat-zlociny-na-ukrajine-322276",
+   "cas": "2026-12-05T16:15+00:00"
+  },
+  {
+   "titulek": "Čekají nás těžké časy, řekla šéfka britské rozvědky. Varovala před Ruskem i AI",
+   "zdroj": "iDNES Zprávy",
+   "odkaz": "https://www.idnes.cz/zpravy/zahranicni/sefka-mi6-cekaji-nas-tezke-casy-varovani-ai-rusko.A261205_105610_zahranicni_lupr#utm_source=rss&utm_medium=feed&utm_campaign=zpravodaj&utm_content=main",
+   "cas": "2026-12-05T12:58+00:00"
+  },
+  {
+   "titulek": "V Rýmařově pokračuje vyšetřování požáru domu pro seniory, policie má více verzí",
+   "zdroj": "ČT24",
+   "odkaz": "https://ct24.ceskatelevize.cz/clanek/domaci/v-rymarove-pokracuje-vysetrovani-pozaru-domu-pro-seniory-policie-ma-vice-verzi-380225",
+   "cas": "2026-12-05T12:54+00:00"
+  },
+  {
+   "titulek": "Poprava Nidala Hasana se blíží, americký soud zamítl poslední žádost o odklad",
+   "zdroj": "Aktuálně.cz",
+   "odkaz": "https://zpravy.aktualne.cz/zahranici/poprava-nidala-hasana-se-blizi-americky-soud-zamitl-posledni-zadost-o-odklad/r~aaa295aa5631a2ac6d2464f7065db50c/",
+   "cas": "2026-12-05T10:15+00:00"
+  },
+  {
+   "titulek": "Policie vyšetřuje vraždu na Písecku, zadržela dva podezřelé",
+   "zdroj": "iDNES Zprávy",
+   "odkaz": "https://www.idnes.cz/ceske-budejovice/zpravy/nasilny-trestny-cin-umrti-vysetrovani-policie.A261205_104605_budejovice-zpravy_zdo#utm_source=rss&utm_medium=feed&utm_campaign=zpravodaj&utm_content=main",
+   "cas": "2026-12-05T10:10+00:00"
+  },
+  {
+   "titulek": "Požár domova pro seniory v Rýmařově si převzali kriminalisté, šetří i možný úmysl či nedbalost",
+   "zdroj": "Novinky.cz",
+   "odkaz": "https://www.novinky.cz/clanek/krimi-pozar-domova-pro-seniory-v-rymarove-si-prevzali-kriminaliste-setri-i-mozny-umysl-ci-nedbalost-40612233",
+   "cas": "2026-12-05T09:41+00:00"
+  },
+  {
+   "titulek": "Při útoku v Pákistánu zemřelo osm lidí, ozbrojenci drží rukojmí včetně Australanů",
+   "zdroj": "Aktuálně.cz",
+   "odkaz": "https://zpravy.aktualne.cz/zahranici/pri-utoku-v-pakistanu-zemrelo-osm-lidi-ozbrojenci-drzi-rukojmi-vcetne-australanu/r~aaa29cb66460c6372e512cffea15e8ee/",
+   "cas": "2026-12-05T08:49+00:00"
+  },
+  {
+   "titulek": "Dejte mi 50 milionů eur! Platini žaluje FIFA kvůli zmařené kandidatuře z roku 2016",
+   "zdroj": "iDNES Sport",
+   "odkaz": "https://www.idnes.cz/fotbal/reprezentace/dejte-mi-50-milionu-eur-platini-zaluje-fifa-kvuli-zmarene-kandidature-z-roku-2016.A261204_223105_fot_reprez_tit#utm_source=rss&utm_medium=feed&utm_campaign=sport&utm_content=main",
+   "cas": "2026-12-04T21:34+00:00"
+  },
+  {
+   "titulek": "Čeští ovocnáři získají od EU podporu 176 milionů korun kvůli úrodě zasažené mrazy",
+   "zdroj": "Seznam Zprávy",
+   "odkaz": "https://www.seznamzpravy.cz/clanek/zahranicni-cesti-ovocnari-ziskaji-od-eu-podporu-176-milionu-korun-kvuli-urode-zasazene-mrazy-322258",
+   "cas": "2026-12-04T20:21+00:00"
+  },
+  {
+   "titulek": "Bývalý Trumpův poradce Bolton dostal šest měsíců vězení. Prezident to uvítal",
+   "zdroj": "iDNES Zprávy",
+   "odkaz": "https://www.idnes.cz/zpravy/zahranicni/trump-bolton-vezeni-soud.A261204_202949_zahranicni_jhr#utm_source=rss&utm_medium=feed&utm_campaign=zpravodaj&utm_content=main",
+   "cas": "2026-12-04T19:45+00:00"
+  },
+  {
+   "titulek": "Házenkářky pokřtí brněnskou T Arenu. Nová hala za šest miliard hostí mistrovství Evropy pro 11 tisíc lidí",
+   "zdroj": "iROZHLAS",
+   "odkaz": "https://www.irozhlas.cz/zpravy-domov/hazenkarky-pokrti-brnenskou-t-arenu-nova-hala-za-sest-miliard-hosti-mistrovstvi_2612041805_vaa",
+   "cas": "2026-12-04T17:05+00:00"
+  },
+  {
+   "titulek": "Výbuch v ruském jaderném centru: Detonovala nálož. Incident řeší Němci i Češi",
+   "zdroj": "Deník.cz",
+   "odkaz": "https://www.denik.cz/svet/rusko-vybuch-v-jadernem-centru-sarov-radiace/?utm_source=rss&utm_medium=feed-vse&utm_campaign=www.denik.cz&utm_content=svet",
+   "cas": "2026-12-04T15:23+00:00"
+  },
+  {
+   "titulek": "Hasiči v domově pro seniory v Rýmařově našli třetího mrtvého",
+   "zdroj": "ČT24",
+   "odkaz": "https://ct24.ceskatelevize.cz/clanek/regiony/v-rymarove-hori-dum-pro-seniory-jeden-clovek-zemrel-380197",
+   "cas": "2026-12-04T06:48+00:00"
+  },
+  {
+   "titulek": "Bojová část armády je bez podpory nepoužitelná, řekl Deníku prezident Pavel",
+   "zdroj": "Deník.cz",
+   "odkaz": "https://www.denik.cz/cesko/petr-pavel-debata-deniku-ceska-armada-pripravenost/?utm_source=rss&utm_medium=feed-vse&utm_campaign=www.denik.cz&utm_content=cesko",
+   "cas": "2026-12-03T17:34+00:00"
+  },
+  {
+   "titulek": "Google zaplatil Heurece odškodné 423 milionů korun za vytlačování z trhu",
+   "zdroj": "ČT24",
+   "odkaz": "https://ct24.ceskatelevize.cz/clanek/domaci/google-zaplatil-heurece-odskodne-423-milionu-korun-za-vytlacovani-z-trhu-380170",
+   "cas": "2026-12-03T09:15+00:00"
+  },
+  {
+   "titulek": "Nezdráháme se reagovat na Rusko, ale děláme to skrytě, říká šéf NATO Rutte",
+   "zdroj": "iDNES Zprávy",
+   "odkaz": "https://www.idnes.cz/zpravy/zahranicni/nato-rutte-rusko-valka.A261202_190022_zahranicni_jhr#utm_source=rss&utm_medium=feed&utm_campaign=zpravodaj&utm_content=main",
+   "cas": "2026-12-02T18:28+00:00"
+  },
+  {
+   "titulek": "Zemřel americký hudebník Maceo Parker, funkovému saxofonistovi bylo 83 let",
+   "zdroj": "iDNES Kultura",
+   "odkaz": "https://www.idnes.cz/kultura/hudba/zemrel-americky-funkovy-saxofonista-maceo-parker.A261202_180703_hudba_meli#utm_source=rss&utm_medium=feed&utm_campaign=kultura&utm_content=main",
+   "cas": "2026-12-02T17:24+00:00"
+  },
+  {
+   "titulek": "Vláda chce zakročit proti kratomu, Šebelová ze STAN i proti alkoholu",
+   "zdroj": "iDNES Zprávy",
+   "odkaz": "https://www.idnes.cz/zpravy/domaci/chceme-ukoncit-eru-kratomu-v-sede-zone-rekla-ministryne-financi-schillerova.A261201_050746_domaci_kop#utm_source=rss&utm_medium=feed&utm_campaign=zpravodaj&utm_content=main",
+   "cas": "2026-12-01T17:59+00:00"
+  },
+  {
+   "titulek": "Komise uvolnila Agrofertu část dotací. Nespadají do éry, kdy je Babiš premiér",
+   "zdroj": "Seznam Zprávy",
+   "odkaz": "https://www.seznamzpravy.cz/clanek/domaci-kauzy-komise-uvolnila-agrofertu-cast-dotaci-nespadaji-do-ery-kdy-je-babis-premier-321939",
+   "cas": "2026-12-01T14:44+00:00"
+  },
+  {
+   "titulek": "Pavel přijal prezidenta Německa. Ukrajinu nenecháme napospas situaci, shodli se",
+   "zdroj": "Lidovky",
+   "odkaz": "https://www.lidovky.cz/domov/prezident-steinmeier-cr-petr-pavel-prazsky-hrad.A261201_120835_ln_domov_lvot#utm_source=rss&utm_medium=feed&utm_campaign=ln_domov&utm_content=main",
+   "cas": "2026-12-01T13:46+00:00"
+  },
+  {
+   "titulek": "Ve věku 26 let zemřel kocour Pompon. Přežil rakovinu a na tři měsíce zmizel",
+   "zdroj": "Deník.cz",
+   "odkaz": "https://www.denik.cz/evropa/kocour-pompon-zemrel-dozil-se-26-let/?utm_source=rss&utm_medium=feed-vse&utm_campaign=www.denik.cz&utm_content=evropa",
+   "cas": "2026-12-01T11:21+00:00"
+  },
+  {
+   "titulek": "Rusko porušuje práva ukrajinských dětí zmizelých z Krymu, uvedl evropský soud",
+   "zdroj": "ČT24",
+   "odkaz": "https://ct24.ceskatelevize.cz/clanek/svet/rusko-porusuje-prava-ukrajinskych-deti-zmizelych-na-krymu-uvedl-evropsky-soud-380110",
+   "cas": "2026-12-01T10:18+00:00"
+  },
+  {
+   "titulek": "Nemáte nahrávku náhodou doma? Česká televize hledá ztracený první díl AZ kvízu",
+   "zdroj": "iDNES Kultura",
+   "odkaz": "https://www.idnes.cz/brno/zpravy/az-kviz-prvni-dil-archiv-hledani-zadost-verejnost.A261201_101458_brno-zpravy_mos1#utm_source=rss&utm_medium=feed&utm_campaign=kultura&utm_content=main",
+   "cas": "2026-12-01T10:10+00:00"
+  },
+  {
+   "titulek": "Hlaváč na Ukrajinu pojede, řekl Babiš. Spor Pavla se Zůnou komentovat nechtěl",
+   "zdroj": "Lidovky",
+   "odkaz": "https://www.lidovky.cz/domov/fiala-z-spd-se-zastal-ministra-zuny-jehoz-kroky-podle-pavla-skodi-cesku.A261130_105312_ln_domov_lsva#utm_source=rss&utm_medium=feed&utm_campaign=ln_domov&utm_content=main",
+   "cas": "2026-11-30T14:38+00:00"
+  },
+  {
+   "titulek": "Americkou F-16 nad Hormuzem sestřelil jiný americký letoun",
+   "zdroj": "Novinky.cz",
+   "odkaz": "https://www.novinky.cz/clanek/zahranicni-blizky-a-stredni-vychod-americkou-f-16-nad-hormuzem-sestrelil-jiny-americky-letoun-40612327",
+   "cas": "2026-12-06T20:59+00:00"
+  },
+  {
+   "titulek": "Zvířata mají osobnost. Vombat trucuje i dva měsíce a luskoun může být náchylný na rýmy, říká ošetřovatel",
+   "zdroj": "iROZHLAS",
+   "odkaz": "https://www.irozhlas.cz/veda-technologie/priroda/zvirata-maji-osobnost-vombat-trucuje-i-dva-mesice-a-luskoun-muze-byt-nachylny-na_2612062145_ako",
+   "cas": "2026-12-06T20:45+00:00"
+  },
+  {
+   "titulek": "Do Moskvy přiletěl americký vládní letoun, média spekulují o důvodu",
+   "zdroj": "Deník.cz",
+   "odkaz": "https://www.denik.cz/svet/moskva-rusko-usa-vladni-boeing-spekulace/?utm_source=rss&utm_medium=feed-vse&utm_campaign=www.denik.cz&utm_content=svet",
+   "cas": "2026-12-06T20:43+00:00"
+  },
+  {
+   "titulek": "Rusko zaútočilo na ukrajinskou tepelnou elektrárnu",
+   "zdroj": "Novinky.cz",
+   "odkaz": "https://www.novinky.cz/clanek/valka-na-ukrajine-rusko-zautocilo-na-ukrajinskou-tepelnou-elektrarnu-40612314",
+   "cas": "2026-12-06T16:34+00:00"
+  }
+ ]
+}
