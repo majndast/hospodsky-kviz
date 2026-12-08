@@ -1652,6 +1652,20 @@
 "hodnota": 4.590545454545454
 },
 {
+"tyden": "2020-W11",
+"datum": "2020-03-10",
+"c": 43,
+"kolo": 5,
+"tema": 9,
+"kat": "historie",
+"typ": "otevrena",
+"q": "Hlavy státu s císařským titule...",
+"a": "Mexiko",
+"uspesnost": null,
+"taktika": false,
+"hodnota": 4.5
+},
+{
 "tyden": "2020-W32",
 "datum": "2020-08-06",
 "c": 32,
@@ -1806,6 +1820,20 @@
 "hodnota": 4.5
 },
 {
+"tyden": "2022-W46",
+"datum": "2022-11-16",
+"c": 46,
+"kolo": 5,
+"tema": 10,
+"kat": "sport",
+"typ": "otevrena",
+"q": "MS ve fotbale klepe na dveře....",
+"a": "Mexiko",
+"uspesnost": null,
+"taktika": false,
+"hodnota": 4.5
+},
+{
 "tyden": "2023-W01",
 "datum": "2023-01-05",
 "c": 27,
@@ -1862,6 +1890,20 @@
 "hodnota": 4.5
 },
 {
+"tyden": "2024-W45",
+"datum": "2024-11-06",
+"c": 7,
+"kolo": 1,
+"tema": 2,
+"kat": "spolecnost",
+"typ": "otevrena",
+"q": "Ve které zemi má původ takovát...",
+"a": "v Mexiku",
+"uspesnost": null,
+"taktika": false,
+"hodnota": 4.5
+},
+{
 "tyden": "2024-W47",
 "datum": "2024-11-20",
 "c": 35,
@@ -1871,6 +1913,20 @@
 "typ": "otevrena",
 "q": "Odkaz vikingů zasahuje i do po...",
 "a": "na Islandu",
+"uspesnost": null,
+"taktika": false,
+"hodnota": 4.5
+},
+{
+"tyden": "2024-W49",
+"datum": "2024-12-05",
+"c": 31,
+"kolo": 4,
+"tema": 7,
+"kat": "zemepis",
+"typ": "otevrena",
+"q": "Jednou z největších přírodních...",
+"a": "Mexika",
 "uspesnost": null,
 "taktika": false,
 "hodnota": 4.5
@@ -1890,6 +1946,20 @@
 "hodnota": 4.5
 },
 {
+"tyden": "2025-W14",
+"datum": "2025-04-02",
+"c": 47,
+"kolo": 5,
+"tema": 10,
+"kat": "zemepis",
+"typ": "otevrena",
+"q": "Ve které zemi byla pořízena ta...",
+"a": "v Mexiku",
+"uspesnost": null,
+"taktika": false,
+"hodnota": 4.5
+},
+{
 "tyden": "2025-W47",
 "datum": "2025-11-18",
 "c": 38,
@@ -1902,6 +1972,20 @@
 "uspesnost": 46.16,
 "taktika": false,
 "hodnota": 4.478909090909091
+},
+{
+"tyden": "2026-W49",
+"datum": "2026-12-02",
+"c": 19,
+"kolo": 2,
+"tema": 4,
+"kat": "film",
+"typ": "otevrena",
+"q": "Ve kterém státě vznikl film No...",
+"a": "v Mexiku",
+"uspesnost": 42.3,
+"taktika": false,
+"hodnota": 4.450909090909091
 },
 {
 "tyden": "2026-W45",
@@ -1944,6 +2028,20 @@
 "uspesnost": 35.06,
 "taktika": false,
 "hodnota": 4.319272727272727
+},
+{
+"tyden": "2026-W15",
+"datum": "2026-04-09",
+"c": 10,
+"kolo": 1,
+"tema": 2,
+"kat": "sport",
+"typ": "otevrena",
+"q": "Ve kterém státě se nachází záv...",
+"a": "v Mexiku",
+"uspesnost": 33.87,
+"taktika": false,
+"hodnota": 4.2976363636363635
 },
 {
 "tyden": "2019-W17",
@@ -1997,20 +2095,6 @@
 "typ": "otevrena",
 "q": "Podíváme se na seznamy různých...",
 "a": "Dánsko",
-"uspesnost": null,
-"taktika": false,
-"hodnota": 4.0
-},
-{
-"tyden": "2020-W11",
-"datum": "2020-03-10",
-"c": 43,
-"kolo": 5,
-"tema": 9,
-"kat": "historie",
-"typ": "otevrena",
-"q": "Hlavy státu s císařským titule...",
-"a": "Mexiko",
 "uspesnost": null,
 "taktika": false,
 "hodnota": 4.0
@@ -2137,20 +2221,6 @@
 "typ": "otevrena",
 "q": "Pokémon na fotce se jmenuje Ji...",
 "a": "Leonardo da Vinci",
-"uspesnost": null,
-"taktika": false,
-"hodnota": 4.0
-},
-{
-"tyden": "2022-W46",
-"datum": "2022-11-16",
-"c": 46,
-"kolo": 5,
-"tema": 10,
-"kat": "sport",
-"typ": "otevrena",
-"q": "MS ve fotbale klepe na dveře....",
-"a": "Mexiko",
 "uspesnost": null,
 "taktika": false,
 "hodnota": 4.0
@@ -2310,34 +2380,6 @@
 "hodnota": 4.0
 },
 {
-"tyden": "2024-W45",
-"datum": "2024-11-06",
-"c": 7,
-"kolo": 1,
-"tema": 2,
-"kat": "spolecnost",
-"typ": "otevrena",
-"q": "Ve které zemi má původ takovát...",
-"a": "v Mexiku",
-"uspesnost": null,
-"taktika": false,
-"hodnota": 4.0
-},
-{
-"tyden": "2024-W49",
-"datum": "2024-12-05",
-"c": 31,
-"kolo": 4,
-"tema": 7,
-"kat": "zemepis",
-"typ": "otevrena",
-"q": "Jednou z největších přírodních...",
-"a": "Mexika",
-"uspesnost": null,
-"taktika": false,
-"hodnota": 4.0
-},
-{
 "tyden": "2025-W08",
 "datum": "2025-02-21",
 "c": 19,
@@ -2347,20 +2389,6 @@
 "typ": "otevrena",
 "q": "Film „Poutník – nejlepší příbě...",
 "a": "z Brazílie",
-"uspesnost": null,
-"taktika": false,
-"hodnota": 4.0
-},
-{
-"tyden": "2025-W14",
-"datum": "2025-04-02",
-"c": 47,
-"kolo": 5,
-"tema": 10,
-"kat": "zemepis",
-"typ": "otevrena",
-"q": "Ve které zemi byla pořízena ta...",
-"a": "v Mexiku",
 "uspesnost": null,
 "taktika": false,
 "hodnota": 4.0
@@ -2378,6 +2406,20 @@
 "uspesnost": 42.64,
 "taktika": false,
 "hodnota": 3.957090909090909
+},
+{
+"tyden": "2025-W34",
+"datum": "2025-08-18",
+"c": 22,
+"kolo": 3,
+"tema": 5,
+"kat": "sport",
+"typ": "otevrena",
+"q": "Stále větší popularitě se v po...",
+"a": "v Mexiku",
+"uspesnost": 14.71,
+"taktika": false,
+"hodnota": 3.949272727272727
 },
 {
 "tyden": "2026-W22",
@@ -2420,20 +2462,6 @@
 "uspesnost": 81.98,
 "taktika": false,
 "hodnota": 3.8276363636363637
-},
-{
-"tyden": "2026-W15",
-"datum": "2026-04-09",
-"c": 10,
-"kolo": 1,
-"tema": 2,
-"kat": "sport",
-"typ": "otevrena",
-"q": "Ve kterém státě se nachází záv...",
-"a": "v Mexiku",
-"uspesnost": 33.87,
-"taktika": false,
-"hodnota": 3.7976363636363635
 },
 {
 "tyden": "2026-W22",
@@ -3036,20 +3064,6 @@
 "uspesnost": null,
 "taktika": false,
 "hodnota": 3.5
-},
-{
-"tyden": "2025-W34",
-"datum": "2025-08-18",
-"c": 22,
-"kolo": 3,
-"tema": 5,
-"kat": "sport",
-"typ": "otevrena",
-"q": "Stále větší popularitě se v po...",
-"a": "v Mexiku",
-"uspesnost": 14.71,
-"taktika": false,
-"hodnota": 3.449272727272727
 },
 {
 "tyden": "2025-W34",
@@ -4200,6 +4214,20 @@
 "hodnota": 3.0
 },
 {
+"tyden": "2023-W41",
+"datum": "2023-10-11",
+"c": 13,
+"kolo": 2,
+"tema": 3,
+"kat": "hadanky",
+"typ": "otevrena",
+"q": "Který název slovenského okresn...",
+"a": "Martin",
+"uspesnost": null,
+"taktika": false,
+"hodnota": 3.0
+},
+{
 "tyden": "2023-W42",
 "datum": "2023-10-18",
 "c": 41,
@@ -4321,6 +4349,20 @@
 "typ": "otevrena",
 "q": "Slavný český spisovatel naroze...",
 "a": "Karel Čapek",
+"uspesnost": null,
+"taktika": false,
+"hodnota": 3.0
+},
+{
+"tyden": "2024-W05",
+"datum": "2024-01-30",
+"c": 19,
+"kolo": 2,
+"tema": 4,
+"kat": "priroda",
+"typ": "obrazek",
+"q": "Motýl na obrázku má druhové jm...",
+"a": "martináč",
 "uspesnost": null,
 "taktika": false,
 "hodnota": 3.0
@@ -4816,6 +4858,20 @@
 "hodnota": 2.7325454545454546
 },
 {
+"tyden": "2026-W05",
+"datum": "2026-01-29",
+"c": 40,
+"kolo": 4,
+"tema": 8,
+"kat": "priroda",
+"typ": "otevrena",
+"q": "Tento nápadný noční motýl je c...",
+"a": "martináč (hrušňový)",
+"uspesnost": 30.02,
+"taktika": false,
+"hodnota": 2.7276363636363636
+},
+{
 "tyden": "2025-W38",
 "datum": "2025-09-18",
 "c": 31,
@@ -4998,6 +5054,20 @@
 "hodnota": 2.5
 },
 {
+"tyden": "2019-W15",
+"datum": "2019-04-09",
+"c": 43,
+"kolo": 5,
+"tema": 9,
+"kat": "hadanky",
+"typ": "otevrena",
+"q": "Pomalý a rozhrkaný osobní vlak...",
+"a": "šimpansen",
+"uspesnost": null,
+"taktika": false,
+"hodnota": 2.5
+},
+{
 "tyden": "2019-W18",
 "datum": "2019-04-30",
 "c": 17,
@@ -5040,6 +5110,20 @@
 "hodnota": 2.5
 },
 {
+"tyden": "2019-W24",
+"datum": "2019-06-11",
+"c": 35,
+"kolo": 4,
+"tema": 7,
+"kat": "zemepis",
+"typ": "otevrena",
+"q": "Jsem Levi Eegeesiak. Bydlím ve...",
+"a": "z Kanady",
+"uspesnost": null,
+"taktika": false,
+"hodnota": 2.5
+},
+{
 "tyden": "2019-W27",
 "datum": "2019-07-04",
 "c": 40,
@@ -5049,6 +5133,20 @@
 "typ": "otevrena",
 "q": "Stará ves vedle Slezska. Které...",
 "a": "Nové Město na Moravě",
+"uspesnost": null,
+"taktika": false,
+"hodnota": 2.5
+},
+{
+"tyden": "2019-W28",
+"datum": "2019-07-11",
+"c": 12,
+"kolo": 2,
+"tema": 3,
+"kat": "spolecnost",
+"typ": "otevrena",
+"q": "Mezi sto jmény letošního žebří...",
+"a": "šimpanzům",
 "uspesnost": null,
 "taktika": false,
 "hodnota": 2.5
@@ -6188,6 +6286,20 @@
 "hodnota": 2.5
 },
 {
+"tyden": "2023-W08",
+"datum": "2023-02-22",
+"c": 42,
+"kolo": 5,
+"tema": 9,
+"kat": "sport",
+"typ": "otevrena",
+"q": "Od hokejového turnaje v Naganu...",
+"a": "Kanaďan",
+"uspesnost": null,
+"taktika": false,
+"hodnota": 2.5
+},
+{
 "tyden": "2023-W11",
 "datum": "2023-03-15",
 "c": 46,
@@ -6554,20 +6666,6 @@
 {
 "tyden": "2023-W41",
 "datum": "2023-10-11",
-"c": 13,
-"kolo": 2,
-"tema": 3,
-"kat": "hadanky",
-"typ": "otevrena",
-"q": "Který název slovenského okresn...",
-"a": "Martin",
-"uspesnost": null,
-"taktika": false,
-"hodnota": 2.5
-},
-{
-"tyden": "2023-W41",
-"datum": "2023-10-11",
 "c": 23,
 "kolo": 3,
 "tema": 5,
@@ -6617,6 +6715,20 @@
 "typ": "otevrena",
 "q": "V poslední otázce hledáme náze...",
 "a": "Tři veteráni",
+"uspesnost": null,
+"taktika": false,
+"hodnota": 2.5
+},
+{
+"tyden": "2023-W47",
+"datum": "2023-11-22",
+"c": 26,
+"kolo": 3,
+"tema": 6,
+"kat": "priroda",
+"typ": "otevrena",
+"q": "Vybrali jsme pro vás pět zvuků...",
+"a": "šimpanze",
 "uspesnost": null,
 "taktika": false,
 "hodnota": 2.5
@@ -6701,20 +6813,6 @@
 "typ": "otevrena",
 "q": "Která zpěvačka nahrála píseň H...",
 "a": "Katy Perry",
-"uspesnost": null,
-"taktika": false,
-"hodnota": 2.5
-},
-{
-"tyden": "2024-W05",
-"datum": "2024-01-30",
-"c": 19,
-"kolo": 2,
-"tema": 4,
-"kat": "priroda",
-"typ": "obrazek",
-"q": "Motýl na obrázku má druhové jm...",
-"a": "martináč",
 "uspesnost": null,
 "taktika": false,
 "hodnota": 2.5
@@ -6897,6 +6995,20 @@
 "typ": "otevrena",
 "q": "Říká se, že oči jsou oknem do...",
 "a": "Angelina Jolie",
+"uspesnost": null,
+"taktika": false,
+"hodnota": 2.5
+},
+{
+"tyden": "2024-W24",
+"datum": "2024-06-11",
+"c": 26,
+"kolo": 3,
+"tema": 6,
+"kat": "hudba",
+"typ": "otevrena",
+"q": "Téma začneme mimo Evropu. Tato...",
+"a": "Kanady",
 "uspesnost": null,
 "taktika": false,
 "hodnota": 2.5
@@ -7490,6 +7602,20 @@
 "hodnota": 2.484181818181818
 },
 {
+"tyden": "2026-W49",
+"datum": "2026-12-02",
+"c": 35,
+"kolo": 4,
+"tema": 7,
+"kat": "zemepis",
+"typ": "otevrena",
+"q": "Ze kterého státu pochází světo...",
+"a": "z Kanady",
+"uspesnost": 46.23,
+"taktika": false,
+"hodnota": 2.4776363636363636
+},
+{
 "tyden": "2026-W17",
 "datum": "2026-04-23",
 "c": 21,
@@ -7656,20 +7782,6 @@
 "uspesnost": 87.34,
 "taktika": false,
 "hodnota": 2.2301818181818183
-},
-{
-"tyden": "2026-W05",
-"datum": "2026-01-29",
-"c": 40,
-"kolo": 4,
-"tema": 8,
-"kat": "priroda",
-"typ": "otevrena",
-"q": "Tento nápadný noční motýl je c...",
-"a": "martináč (hrušňový)",
-"uspesnost": 30.02,
-"taktika": false,
-"hodnota": 2.2276363636363636
 },
 {
 "tyden": "2026-W08",
@@ -8036,20 +8148,6 @@
 "hodnota": 2.0
 },
 {
-"tyden": "2019-W15",
-"datum": "2019-04-09",
-"c": 43,
-"kolo": 5,
-"tema": 9,
-"kat": "hadanky",
-"typ": "otevrena",
-"q": "Pomalý a rozhrkaný osobní vlak...",
-"a": "šimpansen",
-"uspesnost": null,
-"taktika": false,
-"hodnota": 2.0
-},
-{
 "tyden": "2019-W17",
 "datum": "2019-04-23",
 "c": 7,
@@ -8190,20 +8288,6 @@
 "hodnota": 2.0
 },
 {
-"tyden": "2019-W24",
-"datum": "2019-06-11",
-"c": 35,
-"kolo": 4,
-"tema": 7,
-"kat": "zemepis",
-"typ": "otevrena",
-"q": "Jsem Levi Eegeesiak. Bydlím ve...",
-"a": "z Kanady",
-"uspesnost": null,
-"taktika": false,
-"hodnota": 2.0
-},
-{
 "tyden": "2019-W25",
 "datum": "2019-06-18",
 "c": 39,
@@ -8241,20 +8325,6 @@
 "typ": "otevrena",
 "q": "Ve kterém newyorském městském...",
 "a": "na Manhattanu",
-"uspesnost": null,
-"taktika": false,
-"hodnota": 2.0
-},
-{
-"tyden": "2019-W28",
-"datum": "2019-07-11",
-"c": 12,
-"kolo": 2,
-"tema": 3,
-"kat": "spolecnost",
-"typ": "otevrena",
-"q": "Mezi sto jmény letošního žebří...",
-"a": "šimpanzům",
 "uspesnost": null,
 "taktika": false,
 "hodnota": 2.0
@@ -8605,6 +8675,20 @@
 "typ": "otevrena",
 "q": "Píseň této legendární kapely...",
 "a": "The Beatles",
+"uspesnost": null,
+"taktika": false,
+"hodnota": 2.0
+},
+{
+"tyden": "2020-W03",
+"datum": "2020-01-14",
+"c": 35,
+"kolo": 4,
+"tema": 7,
+"kat": "sport",
+"typ": "otevrena",
+"q": "Talentovaná a chytrá Judit Pol...",
+"a": "šachy",
 "uspesnost": null,
 "taktika": false,
 "hodnota": 2.0
@@ -11228,20 +11312,6 @@
 "hodnota": 2.0
 },
 {
-"tyden": "2023-W08",
-"datum": "2023-02-22",
-"c": 42,
-"kolo": 5,
-"tema": 9,
-"kat": "sport",
-"typ": "otevrena",
-"q": "Od hokejového turnaje v Naganu...",
-"a": "Kanaďan",
-"uspesnost": null,
-"taktika": false,
-"hodnota": 2.0
-},
-{
 "tyden": "2023-W09",
 "datum": "2023-02-28",
 "c": 8,
@@ -12068,20 +12138,6 @@
 "hodnota": 2.0
 },
 {
-"tyden": "2023-W47",
-"datum": "2023-11-22",
-"c": 26,
-"kolo": 3,
-"tema": 6,
-"kat": "priroda",
-"typ": "otevrena",
-"q": "Vybrali jsme pro vás pět zvuků...",
-"a": "šimpanze",
-"uspesnost": null,
-"taktika": false,
-"hodnota": 2.0
-},
-{
 "tyden": "2023-W48",
 "datum": "2023-11-30",
 "c": 9,
@@ -12432,6 +12488,20 @@
 "hodnota": 2.0
 },
 {
+"tyden": "2024-W16",
+"datum": "2024-04-19",
+"c": 19,
+"kolo": 2,
+"tema": 4,
+"kat": "film",
+"typ": "otevrena",
+"q": "Ve které hře exceluje tato ser...",
+"a": "šachy",
+"uspesnost": null,
+"taktika": false,
+"hodnota": 2.0
+},
+{
 "tyden": "2024-W17",
 "datum": "2024-04-25",
 "c": 7,
@@ -12707,20 +12777,6 @@
 "typ": "otevrena",
 "q": "Roman – okupace – Tibet – Lakm...",
 "a": "Spalovač mrtvol",
-"uspesnost": null,
-"taktika": false,
-"hodnota": 2.0
-},
-{
-"tyden": "2024-W24",
-"datum": "2024-06-11",
-"c": 26,
-"kolo": 3,
-"tema": 6,
-"kat": "hudba",
-"typ": "otevrena",
-"q": "Téma začneme mimo Evropu. Tato...",
-"a": "Kanady",
 "uspesnost": null,
 "taktika": false,
 "hodnota": 2.0
@@ -14474,6 +14530,20 @@
 "uspesnost": 92.3,
 "taktika": false,
 "hodnota": 1.6400000000000001
+},
+{
+"tyden": "2026-W49",
+"datum": "2026-12-02",
+"c": 33,
+"kolo": 4,
+"tema": 7,
+"kat": "priroda",
+"typ": "otevrena",
+"q": "Které vycvičené zvíře pomáhá t...",
+"a": "šimpanz",
+"uspesnost": 92.38,
+"taktika": false,
+"hodnota": 1.6385454545454547
 },
 {
 "tyden": "2026-W34",
@@ -16900,20 +16970,6 @@
 {
 "tyden": "2020-W03",
 "datum": "2020-01-14",
-"c": 35,
-"kolo": 4,
-"tema": 7,
-"kat": "sport",
-"typ": "otevrena",
-"q": "Talentovaná a chytrá Judit Pol...",
-"a": "šachy",
-"uspesnost": null,
-"taktika": false,
-"hodnota": 1.5
-},
-{
-"tyden": "2020-W03",
-"datum": "2020-01-14",
 "c": 43,
 "kolo": 5,
 "tema": 9,
@@ -17579,6 +17635,20 @@
 "typ": "otevrena",
 "q": "Toto seskupení skalních oblouk...",
 "a": "Brýle (The Spectacles)",
+"uspesnost": null,
+"taktika": false,
+"hodnota": 1.5
+},
+{
+"tyden": "2020-W24",
+"datum": "2020-06-11",
+"c": 46,
+"kolo": 5,
+"tema": 10,
+"kat": "hadanky",
+"typ": "otevrena",
+"q": "Nedávno jsme hledali v emoji o...",
+"a": "Láska hory přenáší.",
 "uspesnost": null,
 "taktika": false,
 "hodnota": 1.5
@@ -20435,6 +20505,20 @@
 "typ": "otevrena",
 "q": "Jak se nazývá prales na území...",
 "a": "Bělověžský prales",
+"uspesnost": null,
+"taktika": false,
+"hodnota": 1.5
+},
+{
+"tyden": "2021-W48",
+"datum": "2021-12-01",
+"c": 49,
+"kolo": 5,
+"tema": 10,
+"kat": "priroda",
+"typ": "otevrena",
+"q": "Jedna z nejznámějších masožrav...",
+"a": "láčkovka",
 "uspesnost": null,
 "taktika": false,
 "hodnota": 1.5
@@ -28086,20 +28170,6 @@
 {
 "tyden": "2024-W16",
 "datum": "2024-04-19",
-"c": 19,
-"kolo": 2,
-"tema": 4,
-"kat": "film",
-"typ": "otevrena",
-"q": "Ve které hře exceluje tato ser...",
-"a": "šachy",
-"uspesnost": null,
-"taktika": false,
-"hodnota": 1.5
-},
-{
-"tyden": "2024-W16",
-"datum": "2024-04-19",
 "c": 37,
 "kolo": 4,
 "tema": 8,
@@ -33264,6 +33334,20 @@
 "hodnota": 1.2554545454545454
 },
 {
+"tyden": "2026-W49",
+"datum": "2026-12-02",
+"c": 25,
+"kolo": 3,
+"tema": 5,
+"kat": "priroda",
+"typ": "otevrena",
+"q": "Poslední zajímavou vlastností...",
+"a": "láčkovka",
+"uspesnost": 58.46,
+"taktika": false,
+"hodnota": 1.2552727272727273
+},
+{
 "tyden": "2025-W26",
 "datum": "2025-06-24",
 "c": 29,
@@ -34494,6 +34578,20 @@
 "uspesnost": 68.56,
 "taktika": false,
 "hodnota": 1.0716363636363635
+},
+{
+"tyden": "2026-W49",
+"datum": "2026-12-02",
+"c": 15,
+"kolo": 2,
+"tema": 3,
+"kat": "zemepis",
+"typ": "otevrena",
+"q": "V ideálním případě máte v tuto...",
+"a": "David Pastrňák",
+"uspesnost": 68.57,
+"taktika": false,
+"hodnota": 1.0714545454545457
 },
 {
 "tyden": "2026-W21",
@@ -48708,20 +48806,6 @@
 {
 "tyden": "2020-W24",
 "datum": "2020-06-11",
-"c": 46,
-"kolo": 5,
-"tema": 10,
-"kat": "hadanky",
-"typ": "otevrena",
-"q": "Nedávno jsme hledali v emoji o...",
-"a": "Láska hory přenáší.",
-"uspesnost": null,
-"taktika": false,
-"hodnota": 1.0
-},
-{
-"tyden": "2020-W24",
-"datum": "2020-06-11",
 "c": 47,
 "kolo": 5,
 "tema": 10,
@@ -60769,20 +60853,6 @@
 "typ": "otevrena",
 "q": "Pták hoacin je dokonale přizpů...",
 "a": "chocholatý",
-"uspesnost": null,
-"taktika": false,
-"hodnota": 1.0
-},
-{
-"tyden": "2021-W48",
-"datum": "2021-12-01",
-"c": 49,
-"kolo": 5,
-"tema": 10,
-"kat": "priroda",
-"typ": "otevrena",
-"q": "Jedna z nejznámějších masožrav...",
-"a": "láčkovka",
 "uspesnost": null,
 "taktika": false,
 "hodnota": 1.0
@@ -113330,6 +113400,20 @@
 "hodnota": 0.9169090909090909
 },
 {
+"tyden": "2026-W49",
+"datum": "2026-12-02",
+"c": 16,
+"kolo": 2,
+"tema": 4,
+"kat": "film",
+"typ": "otevrena",
+"q": "Jedním z nejznámějších rebootů...",
+"a": "Andrew Garfield; Tom Holland; Tobey Maguire",
+"uspesnost": 49.62,
+"taktika": false,
+"hodnota": 0.916
+},
+{
 "tyden": "2026-W04",
 "datum": "2026-01-21",
 "c": 33,
@@ -113342,6 +113426,20 @@
 "uspesnost": 77.12,
 "taktika": false,
 "hodnota": 0.9159999999999999
+},
+{
+"tyden": "2026-W49",
+"datum": "2026-12-02",
+"c": 10,
+"kolo": 1,
+"tema": 2,
+"kat": "spolecnost",
+"typ": "otevrena",
+"q": "Se kterou rakouskou společnost...",
+"a": "Red Bull",
+"uspesnost": 49.66,
+"taktika": false,
+"hodnota": 0.9152727272727273
 },
 {
 "tyden": "2025-W34",
@@ -113834,6 +113932,20 @@
 "hodnota": 0.8987272727272728
 },
 {
+"tyden": "2026-W49",
+"datum": "2026-12-02",
+"c": 14,
+"kolo": 2,
+"tema": 3,
+"kat": "sport",
+"typ": "otevrena",
+"q": "Čtvrtá nápověda se skrývá v po...",
+"a": "zlatá medaile",
+"uspesnost": 50.57,
+"taktika": false,
+"hodnota": 0.8987272727272727
+},
+{
 "tyden": "2025-W46",
 "datum": "2025-11-11",
 "c": 12,
@@ -114249,6 +114361,20 @@
 "typ": "otevrena",
 "q": "Vlaky Pendolino vozí v Česku c...",
 "a": "kyvadlo/kyvadélko",
+"uspesnost": 51.23,
+"taktika": false,
+"hodnota": 0.8867272727272728
+},
+{
+"tyden": "2026-W49",
+"datum": "2026-12-02",
+"c": 24,
+"kolo": 3,
+"tema": 5,
+"kat": "priroda",
+"typ": "otevrena",
+"q": "Otrávit se touto rostlinou lze...",
+"a": "bolehlav; Sókratés",
 "uspesnost": 51.23,
 "taktika": false,
 "hodnota": 0.8867272727272728
@@ -115458,6 +115584,20 @@
 "hodnota": 0.8361818181818182
 },
 {
+"tyden": "2026-W49",
+"datum": "2026-12-02",
+"c": 37,
+"kolo": 4,
+"tema": 8,
+"kat": "zemepis",
+"typ": "otevrena",
+"q": "V sezoně 2026/27 nastupují v P...",
+"a": "Antonín Kinský; Lukáš Horníček",
+"uspesnost": 54.02,
+"taktika": false,
+"hodnota": 0.836
+},
+{
 "tyden": "2026-W08",
 "datum": "2026-02-19",
 "c": 32,
@@ -115930,6 +116070,20 @@
 "q": "Jak se jmenuje muž, který nakr...",
 "a": "Štěpán Mareš",
 "uspesnost": 55.29,
+"taktika": false,
+"hodnota": 0.8129090909090909
+},
+{
+"tyden": "2026-W49",
+"datum": "2026-12-02",
+"c": 6,
+"kolo": 1,
+"tema": 2,
+"kat": "zemepis",
+"typ": "otevrena",
+"q": "Tohle město ležící na soutoku...",
+"a": "Kremže (Krems)",
+"uspesnost": 34.71,
 "taktika": false,
 "hodnota": 0.8129090909090909
 },
@@ -116494,6 +116648,20 @@
 "hodnota": 0.7956363636363636
 },
 {
+"tyden": "2026-W49",
+"datum": "2026-12-02",
+"c": 9,
+"kolo": 1,
+"tema": 2,
+"kat": "zemepis",
+"typ": "otevrena",
+"q": "Rakousko ve světě proslavil kr...",
+"a": "Herkules v New Yorku",
+"uspesnost": 33.73,
+"taktika": false,
+"hodnota": 0.7950909090909091
+},
+{
 "tyden": "2026-W04",
 "datum": "2026-01-21",
 "c": 31,
@@ -116604,6 +116772,20 @@
 "uspesnost": 33.56,
 "taktika": false,
 "hodnota": 0.792
+},
+{
+"tyden": "2026-W49",
+"datum": "2026-12-02",
+"c": 28,
+"kolo": 3,
+"tema": 6,
+"kat": "historie",
+"typ": "poslech",
+"q": "Nyní vás čeká poslech ukázky z...",
+"a": "Král Lávra; Karel Havlíček Borovský",
+"uspesnost": 56.48,
+"taktika": false,
+"hodnota": 0.7912727272727273
 },
 {
 "tyden": "2026-W45",
@@ -116923,6 +117105,20 @@
 "typ": "poslech",
 "q": "Nyní si pustíme ukázku poezie,...",
 "a": "Stopařův průvodce po Galaxii, vogonská poezie",
+"uspesnost": 32.9,
+"taktika": false,
+"hodnota": 0.78
+},
+{
+"tyden": "2026-W49",
+"datum": "2026-12-02",
+"c": 7,
+"kolo": 1,
+"tema": 2,
+"kat": "zemepis",
+"typ": "otevrena",
+"q": "Která z devíti spolkových zemí...",
+"a": "Vídeň",
 "uspesnost": 32.9,
 "taktika": false,
 "hodnota": 0.78
@@ -118284,6 +118480,20 @@
 "uspesnost": 59.6,
 "taktika": false,
 "hodnota": 0.7345454545454545
+},
+{
+"tyden": "2026-W49",
+"datum": "2026-12-02",
+"c": 29,
+"kolo": 3,
+"tema": 6,
+"kat": "spolecnost",
+"typ": "poslech",
+"q": "Poslechněte si ukázku a za půl...",
+"a": "Vladimír Mišík; Václav Hrabě",
+"uspesnost": 30.39,
+"taktika": false,
+"hodnota": 0.7343636363636363
 },
 {
 "tyden": "2026-W09",
@@ -120736,6 +120946,20 @@
 "hodnota": 0.6485454545454545
 },
 {
+"tyden": "2026-W49",
+"datum": "2026-12-02",
+"c": 27,
+"kolo": 3,
+"tema": 6,
+"kat": "mix",
+"typ": "otevrena",
+"q": "Nyní udělujeme půlbody, za jmé...",
+"a": "Kate Bush; Wuthering Heights",
+"uspesnost": 25.64,
+"taktika": false,
+"hodnota": 0.648
+},
+{
 "tyden": "2026-W20",
 "datum": "2026-05-14",
 "c": 46,
@@ -120913,6 +121137,20 @@
 "typ": "otevrena",
 "q": "Tento nenasazený hráč, který s...",
 "a": "Goran Ivanišević; Chorvatsko",
+"uspesnost": 64.77,
+"taktika": false,
+"hodnota": 0.6405454545454546
+},
+{
+"tyden": "2026-W49",
+"datum": "2026-12-02",
+"c": 39,
+"kolo": 4,
+"tema": 8,
+"kat": "mix",
+"typ": "otevrena",
+"q": "V roce 2016 došlo k senzaci, k...",
+"a": "Leicester (City)",
 "uspesnost": 64.77,
 "taktika": false,
 "hodnota": 0.6405454545454546
@@ -121464,6 +121702,20 @@
 "hodnota": 0.6245454545454545
 },
 {
+"tyden": "2026-W49",
+"datum": "2026-12-02",
+"c": 20,
+"kolo": 2,
+"tema": 4,
+"kat": "film",
+"typ": "otevrena",
+"q": "Film Naprostí cizinci drží rek...",
+"a": "Známí neznámí",
+"uspesnost": 65.68,
+"taktika": false,
+"hodnota": 0.6239999999999999
+},
+{
 "tyden": "2025-W46",
 "datum": "2025-11-11",
 "c": 32,
@@ -121616,6 +121868,20 @@
 "uspesnost": 23.91,
 "taktika": false,
 "hodnota": 0.6165454545454545
+},
+{
+"tyden": "2026-W49",
+"datum": "2026-12-02",
+"c": 36,
+"kolo": 4,
+"tema": 8,
+"kat": "mix",
+"typ": "otevrena",
+"q": "Téma o jedné z nejlepších fotb...",
+"a": "Arsenal FC; Chelsea FC",
+"uspesnost": 23.89,
+"taktika": false,
+"hodnota": 0.6161818181818182
 },
 {
 "tyden": "2026-W31",
@@ -122360,6 +122626,34 @@
 "hodnota": 0.6
 },
 {
+"tyden": "2026-W49",
+"datum": "2026-12-02",
+"c": 26,
+"kolo": 3,
+"tema": 6,
+"kat": "hudba",
+"typ": "otevrena",
+"q": "Napište jméno zpěváka, jehož h...",
+"a": "Tomáš Klus",
+"uspesnost": 96.69,
+"taktika": false,
+"hodnota": 0.6
+},
+{
+"tyden": "2026-W49",
+"datum": "2026-12-02",
+"c": 48,
+"kolo": 5,
+"tema": 10,
+"kat": "zemepis",
+"typ": "otevrena",
+"q": "Ve třetí otázce hádejte příslo...",
+"a": "Láska hory přenáší.",
+"uspesnost": 96.85,
+"taktika": false,
+"hodnota": 0.6
+},
+{
 "tyden": "2026-W44",
 "datum": "2026-10-29",
 "c": 30,
@@ -122862,6 +123156,20 @@
 "uspesnost": 68.29,
 "taktika": false,
 "hodnota": 0.5765454545454545
+},
+{
+"tyden": "2026-W49",
+"datum": "2026-12-02",
+"c": 30,
+"kolo": 3,
+"tema": 6,
+"kat": "mix",
+"typ": "otevrena",
+"q": "V poslední otázce rozdáváme pů...",
+"a": "Rebelové; Charles Dickens",
+"uspesnost": 68.31,
+"taktika": false,
+"hodnota": 0.5761818181818181
 },
 {
 "tyden": "2026-W11",
@@ -125762,6 +126070,20 @@
 "hodnota": 0.46818181818181814
 },
 {
+"tyden": "2026-W49",
+"datum": "2026-12-02",
+"c": 44,
+"kolo": 5,
+"tema": 9,
+"kat": "spolecnost",
+"typ": "otevrena",
+"q": "Která společnost stojí za AI p...",
+"a": "O2",
+"uspesnost": 46.8,
+"taktika": false,
+"hodnota": 0.4672727272727273
+},
+{
 "tyden": "2026-W09",
 "datum": "2026-02-24",
 "c": 14,
@@ -125995,6 +126317,20 @@
 "typ": "otevrena",
 "q": "Budete hádat výrazy, které jso...",
 "a": "nerd",
+"uspesnost": 74.91,
+"taktika": false,
+"hodnota": 0.45618181818181824
+},
+{
+"tyden": "2026-W49",
+"datum": "2026-12-02",
+"c": 13,
+"kolo": 2,
+"tema": 3,
+"kat": "zemepis",
+"typ": "otevrena",
+"q": "Jak se jmenuje hlavní město am...",
+"a": "Boston",
 "uspesnost": 74.91,
 "taktika": false,
 "hodnota": 0.45618181818181824
@@ -126250,6 +126586,20 @@
 "uspesnost": 75.63,
 "taktika": false,
 "hodnota": 0.4430909090909092
+},
+{
+"tyden": "2026-W49",
+"datum": "2026-12-02",
+"c": 49,
+"kolo": 5,
+"tema": 10,
+"kat": "hudba",
+"typ": "otevrena",
+"q": "Které přísloví se ukrývá tady?",
+"a": "Chytrému napověz, hloupého trkni.",
+"uspesnost": 75.72,
+"taktika": false,
+"hodnota": 0.44145454545454543
 },
 {
 "tyden": "2025-W41",
@@ -129976,6 +130326,20 @@
 "hodnota": 0.254
 },
 {
+"tyden": "2026-W49",
+"datum": "2026-12-02",
+"c": 32,
+"kolo": 4,
+"tema": 7,
+"kat": "literatura",
+"typ": "otevrena",
+"q": "Zmíníme i slavný román Cirkus...",
+"a": "Eduard Bass",
+"uspesnost": 86.04,
+"taktika": false,
+"hodnota": 0.2538181818181817
+},
+{
 "tyden": "2026-W19",
 "datum": "2026-05-07",
 "c": 25,
@@ -130086,6 +130450,20 @@
 "uspesnost": 86.23,
 "taktika": false,
 "hodnota": 0.25036363636363634
+},
+{
+"tyden": "2026-W49",
+"datum": "2026-12-02",
+"c": 17,
+"kolo": 2,
+"tema": 4,
+"kat": "film",
+"typ": "poslech",
+"q": "Uveďte název filmu z ukázky, j...",
+"a": "Souboj Titánů (Clash of the Titans)",
+"uspesnost": 86.24,
+"taktika": false,
+"hodnota": 0.2501818181818183
 },
 {
 "tyden": "2026-W38",
@@ -132300,6 +132678,20 @@
 "hodnota": 0.14363636363636378
 },
 {
+"tyden": "2026-W49",
+"datum": "2026-12-02",
+"c": 46,
+"kolo": 5,
+"tema": 10,
+"kat": "hudba",
+"typ": "otevrena",
+"q": "Následující pětice otázek si b...",
+"a": "Koho chleba jíš, toho píseň zpívej.",
+"uspesnost": 92.14,
+"taktika": false,
+"hodnota": 0.14290909090909087
+},
+{
 "tyden": "2025-W45",
 "datum": "2025-11-06",
 "c": 21,
@@ -132354,6 +132746,20 @@
 "uspesnost": 92.23,
 "taktika": false,
 "hodnota": 0.14127272727272722
+},
+{
+"tyden": "2026-W49",
+"datum": "2026-12-02",
+"c": 50,
+"kolo": 5,
+"tema": 10,
+"kat": "hudba",
+"typ": "otevrena",
+"q": "Téma ukončíme příslovím, které...",
+"a": "Jedna vlaštovka jaro nedělá.",
+"uspesnost": 92.26,
+"taktika": false,
+"hodnota": 0.1407272727272726
 },
 {
 "tyden": "2026-W28",
@@ -132494,6 +132900,20 @@
 "uspesnost": 92.71,
 "taktika": false,
 "hodnota": 0.13254545454545463
+},
+{
+"tyden": "2026-W49",
+"datum": "2026-12-02",
+"c": 31,
+"kolo": 4,
+"tema": 7,
+"kat": "mix",
+"typ": "otevrena",
+"q": "Při cirkusových představeních...",
+"a": "podle hada",
+"uspesnost": 92.86,
+"taktika": false,
+"hodnota": 0.12981818181818183
 },
 {
 "tyden": "2026-W30",
@@ -134326,6 +134746,34 @@
 "q": "Které slovo dostaneme z počáte...",
 "a": "bok",
 "uspesnost": 95.7,
+"taktika": false,
+"hodnota": 0.1
+},
+{
+"tyden": "2026-W49",
+"datum": "2026-12-02",
+"c": 21,
+"kolo": 3,
+"tema": 5,
+"kat": "priroda",
+"typ": "otevrena",
+"q": "Nejvyšší známý žijící strom na...",
+"a": "sekvoj (vždyzelená)",
+"uspesnost": 94.69,
+"taktika": false,
+"hodnota": 0.1
+},
+{
+"tyden": "2026-W49",
+"datum": "2026-12-02",
+"c": 47,
+"kolo": 5,
+"tema": 10,
+"kat": "hudba",
+"typ": "otevrena",
+"q": "A které přísloví vyjadřuje ten...",
+"a": "Zadarmo ani kuře nehrabe.",
+"uspesnost": 98.25,
 "taktika": false,
 "hodnota": 0.1
 },
