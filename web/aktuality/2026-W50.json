@@ -1,0 +1,554 @@
+{
+ "tyden": "2026-W50",
+ "od": "2026-12-07",
+ "do": "2026-12-13",
+ "vytvoreno": "2026-12-14T22:37+01:00",
+ "zpusob": "titulky",
+ "otazky": [
+  {
+   "q": "Doplňte titulek z minulého týdne: „Rozpočet ČT na příští rok klesne na _____ korun, televize omezí investice“",
+   "a": "A",
+   "alt": [],
+   "info": "Aktuálně.cz, 9. 12.",
+   "odkaz": "https://zpravy.aktualne.cz/ekonomika/rozpocet-ct-na-pristi-rok-klesne-na-8-33-miliardy-korun-televize-omezi-investice/r~aaa295b198233e52d115987e8df36261/",
+   "moznosti": [
+    "8,33 miliardy",
+    "800 miliard",
+    "2,3 miliardy",
+    "120 milionů"
+   ],
+   "id": "akt-a563004d",
+   "kat": "aktuality"
+  },
+  {
+   "q": "Doplňte titulek z minulého týdne: „Klempíř rozhodl. Novým ředitelem Národní galerie Praha bude _____“",
+   "a": "Aleš Seifert",
+   "alt": [],
+   "info": "iDNES Zprávy, 8. 12.",
+   "odkaz": "https://www.idnes.cz/zpravy/domaci/novy-reditel-narodni-galerie-ales-seifert-klempir.A261208_180511_domaci_fohl#utm_source=rss&utm_medium=feed&utm_campaign=zpravodaj&utm_content=main",
+   "id": "akt-3eeb2ee4",
+   "kat": "aktuality"
+  },
+  {
+   "q": "Doplňte titulek z minulého týdne: „Ve věku _____ zemřel americký herec Lee Majors. Proslavil se seriálem The Fall Guy“",
+   "a": "C",
+   "alt": [],
+   "info": "iDNES Zprávy, 13. 12.",
+   "odkaz": "https://www.idnes.cz/kultura/film-televize/umrti-herec-lee-majors-the-fall-guy-the-six-million-dollar-man.A261213_183747_filmvideo_hock#utm_source=rss&utm_medium=feed&utm_campaign=zpravodaj&utm_content=main",
+   "moznosti": [
+    "34 let",
+    "60 let",
+    "87 let",
+    "70 let"
+   ],
+   "id": "akt-8e1b890f",
+   "kat": "aktuality"
+  },
+  {
+   "q": "Doplňte titulek z minulého týdne: „Stovky lidí se sešly před ministerstvem kultury, žádají _____ odchod“",
+   "a": "Klempířův",
+   "alt": [],
+   "info": "Deník.cz, 11. 12.",
+   "odkaz": "https://prazsky.denik.cz/zpravy-region/stovky-lidi-se-sesly-pred-ministerstvem-kultury-zadaji-klempiruv-odchod/?utm_source=rss&utm_medium=feed-vse&utm_campaign=www.denik.cz&utm_content=zpravy-region",
+   "id": "akt-b34bb2da",
+   "kat": "aktuality"
+  },
+  {
+   "q": "Doplňte titulek z minulého týdne: „Lundgren se po _____ech vrátil do Prahy. Akční hvězda zavzpomíná na Rockyho“",
+   "a": "D",
+   "alt": [],
+   "info": "Deník.cz, 11. 12.",
+   "odkaz": "https://www.denik.cz/regiony/lundgren-se-po-33-letech-vratil-do-prahy-akcni-hvezda-zavzpomina-na-rockyho/?utm_source=rss&utm_medium=feed-vse&utm_campaign=www.denik.cz&utm_content=regiony",
+   "moznosti": [
+    "67 let",
+    "90 let",
+    "42 let",
+    "33 let"
+   ],
+   "id": "akt-0800289a",
+   "kat": "aktuality"
+  },
+  {
+   "q": "Doplňte titulek z minulého týdne: „Zemřel bývalý hejtman, poslanec a senátor Josef Řihák, bylo mu _____“",
+   "a": "67 let",
+   "alt": [],
+   "info": "Lidovky, 10. 12.",
+   "odkaz": "https://www.lidovky.cz/domov/ve-veku-67-let-zemrel-byvaly-stredocesky-hejtman-za-cssd-a-nekdejsi-starosta-pribrami-josef-rihak-pu.A261210_110540_ln_domov_lval#utm_source=rss&utm_medium=feed&utm_campaign=ln_domov&utm_content=main",
+   "id": "akt-538a822b",
+   "kat": "aktuality"
+  },
+  {
+   "q": "Doplňte titulek z minulého týdne: „Zemřela romská spisovatelka Maria Siváková. Bylo jí _____“",
+   "a": "C",
+   "alt": [],
+   "info": "Novinky.cz, 9. 12.",
+   "odkaz": "https://www.novinky.cz/clanek/kultura-knihy-zemrela-romska-spisovatelka-maria-sivakova-bylo-ji-41-let-40612994",
+   "moznosti": [
+    "67 let",
+    "60 let",
+    "41 let",
+    "42 let"
+   ],
+   "id": "akt-8d314334",
+   "kat": "aktuality"
+  },
+  {
+   "q": "Doplňte titulek z minulého týdne: „Rok ministra _____. Odvolal už několik ředitelů, kritici chtějí i jeho konec“",
+   "a": "Klempíře",
+   "alt": [],
+   "info": "ČT24, 8. 12.",
+   "odkaz": "https://ct24.ceskatelevize.cz/clanek/kultura/rok-ministra-klempire-odvolal-uz-nekolik-reditelu-kritici-chteji-i-jeho-konec-380306",
+   "id": "akt-8a068594",
+   "kat": "aktuality"
+  },
+  {
+   "q": "Doplňte titulek z minulého týdne: „Dva Češi půjdou před soud kvůli výbuchu v _____, při kterém zemřelo dítě“",
+   "a": "D",
+   "alt": [],
+   "info": "Lidovky, 7. 12.",
+   "odkaz": "https://www.lidovky.cz/domov/dva-cesi-obzalovani-vybuch-chorvatsko-zemrelo-dite.A261207_170417_ln_domov_lval#utm_source=rss&utm_medium=feed&utm_campaign=ln_domov&utm_content=main",
+   "moznosti": [
+    "Knesetu",
+    "Most",
+    "Oslepil",
+    "Chorvatsku"
+   ],
+   "id": "akt-37afbb44",
+   "kat": "aktuality"
+  },
+  {
+   "q": "Doplňte titulek z minulého týdne: „Zemřel hudebník a zpěvák Martin Hampel z kapely Buty. Bylo mu _____“",
+   "a": "34 let",
+   "alt": [],
+   "info": "Aktuálně.cz, 7. 12.",
+   "odkaz": "https://magazin.aktualne.cz/kultura/hudba/zemrel-hudebnik-a-zpevak-martin-hampel-z-kapely-buty-bylo-mu-34-let/r~aaa29dde2a477589201e9e6409f7defa/",
+   "id": "akt-ef0a2373",
+   "kat": "aktuality"
+  },
+  {
+   "q": "Doplňte titulek z minulého týdne: „Podmínka a propadnutí desítek milionů korun. Soud zmírnil trest manažerovi Mostecké uhelné _____“",
+   "a": "B",
+   "alt": [],
+   "info": "iROZHLAS, 7. 12.",
+   "odkaz": "https://www.irozhlas.cz/zpravy-domov/podminka-a-propadnuti-desitek-milionu-korun-soud-zmirnil-trest-manazerovi_2612071448_adn",
+   "moznosti": [
+    "Tomášová",
+    "Koláčkovi",
+    "Rakouska",
+    "Klímův"
+   ],
+   "id": "akt-91ed9d53",
+   "kat": "aktuality"
+  },
+  {
+   "q": "Doplňte titulek z minulého týdne: „Příští rok bude lepší, věří Vonnová. V _____ podporovala partnera“",
+   "a": "Beaver Creeku",
+   "alt": [],
+   "info": "iDNES Sport, 7. 12.",
+   "odkaz": "https://www.idnes.cz/sport/trendy/pristi-rok-bude-lepsi-veri-vonnova-v-beaver-creeku-podporovala-partnera.A261207_102839_trendy_blah#utm_source=rss&utm_medium=feed&utm_campaign=sport&utm_content=main",
+   "id": "akt-a5ef451c",
+   "kat": "aktuality"
+  },
+  {
+   "q": "Doplňte titulek z minulého týdne: „Slibovali investice, z lidí vylákali přes _____. Podvedených je téměř dvě stě“",
+   "a": "C",
+   "alt": [],
+   "info": "Lidovky, 7. 12.",
+   "odkaz": "https://www.lidovky.cz/domov/slibovali-investice-z-lidi-vylakali-pres-120-milionu-podvedenych-je-temer-dve-ste.A261207_114244_ln_domov_lkar#utm_source=rss&utm_medium=feed&utm_campaign=ln_domov&utm_content=main",
+   "moznosti": [
+    "1,9 miliardy",
+    "100 miliard",
+    "120 milionů",
+    "21 miliard"
+   ],
+   "id": "akt-4af35244",
+   "kat": "aktuality"
+  },
+  {
+   "q": "Doplňte titulek z minulého týdne: „Stehlík v _____ nezůstane. Babiš s odvoláním souhlasí“",
+   "a": "Památníku Lidice",
+   "alt": [],
+   "info": "ČT24, 13. 12.",
+   "odkaz": "https://ct24.ceskatelevize.cz/clanek/domaci/stehlik-v-pamatniku-lidice-nezustane-nevyloucil-soud-babis-s-odvolanim-souhlasi-380441",
+   "id": "akt-dee859f1",
+   "kat": "aktuality"
+  },
+  {
+   "q": "Doplňte titulek z minulého týdne: „To je opravdu nebezpečné, říká opozice o tom, že _____ kritizoval NÚKIB“",
+   "a": "A",
+   "alt": [],
+   "info": "Lidovky, 13. 12.",
+   "odkaz": "https://www.lidovky.cz/domov/odbornik-opravdu-nebezpecne-reaguje-opozice-na-babise-a-jeho-kritiku-nukibu.A261213_150209_ln_domov_lkar#utm_source=rss&utm_medium=feed&utm_campaign=ln_domov&utm_content=main",
+   "moznosti": [
+    "Babiš",
+    "Anhaltsko",
+    "Ústecku",
+    "Baxu"
+   ],
+   "id": "akt-3811f0d4",
+   "kat": "aktuality"
+  }
+ ],
+ "prehled": [
+  {
+   "titulek": "Rozpočet ČT na příští rok klesne na 8,33 miliardy korun, televize omezí investice",
+   "zdroj": "Aktuálně.cz",
+   "odkaz": "https://zpravy.aktualne.cz/ekonomika/rozpocet-ct-na-pristi-rok-klesne-na-8-33-miliardy-korun-televize-omezi-investice/r~aaa295b198233e52d115987e8df36261/",
+   "cas": "2026-12-09T15:55+00:00"
+  },
+  {
+   "titulek": "Klempíř rozhodl. Novým ředitelem Národní galerie Praha bude Aleš Seifert",
+   "zdroj": "iDNES Zprávy",
+   "odkaz": "https://www.idnes.cz/zpravy/domaci/novy-reditel-narodni-galerie-ales-seifert-klempir.A261208_180511_domaci_fohl#utm_source=rss&utm_medium=feed&utm_campaign=zpravodaj&utm_content=main",
+   "cas": "2026-12-08T17:41+00:00"
+  },
+  {
+   "titulek": "Ve věku 87 let zemřel americký herec Lee Majors. Proslavil se seriálem The Fall Guy",
+   "zdroj": "iDNES Zprávy",
+   "odkaz": "https://www.idnes.cz/kultura/film-televize/umrti-herec-lee-majors-the-fall-guy-the-six-million-dollar-man.A261213_183747_filmvideo_hock#utm_source=rss&utm_medium=feed&utm_campaign=zpravodaj&utm_content=main",
+   "cas": "2026-12-13T18:04+00:00"
+  },
+  {
+   "titulek": "Stovky lidí se sešly před ministerstvem kultury, žádají Klempířův odchod",
+   "zdroj": "Deník.cz",
+   "odkaz": "https://prazsky.denik.cz/zpravy-region/stovky-lidi-se-sesly-pred-ministerstvem-kultury-zadaji-klempiruv-odchod/?utm_source=rss&utm_medium=feed-vse&utm_campaign=www.denik.cz&utm_content=zpravy-region",
+   "cas": "2026-12-11T16:10+00:00"
+  },
+  {
+   "titulek": "Lundgren se po 33 letech vrátil do Prahy. Akční hvězda zavzpomíná na Rockyho",
+   "zdroj": "Deník.cz",
+   "odkaz": "https://www.denik.cz/regiony/lundgren-se-po-33-letech-vratil-do-prahy-akcni-hvezda-zavzpomina-na-rockyho/?utm_source=rss&utm_medium=feed-vse&utm_campaign=www.denik.cz&utm_content=regiony",
+   "cas": "2026-12-11T12:30+00:00"
+  },
+  {
+   "titulek": "Zemřel bývalý hejtman, poslanec a senátor Josef Řihák, bylo mu 67 let",
+   "zdroj": "Lidovky",
+   "odkaz": "https://www.lidovky.cz/domov/ve-veku-67-let-zemrel-byvaly-stredocesky-hejtman-za-cssd-a-nekdejsi-starosta-pribrami-josef-rihak-pu.A261210_110540_ln_domov_lval#utm_source=rss&utm_medium=feed&utm_campaign=ln_domov&utm_content=main",
+   "cas": "2026-12-10T13:01+00:00"
+  },
+  {
+   "titulek": "Zemřela romská spisovatelka Maria Siváková. Bylo jí 41 let",
+   "zdroj": "Novinky.cz",
+   "odkaz": "https://www.novinky.cz/clanek/kultura-knihy-zemrela-romska-spisovatelka-maria-sivakova-bylo-ji-41-let-40612994",
+   "cas": "2026-12-09T15:38+00:00"
+  },
+  {
+   "titulek": "Rok ministra Klempíře. Odvolal už několik ředitelů, kritici chtějí i jeho konec",
+   "zdroj": "ČT24",
+   "odkaz": "https://ct24.ceskatelevize.cz/clanek/kultura/rok-ministra-klempire-odvolal-uz-nekolik-reditelu-kritici-chteji-i-jeho-konec-380306",
+   "cas": "2026-12-08T16:13+00:00"
+  },
+  {
+   "titulek": "Dva Češi půjdou před soud kvůli výbuchu v Chorvatsku, při kterém zemřelo dítě",
+   "zdroj": "Lidovky",
+   "odkaz": "https://www.lidovky.cz/domov/dva-cesi-obzalovani-vybuch-chorvatsko-zemrelo-dite.A261207_170417_ln_domov_lval#utm_source=rss&utm_medium=feed&utm_campaign=ln_domov&utm_content=main",
+   "cas": "2026-12-07T16:04+00:00"
+  },
+  {
+   "titulek": "Zemřel hudebník a zpěvák Martin Hampel z kapely Buty. Bylo mu 34 let",
+   "zdroj": "Aktuálně.cz",
+   "odkaz": "https://magazin.aktualne.cz/kultura/hudba/zemrel-hudebnik-a-zpevak-martin-hampel-z-kapely-buty-bylo-mu-34-let/r~aaa29dde2a477589201e9e6409f7defa/",
+   "cas": "2026-12-07T13:54+00:00"
+  },
+  {
+   "titulek": "Podmínka a propadnutí desítek milionů korun. Soud zmírnil trest manažerovi Mostecké uhelné Koláčkovi",
+   "zdroj": "iROZHLAS",
+   "odkaz": "https://www.irozhlas.cz/zpravy-domov/podminka-a-propadnuti-desitek-milionu-korun-soud-zmirnil-trest-manazerovi_2612071448_adn",
+   "cas": "2026-12-07T13:48+00:00"
+  },
+  {
+   "titulek": "Příští rok bude lepší, věří Vonnová. V Beaver Creeku podporovala partnera",
+   "zdroj": "iDNES Sport",
+   "odkaz": "https://www.idnes.cz/sport/trendy/pristi-rok-bude-lepsi-veri-vonnova-v-beaver-creeku-podporovala-partnera.A261207_102839_trendy_blah#utm_source=rss&utm_medium=feed&utm_campaign=sport&utm_content=main",
+   "cas": "2026-12-07T11:06+00:00"
+  },
+  {
+   "titulek": "Slibovali investice, z lidí vylákali přes 120 milionů. Podvedených je téměř dvě stě",
+   "zdroj": "Lidovky",
+   "odkaz": "https://www.lidovky.cz/domov/slibovali-investice-z-lidi-vylakali-pres-120-milionu-podvedenych-je-temer-dve-ste.A261207_114244_ln_domov_lkar#utm_source=rss&utm_medium=feed&utm_campaign=ln_domov&utm_content=main",
+   "cas": "2026-12-07T10:42+00:00"
+  },
+  {
+   "titulek": "Tak to bude hukot! Hrubec se vrátil po více než třech letech, porážce ale nezabránil",
+   "zdroj": "iDNES Sport",
+   "odkaz": "https://www.idnes.cz/hokej/reprezentace/hrubec-brnakar-svedsko-cesko-hokej.A261213_162637_reprezentace_hava#utm_source=rss&utm_medium=feed&utm_campaign=sport&utm_content=main",
+   "cas": "2026-12-13T15:26+00:00"
+  },
+  {
+   "titulek": "Stehlík v památníku nebude ani jako řadový zaměstnanec. Možná bude soud",
+   "zdroj": "Lidovky",
+   "odkaz": "https://www.lidovky.cz/domov/stehlik-pamatnik-lidice-soud-ministerstvo-kultury-klempir.A261213_161008_ln_domov_lkar#utm_source=rss&utm_medium=feed&utm_campaign=ln_domov&utm_content=main",
+   "cas": "2026-12-13T15:10+00:00"
+  },
+  {
+   "titulek": "Stehlík v Památníku Lidice nezůstane. Babiš s odvoláním souhlasí",
+   "zdroj": "ČT24",
+   "odkaz": "https://ct24.ceskatelevize.cz/clanek/domaci/stehlik-v-pamatniku-lidice-nezustane-nevyloucil-soud-babis-s-odvolanim-souhlasi-380441",
+   "cas": "2026-12-13T14:08+00:00"
+  },
+  {
+   "titulek": "To je opravdu nebezpečné, říká opozice o tom, že Babiš kritizoval NÚKIB",
+   "zdroj": "Lidovky",
+   "odkaz": "https://www.lidovky.cz/domov/odbornik-opravdu-nebezpecne-reaguje-opozice-na-babise-a-jeho-kritiku-nukibu.A261213_150209_ln_domov_lkar#utm_source=rss&utm_medium=feed&utm_campaign=ln_domov&utm_content=main",
+   "cas": "2026-12-13T14:02+00:00"
+  },
+  {
+   "titulek": "V Tel Avivu protestovali proti vládě Eisenkota, policie zadržela 24 lidí",
+   "zdroj": "ČT24",
+   "odkaz": "https://ct24.ceskatelevize.cz/clanek/svet/v-tel-avivu-protestovali-proti-vlade-eisenkota-policie-zadrzela-24-lidi-380435",
+   "cas": "2026-12-13T06:49+00:00"
+  },
+  {
+   "titulek": "Policie ve Vídni při zatýkání zastřelila útočníka, který zranil čtyři lidi",
+   "zdroj": "Aktuálně.cz",
+   "odkaz": "https://zpravy.aktualne.cz/zahranici/policie-ve-vidni-pri-zatykani-zastrelila-utocnika-ktery-zranil-ctyri-lidi/r~aaa29ccf990593187b9a0e13f6a92e5c/",
+   "cas": "2026-12-12T19:35+00:00"
+  },
+  {
+   "titulek": "Zachraňovala svému muži život, děti křičely tati, tati. Lidé z Bariče popsali děsivé momenty při výbuchu",
+   "zdroj": "Novinky.cz",
+   "odkaz": "https://www.novinky.cz/clanek/zahranicni-evropa-zachranovala-svemu-muzi-zivot-deti-kricely-tati-tati-lide-z-barice-popsali-desive-momenty-pri-vybuchu-40613560",
+   "cas": "2026-12-12T19:25+00:00"
+  },
+  {
+   "titulek": "Státy EU podpořily další sankce proti Rusku. Míří i na sportovce",
+   "zdroj": "Seznam Zprávy",
+   "odkaz": "https://www.seznamzpravy.cz/clanek/zahranicni-staty-eu-podporily-dalsi-sankce-proti-rusku-miri-i-na-sportovce-322762",
+   "cas": "2026-12-11T18:19+00:00"
+  },
+  {
+   "titulek": "Nový izraelský premiér Eisenkot zamíří do USA. Trump ho pozval do Bílého domu",
+   "zdroj": "Aktuálně.cz",
+   "odkaz": "https://zpravy.aktualne.cz/zahranici/novy-izraelsky-premier-eisenkot-zamiri-do-usa-trump-ho-pozval-do-bileho-domu/r~aaa29137a00faf7742035302830790d7/",
+   "cas": "2026-12-11T18:04+00:00"
+  },
+  {
+   "titulek": "„Šílený a bestiální čin.“ Ruské údery na dva autobusy v Záporoží mají 25 obětí",
+   "zdroj": "iDNES Zprávy",
+   "odkaz": "https://www.idnes.cz/zpravy/zahranicni/rusko-valka-zaporozi-autobusy-utok-obeti-ukrajina.A261211_165426_zahranicni_dtt#utm_source=rss&utm_medium=feed&utm_campaign=zpravodaj&utm_content=main",
+   "cas": "2026-12-11T16:26+00:00"
+  },
+  {
+   "titulek": "Fotky: Rusové na Ukrajině zasáhli dva autobusy, nejméně 25 lidí zemřelo",
+   "zdroj": "Seznam Zprávy",
+   "odkaz": "https://www.seznamzpravy.cz/clanek/zahranicni-rusky-utok-na-autobus-v-zaporozi-zabil-pet-lidi-322726",
+   "cas": "2026-12-11T11:58+00:00"
+  },
+  {
+   "titulek": "Prezident přijal indického premiéra. Jednání bylo vynikající, chválí si Módí",
+   "zdroj": "Lidovky",
+   "odkaz": "https://www.lidovky.cz/domov/prezident-pavel-prijal-indickeho-premiera-modiho-na-prazskem-hrade.A261211_100917_ln_domov_lvot#utm_source=rss&utm_medium=feed&utm_campaign=ln_domov&utm_content=main",
+   "cas": "2026-12-11T10:23+00:00"
+  },
+  {
+   "titulek": "Ministerstvo chce od roku 2028 sloučit dvě zdravotní pojišťovny",
+   "zdroj": "Seznam Zprávy",
+   "odkaz": "https://www.seznamzpravy.cz/clanek/domaci-zivot-v-cesku-ministerstvo-chce-od-roku-2028-sloucit-dve-zdravotni-pojistovny-322676",
+   "cas": "2026-12-10T19:27+00:00"
+  },
+  {
+   "titulek": "Kvůli útoku na weby vnitra jsou nedostupné i stránky policie či Portál občana",
+   "zdroj": "ČT24",
+   "odkaz": "https://ct24.ceskatelevize.cz/clanek/domaci/stranky-ministerstva-vnitra-zasahl-utok-resort-docasne-odpojil-systemy-380382",
+   "cas": "2026-12-10T17:15+00:00"
+  },
+  {
+   "titulek": "Ukrajina chce s Českem sdílet zkušenosti s drony. O dohodě jednal Zelenskyj s Vystrčilem",
+   "zdroj": "Novinky.cz",
+   "odkaz": "https://www.novinky.cz/clanek/domaci-ukrajina-chce-s-ceskem-sdilet-zkusenosti-s-drony-o-dohode-jednal-zelenskyj-s-vystrcilem-40613255",
+   "cas": "2026-12-10T16:59+00:00"
+  },
+  {
+   "titulek": "Kolovratník z ANO se pustil do Klempíře: Ministr by neměl pohrdat Sněmovnou",
+   "zdroj": "Novinky.cz",
+   "odkaz": "https://www.novinky.cz/clanek/domaci-kolovratnik-z-ano-se-pustil-do-klempire-ministr-by-nemel-pohrdat-snemovnou-40613248",
+   "cas": "2026-12-10T16:35+00:00"
+  },
+  {
+   "titulek": "Švýcarsko se připojilo k bojkotu, na hokejovém MS proti Rusku nenastoupí",
+   "zdroj": "iDNES Sport",
+   "odkaz": "https://www.idnes.cz/hokej/reprezentace/svycarsko-se-pripojilo-k-bojkotu-na-hokejovem-ms-proti-rusku-nenastoupi.A261210_165329_reprezentace_ten#utm_source=rss&utm_medium=feed&utm_campaign=sport&utm_content=main",
+   "cas": "2026-12-10T16:15+00:00"
+  },
+  {
+   "titulek": "Obchod s drogami. Policie navrhla obžalobu skupiny, ve které působil Vémola",
+   "zdroj": "Deník.cz",
+   "odkaz": "https://www.denik.cz/cesko/obchod-s-drogami-policie-navrhla-obzalobu-skupiny-ve-ktere-pusobil-vemola/?utm_source=rss&utm_medium=feed-vse&utm_campaign=www.denik.cz&utm_content=cesko",
+   "cas": "2026-12-10T09:15+00:00"
+  },
+  {
+   "titulek": "Ministerstvo chce zrušit 27 z 83 porodnic. Jde o bezpečnost, reagoval Vojtěch",
+   "zdroj": "Deník.cz",
+   "odkaz": "https://www.denik.cz/cesko/porodnice-ruseni-hejtman-kuba/?utm_source=rss&utm_medium=feed-vse&utm_campaign=www.denik.cz&utm_content=cesko",
+   "cas": "2026-12-10T09:08+00:00"
+  },
+  {
+   "titulek": "Nejsem žádná smrtka s kosou, čistky nedělám, řekl ministr Oto Klempíř",
+   "zdroj": "Deník.cz",
+   "odkaz": "https://www.denik.cz/cesko/ministr-kultury-oto-klempir-cenzura-medii-dotace-eduard-stehlik/?utm_source=rss&utm_medium=feed-vse&utm_campaign=www.denik.cz&utm_content=cesko",
+   "cas": "2026-12-09T17:46+00:00"
+  },
+  {
+   "titulek": "Obec Lidice se postavila za Stehlíka",
+   "zdroj": "Novinky.cz",
+   "odkaz": "https://www.novinky.cz/clanek/domaci-obec-lidice-se-postavila-za-stehlika-40613019",
+   "cas": "2026-12-09T17:17+00:00"
+  },
+  {
+   "titulek": "Ministerstvo kultury je připraveno pomoci moravskoslezským divadlům a orchestrům",
+   "zdroj": "Aktuálně.cz",
+   "odkaz": "https://magazin.aktualne.cz/kultura/ministerstvo-kultury-je-pripraveno-pomoci-moravskoslezskym-divadlum-a-orchestrum/r~aaa2901efa0c559c0388dfd199f8e48c/",
+   "cas": "2026-12-09T15:39+00:00"
+  },
+  {
+   "titulek": "Putin řekl, že Rusko obsadí na Ukrajině celou Doněckou a také Záporožskou oblast",
+   "zdroj": "Seznam Zprávy",
+   "odkaz": "https://www.seznamzpravy.cz/clanek/zahranicni-putin-rekl-ze-rusko-obsadi-na-ukrajine-celou-doneckou-a-take-zaporozskou-oblast-322559",
+   "cas": "2026-12-09T13:15+00:00"
+  },
+  {
+   "titulek": "Proč vyhazov, a ne výtka či pokuta? Pavel se pustil do Klempíře kvůli Stehlíkovi",
+   "zdroj": "Lidovky",
+   "odkaz": "https://www.lidovky.cz/domov/pavel-stehlik-klempir-odvolani-milion-chvilek.A261208_133209_ln_domov_lkar#utm_source=rss&utm_medium=feed&utm_campaign=ln_domov&utm_content=main",
+   "cas": "2026-12-08T13:47+00:00"
+  },
+  {
+   "titulek": "Lidé hodnotili ministry. Nejhůře dopadli Klempíř a Macinka, ukázal průzkum STEM",
+   "zdroj": "Deník.cz",
+   "odkaz": "https://www.denik.cz/cesko/nejhorsi-ministr-pruzkum-oto-klempir-petr-macinka/?utm_source=rss&utm_medium=feed-vse&utm_campaign=www.denik.cz&utm_content=cesko",
+   "cas": "2026-12-08T12:19+00:00"
+  },
+  {
+   "titulek": "Švédové nejsou bohové, říká Delong. Češi však stále čekají na historické vítězství",
+   "zdroj": "iDNES Sport",
+   "odkaz": "https://www.idnes.cz/sport/ostatni/florbal-ms-2026-cesko-svedsko-adam-delong-tomas-jurco-tampere.A261207_214019_sporty_icer#utm_source=rss&utm_medium=feed&utm_campaign=sport&utm_content=main",
+   "cas": "2026-12-07T21:46+00:00"
+  },
+  {
+   "titulek": "ONLINE: Rusko neočekává další kolo jednání o ukončení války na Ukrajině před koncem roku",
+   "zdroj": "iROZHLAS",
+   "odkaz": "https://www.irozhlas.cz/zpravy-svet/online-rusko-neocekava-dalsi-kolo-jednani-o-ukonceni-valky-na-ukrajine-pred_2612071605_elv",
+   "cas": "2026-12-07T15:05+00:00"
+  },
+  {
+   "titulek": "Pražané si příští rok připlatí za vodné a stočné",
+   "zdroj": "iDNES Zprávy",
+   "odkaz": "https://www.idnes.cz/praha/zpravy/prazane-si-pristi-rok-priplati-za-vodne-a-stocne.A261207_141925_praha-zpravy_bur#utm_source=rss&utm_medium=feed&utm_campaign=zpravodaj&utm_content=main",
+   "cas": "2026-12-07T13:43+00:00"
+  },
+  {
+   "titulek": "Nařkl ministra z vlastizrady. Klempíř vysvětluje, proč vyhodil šéfa Památníku Lidice",
+   "zdroj": "Aktuálně.cz",
+   "odkaz": "https://zpravy.aktualne.cz/domaci/ministr-kultury-odvolal-eduarda-stehlika-z-vedeni-pamatniku-lidice/r~aaa29a83187e0c005adb27c864d9d81f/",
+   "cas": "2026-12-07T13:38+00:00"
+  },
+  {
+   "titulek": "Syrskyj: Před dvěma lety nám hrozil kolaps, příští rok válka skončí",
+   "zdroj": "Seznam Zprávy",
+   "odkaz": "https://www.seznamzpravy.cz/clanek/zahranicni-syrskyj-pred-dvema-lety-nam-hrozil-kolaps-pristi-rok-valka-skonci-322343",
+   "cas": "2026-12-07T12:40+00:00"
+  },
+  {
+   "titulek": "I při vánočních nákupech je potřeba opatrnost. Policie varuje před falešnými e-shopy i zloději na trzích",
+   "zdroj": "iROZHLAS",
+   "odkaz": "https://www.irozhlas.cz/zpravy-domov/i-pri-vanocnich-nakupech-je-potreba-opatrnost-policie-varuje-pred-falesnymi-e_2612071255_raf",
+   "cas": "2026-12-07T11:55+00:00"
+  },
+  {
+   "titulek": "Fronta na mrtvém bodě. Rusko chce Ukrajinu zlomit ze vzduchu, tvrdí experti",
+   "zdroj": "Lidovky",
+   "odkaz": "https://www.lidovky.cz/domov/rusko-ukrajina-uder-drony-valka-balisticke-rakety-patriot.A261207_111930_ln_domov_lkar#utm_source=rss&utm_medium=feed&utm_campaign=ln_domov&utm_content=main",
+   "cas": "2026-12-07T10:19+00:00"
+  },
+  {
+   "titulek": "Klempíř pověřil řízením Národního institutu pro kulturu Lubomíra Brože",
+   "zdroj": "Lidovky",
+   "odkaz": "https://www.lidovky.cz/domov/ministr-kultury-oto-klempir-dnes-poveril-rizenim-nik-lubomira-broze.A261207_111047_ln_domov_lvot#utm_source=rss&utm_medium=feed&utm_campaign=ln_domov&utm_content=main",
+   "cas": "2026-12-07T10:10+00:00"
+  },
+  {
+   "titulek": "Babiš chce po ministrech do konce ledna prověrku neziskovek",
+   "zdroj": "Novinky.cz",
+   "odkaz": "https://www.novinky.cz/clanek/domaci-babis-chce-po-ministrech-do-konce-ledna-proverku-neziskovek-40613602",
+   "cas": "2026-12-13T14:36+00:00"
+  },
+  {
+   "titulek": "Státník hledá řešení, ne zástupné viníky, kritizuje opozice Babišův výpad proti úřadu pro kyberbezpečnost",
+   "zdroj": "Novinky.cz",
+   "odkaz": "https://www.novinky.cz/clanek/domaci-statnik-hleda-hleda-reseni-ne-zastupne-viniky-kritizuje-opozice-babisuv-vypad-proti-uradu-pro-kyberbezpecnost-40613597",
+   "cas": "2026-12-13T13:45+00:00"
+  },
+  {
+   "titulek": "Hnutí STAN dotahuje ANO. Motoristé mimo Sněmovnu, lidovci zpět, ukázal průzkum",
+   "zdroj": "iDNES Zprávy",
+   "odkaz": "https://www.idnes.cz/zpravy/domaci/hnuti-stan-stahuje-naskok-ano-motoriste-opet-mimo-snemovnu-ukazal-pruzkum.A261213_130335_domaci_vank#utm_source=rss&utm_medium=feed&utm_campaign=zpravodaj&utm_content=main",
+   "cas": "2026-12-13T13:10+00:00"
+  },
+  {
+   "titulek": "Babiš obvinil NÚKIB z toho, že prý „dost nepomáhá proti kyberútokům“",
+   "zdroj": "ČT24",
+   "odkaz": "https://ct24.ceskatelevize.cz/clanek/domaci/babis-obvinil-nukib-z-toho-ze-pry-dost-nepomaha-proti-kyberutokum-380440",
+   "cas": "2026-12-13T12:02+00:00"
+  },
+  {
+   "titulek": "Jestli se Zelenskyj nedohodne s Ruskem, zabije mnoho lidí, řekl Trump",
+   "zdroj": "Novinky.cz",
+   "odkaz": "https://www.novinky.cz/clanek/valka-na-ukrajine-jestli-se-zelenskyj-nedohodne-s-ruskem-zabije-mnoho-lidi-rekl-trump-40613588",
+   "cas": "2026-12-13T11:32+00:00"
+  },
+  {
+   "titulek": "Macinka chce prosadit změny na postech náměstků ministerstev",
+   "zdroj": "ČT24",
+   "odkaz": "https://ct24.ceskatelevize.cz/clanek/domaci/nedelni-debata-o-prvnim-roce-vlady-380437",
+   "cas": "2026-12-13T10:30+00:00"
+  },
+  {
+   "titulek": "Některé systémy byly obnoveny, řekl Metnar po kybernetickém útoku",
+   "zdroj": "iDNES Zprávy",
+   "odkaz": "https://www.idnes.cz/zpravy/domaci/nektere-systemy-byly-obnoveny-rekl-metnar-po-kybernetickem-utoku.A261212_101119_domaci_vank#utm_source=rss&utm_medium=feed&utm_campaign=zpravodaj&utm_content=main",
+   "cas": "2026-12-12T19:55+00:00"
+  },
+  {
+   "titulek": "Trump tlačil na Zelenského, aby jednal s Putinem v Moskvě, píše Financial Times",
+   "zdroj": "Deník.cz",
+   "odkaz": "https://www.denik.cz/evropa/trump-tlacil-na-zelenskeho-aby-jednal-s-putinem-v-moskve-pise-financial-times/?utm_source=rss&utm_medium=feed-vse&utm_campaign=www.denik.cz&utm_content=evropa",
+   "cas": "2026-12-12T19:39+00:00"
+  },
+  {
+   "titulek": "Česko nabízí Srbsku pomoc po výbuchu. Babiš i Pavel napsali stejná slova soucitu",
+   "zdroj": "Seznam Zprávy",
+   "odkaz": "https://www.seznamzpravy.cz/clanek/domaci-cesko-nabizi-srbsku-pomoc-po-vybuchu-babis-i-pavel-napsali-stejna-slova-soucitu-322791",
+   "cas": "2026-12-12T18:50+00:00"
+  },
+  {
+   "titulek": "Belgický král přijal demisi vlády, premiér ji podal kvůli neshodám vládních stran na škrtech v rozpočtu",
+   "zdroj": "iROZHLAS",
+   "odkaz": "https://www.irozhlas.cz/zpravy-svet/belgicky-kral-prijal-demisi-vlady-premier-ji-podal-kvuli-neshodam-vladnich-stran_2612121704_lhv",
+   "cas": "2026-12-12T16:04+00:00"
+  },
+  {
+   "titulek": "Kyberúřadu jsme přidali, tvrdí Metnar i Babiš. Reálně mu rozpočet klesne",
+   "zdroj": "Seznam Zprávy",
+   "odkaz": "https://www.seznamzpravy.cz/clanek/domaci-kauzy-kyberuradu-jsme-pridali-tvrdi-metnar-i-babis-realne-mu-rozpocet-klesne-322774",
+   "cas": "2026-12-12T15:01+00:00"
+  },
+  {
+   "titulek": "Historicky jsme jako společnost ušli dlouhou cestu. Ale nevěříme si, a to nás rozděluje, říká ChemiS",
+   "zdroj": "iROZHLAS",
+   "odkaz": "https://www.irozhlas.cz/zpravy-domov/historicky-jsme-jako-spolecnost-usli-dlouhou-cestu-ale-neverime-si-a-nas_2612121521_cen",
+   "cas": "2026-12-12T14:21+00:00"
+  },
+  {
+   "titulek": "Stehlíka bych vyhodil ještě drsněji, říká Macinka k odvolání ředitele Lidic",
+   "zdroj": "Seznam Zprávy",
+   "odkaz": "https://www.seznamzpravy.cz/clanek/domaci-politika-zadny-uceny-z-nebe-nespadl-ale-snazime-se-rika-macinka-po-roce-ve-vlade-322767",
+   "cas": "2026-12-12T11:07+00:00"
+  },
+  {
+   "titulek": "Vnitro po kyberútoku obnovilo systémy evidence obyvatel či vydávání dokladů",
+   "zdroj": "Seznam Zprávy",
+   "odkaz": "https://www.seznamzpravy.cz/clanek/domaci-zivot-v-cesku-vnitro-po-kyberutoku-obnovilo-systemy-evidence-obyvatel-ci-vydavani-dokladu-322778",
+   "cas": "2026-12-12T11:05+00:00"
+  }
+ ]
+}
