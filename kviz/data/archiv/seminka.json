@@ -5516,6 +5516,20 @@
 "hodnota": 2.5
 },
 {
+"tyden": "2020-W35",
+"datum": "2020-08-25",
+"c": 14,
+"kolo": 2,
+"tema": 3,
+"kat": "hadanky",
+"typ": "otevrena",
+"q": "Popleta, nešikovný člověk + in...",
+"a": "tuřín",
+"uspesnost": null,
+"taktika": false,
+"hodnota": 2.5
+},
+{
 "tyden": "2020-W37",
 "datum": "2020-09-08",
 "c": 37,
@@ -6715,6 +6729,20 @@
 "typ": "otevrena",
 "q": "V poslední otázce hledáme náze...",
 "a": "Tři veteráni",
+"uspesnost": null,
+"taktika": false,
+"hodnota": 2.5
+},
+{
+"tyden": "2023-W45",
+"datum": "2023-11-09",
+"c": 43,
+"kolo": 5,
+"tema": 9,
+"kat": "zemepis",
+"typ": "otevrena",
+"q": "Poznejte evropské město.",
+"a": "Turín",
 "uspesnost": null,
 "taktika": false,
 "hodnota": 2.5
@@ -8022,6 +8050,20 @@
 "hodnota": 2.0847272727272728
 },
 {
+"tyden": "2026-W50",
+"datum": "2026-12-09",
+"c": 12,
+"kolo": 2,
+"tema": 3,
+"kat": "mix",
+"typ": "otevrena",
+"q": "Které příjmení vědce, jehož po...",
+"a": "Turing",
+"uspesnost": 68.22,
+"taktika": false,
+"hodnota": 2.0778181818181816
+},
+{
 "tyden": "2026-W33",
 "datum": "2026-08-11",
 "c": 8,
@@ -9053,20 +9095,6 @@
 "typ": "otevrena",
 "q": "V tomto tématu na nás čekají r...",
 "a": "Arménie",
-"uspesnost": null,
-"taktika": false,
-"hodnota": 2.0
-},
-{
-"tyden": "2020-W35",
-"datum": "2020-08-25",
-"c": 14,
-"kolo": 2,
-"tema": 3,
-"kat": "hadanky",
-"typ": "otevrena",
-"q": "Popleta, nešikovný člověk + in...",
-"a": "tuřín",
 "uspesnost": null,
 "taktika": false,
 "hodnota": 2.0
@@ -12082,20 +12110,6 @@
 "hodnota": 2.0
 },
 {
-"tyden": "2023-W45",
-"datum": "2023-11-09",
-"c": 43,
-"kolo": 5,
-"tema": 9,
-"kat": "zemepis",
-"typ": "otevrena",
-"q": "Poznejte evropské město.",
-"a": "Turín",
-"uspesnost": null,
-"taktika": false,
-"hodnota": 2.0
-},
-{
 "tyden": "2023-W46",
 "datum": "2023-11-14",
 "c": 17,
@@ -13984,6 +13998,20 @@
 "uspesnost": 76.85,
 "taktika": false,
 "hodnota": 1.920909090909091
+},
+{
+"tyden": "2026-W28",
+"datum": "2026-07-10",
+"c": 25,
+"kolo": 3,
+"tema": 5,
+"kat": "jidlo",
+"typ": "otevrena",
+"q": "Na závěr se podíváme na zeleni...",
+"a": "tuřín",
+"uspesnost": 76.92,
+"taktika": false,
+"hodnota": 1.9196363636363636
 },
 {
 "tyden": "2026-W30",
@@ -20316,6 +20344,20 @@
 {
 "tyden": "2021-W46",
 "datum": "2021-11-17",
+"c": 8,
+"kolo": 1,
+"tema": 2,
+"kat": "film",
+"typ": "obrazek",
+"q": "Zde vidíme dvě fotografie jedn...",
+"a": "Shirley Temple (provdaná Black)",
+"uspesnost": null,
+"taktika": false,
+"hodnota": 1.5
+},
+{
+"tyden": "2021-W46",
+"datum": "2021-11-17",
 "c": 11,
 "kolo": 2,
 "tema": 3,
@@ -21135,6 +21177,20 @@
 "typ": "otevrena",
 "q": "V nadmořské výšce 1 380 m n.m....",
 "a": "Bečva",
+"uspesnost": null,
+"taktika": false,
+"hodnota": 1.5
+},
+{
+"tyden": "2022-W05",
+"datum": "2022-02-03",
+"c": 35,
+"kolo": 4,
+"tema": 7,
+"kat": "cesko",
+"typ": "otevrena",
+"q": "V roce 2016 vznikl v Olomoucké...",
+"a": "Velké Losiny",
 "uspesnost": null,
 "taktika": false,
 "hodnota": 1.5
@@ -26614,6 +26670,20 @@
 "hodnota": 1.5
 },
 {
+"tyden": "2023-W41",
+"datum": "2023-10-11",
+"c": 44,
+"kolo": 5,
+"tema": 9,
+"kat": "priroda",
+"typ": "obrazek",
+"q": "Sova na obrázku má druhové jmé...",
+"a": "puštík",
+"uspesnost": null,
+"taktika": false,
+"hodnota": 1.5
+},
+{
 "tyden": "2023-W42",
 "datum": "2023-10-18",
 "c": 10,
@@ -29946,6 +30016,20 @@
 "hodnota": 1.5
 },
 {
+"tyden": "2024-W43",
+"datum": "2024-10-22",
+"c": 45,
+"kolo": 5,
+"tema": 9,
+"kat": "cesko",
+"typ": "otevrena",
+"q": "Který císař nechal v Novém krá...",
+"a": "Rudolf II.",
+"uspesnost": null,
+"taktika": false,
+"hodnota": 1.5
+},
+{
 "tyden": "2024-W44",
 "datum": "2024-10-30",
 "c": 8,
@@ -30529,6 +30613,20 @@
 "typ": "otevrena",
 "q": "Během letu z Paříže do Londýna...",
 "a": "Jane Birkin",
+"uspesnost": null,
+"taktika": false,
+"hodnota": 1.5
+},
+{
+"tyden": "2025-W02",
+"datum": "2025-01-08",
+"c": 19,
+"kolo": 2,
+"tema": 4,
+"kat": "literatura",
+"typ": "otevrena",
+"q": "Jak se česky nazývá literární...",
+"a": "Stokorcový",
 "uspesnost": null,
 "taktika": false,
 "hodnota": 1.5
@@ -32480,20 +32578,6 @@
 "hodnota": 1.4203636363636365
 },
 {
-"tyden": "2026-W28",
-"datum": "2026-07-10",
-"c": 25,
-"kolo": 3,
-"tema": 5,
-"kat": "jidlo",
-"typ": "otevrena",
-"q": "Na závěr se podíváme na zeleni...",
-"a": "tuřín",
-"uspesnost": 76.92,
-"taktika": false,
-"hodnota": 1.4196363636363636
-},
-{
 "tyden": "2025-W43",
 "datum": "2025-10-23",
 "c": 36,
@@ -33894,6 +33978,20 @@
 "hodnota": 1.1612727272727272
 },
 {
+"tyden": "2026-W50",
+"datum": "2026-12-09",
+"c": 6,
+"kolo": 1,
+"tema": 2,
+"kat": "mix",
+"typ": "otevrena",
+"q": "V tomto tématu se zaměříme na...",
+"a": "Pustina",
+"uspesnost": 63.66,
+"taktika": false,
+"hodnota": 1.1607272727272728
+},
+{
 "tyden": "2025-W39",
 "datum": "2025-09-24",
 "c": 25,
@@ -34016,6 +34114,20 @@
 "q": "Tento mlýn se nachází v obci N...",
 "a": "Na samotě u lesa",
 "uspesnost": 92.56,
+"taktika": false,
+"hodnota": 1.1352727272727272
+},
+{
+"tyden": "2026-W50",
+"datum": "2026-12-09",
+"c": 31,
+"kolo": 4,
+"tema": 7,
+"kat": "hadanky",
+"typ": "otevrena",
+"q": "Výraz Mary Jane či Mary Janes...",
+"a": "Shirley Temple",
+"uspesnost": 65.06,
 "taktika": false,
 "hodnota": 1.1352727272727272
 },
@@ -60034,20 +60146,6 @@
 {
 "tyden": "2021-W46",
 "datum": "2021-11-17",
-"c": 8,
-"kolo": 1,
-"tema": 2,
-"kat": "film",
-"typ": "obrazek",
-"q": "Zde vidíme dvě fotografie jedn...",
-"a": "Shirley Temple (provdaná Black)",
-"uspesnost": null,
-"taktika": false,
-"hodnota": 1.0
-},
-{
-"tyden": "2021-W46",
-"datum": "2021-11-17",
 "c": 9,
 "kolo": 1,
 "tema": 2,
@@ -62631,20 +62729,6 @@
 "typ": "otevrena",
 "q": "Největší rašeliniště Moravy a...",
 "a": "Rejvíz",
-"uspesnost": null,
-"taktika": false,
-"hodnota": 1.0
-},
-{
-"tyden": "2022-W05",
-"datum": "2022-02-03",
-"c": 35,
-"kolo": 4,
-"tema": 7,
-"kat": "cesko",
-"typ": "otevrena",
-"q": "V roce 2016 vznikl v Olomoucké...",
-"a": "Velké Losiny",
 "uspesnost": null,
 "taktika": false,
 "hodnota": 1.0
@@ -86942,20 +87026,6 @@
 {
 "tyden": "2023-W41",
 "datum": "2023-10-11",
-"c": 44,
-"kolo": 5,
-"tema": 9,
-"kat": "priroda",
-"typ": "obrazek",
-"q": "Sova na obrázku má druhové jmé...",
-"a": "puštík",
-"uspesnost": null,
-"taktika": false,
-"hodnota": 1.0
-},
-{
-"tyden": "2023-W41",
-"datum": "2023-10-11",
 "c": 45,
 "kolo": 5,
 "tema": 9,
@@ -102188,20 +102258,6 @@
 {
 "tyden": "2024-W43",
 "datum": "2024-10-22",
-"c": 45,
-"kolo": 5,
-"tema": 9,
-"kat": "cesko",
-"typ": "otevrena",
-"q": "Který císař nechal v Novém krá...",
-"a": "Rudolf II.",
-"uspesnost": null,
-"taktika": false,
-"hodnota": 1.0
-},
-{
-"tyden": "2024-W43",
-"datum": "2024-10-22",
 "c": 46,
 "kolo": 5,
 "tema": 10,
@@ -104421,20 +104477,6 @@
 "typ": "otevrena",
 "q": "V taxonomii jsou vačnatci jedn...",
 "a": "placenta",
-"uspesnost": null,
-"taktika": false,
-"hodnota": 1.0
-},
-{
-"tyden": "2025-W02",
-"datum": "2025-01-08",
-"c": 19,
-"kolo": 2,
-"tema": 4,
-"kat": "literatura",
-"typ": "otevrena",
-"q": "Jak se česky nazývá literární...",
-"a": "Stokorcový",
 "uspesnost": null,
 "taktika": false,
 "hodnota": 1.0
@@ -112686,6 +112728,20 @@
 "hodnota": 0.9409090909090909
 },
 {
+"tyden": "2026-W50",
+"datum": "2026-12-09",
+"c": 30,
+"kolo": 3,
+"tema": 6,
+"kat": "hudba",
+"typ": "otevrena",
+"q": "Jak se jmenuje kapela, jejíž p...",
+"a": "Chinaski; Měl bych si boty zout",
+"uspesnost": 41.7,
+"taktika": false,
+"hodnota": 0.9400000000000001
+},
+{
 "tyden": "2026-W34",
 "datum": "2026-08-20",
 "c": 26,
@@ -112824,6 +112880,20 @@
 "uspesnost": 41.5,
 "taktika": false,
 "hodnota": 0.9363636363636364
+},
+{
+"tyden": "2026-W50",
+"datum": "2026-12-09",
+"c": 16,
+"kolo": 2,
+"tema": 4,
+"kat": "mix",
+"typ": "otevrena",
+"q": "Vítězné téma facebookové hlaso...",
+"a": "David Copperfield; Criss Angel",
+"uspesnost": 41.49,
+"taktika": false,
+"hodnota": 0.9361818181818182
 },
 {
 "tyden": "2025-W37",
@@ -113759,6 +113829,20 @@
 "typ": "otevrena",
 "q": "Na fotce vidíme Alberta Einste...",
 "a": "fotoelektrického jevu",
+"uspesnost": 39.59,
+"taktika": false,
+"hodnota": 0.9016363636363637
+},
+{
+"tyden": "2026-W50",
+"datum": "2026-12-09",
+"c": 13,
+"kolo": 2,
+"tema": 3,
+"kat": "mix",
+"typ": "otevrena",
+"q": "Rodové jméno oblíbené okrasné...",
+"a": "pelargonie",
 "uspesnost": 39.59,
 "taktika": false,
 "hodnota": 0.9016363636363637
@@ -115190,6 +115274,20 @@
 "uspesnost": 53.27,
 "taktika": false,
 "hodnota": 0.8496363636363635
+},
+{
+"tyden": "2026-W50",
+"datum": "2026-12-09",
+"c": 34,
+"kolo": 4,
+"tema": 7,
+"kat": "veda",
+"typ": "otevrena",
+"q": "Uveďte celé jméno interpretky,...",
+"a": "Alanis Morissette",
+"uspesnost": 53.32,
+"taktika": false,
+"hodnota": 0.8487272727272728
 },
 {
 "tyden": "2026-W41",
@@ -117964,6 +118062,20 @@
 "hodnota": 0.7534545454545454
 },
 {
+"tyden": "2026-W50",
+"datum": "2026-12-09",
+"c": 19,
+"kolo": 2,
+"tema": 4,
+"kat": "mix",
+"typ": "otevrena",
+"q": "Čarodějnické procesy se území...",
+"a": "Velké Losiny",
+"uspesnost": 86.07,
+"taktika": false,
+"hodnota": 0.7532727272727274
+},
+{
 "tyden": "2026-W05",
 "datum": "2026-01-29",
 "c": 14,
@@ -119084,6 +119196,20 @@
 "hodnota": 0.7127272727272728
 },
 {
+"tyden": "2026-W50",
+"datum": "2026-12-09",
+"c": 15,
+"kolo": 2,
+"tema": 3,
+"kat": "mix",
+"typ": "otevrena",
+"q": "Na závěr tématu bude vaším úko...",
+"a": "podrobnost",
+"uspesnost": 60.8,
+"taktika": false,
+"hodnota": 0.7127272727272728
+},
+{
 "tyden": "2026-W42",
 "datum": "2026-10-15",
 "c": 25,
@@ -119572,6 +119698,20 @@
 "uspesnost": 28.29,
 "taktika": false,
 "hodnota": 0.6961818181818182
+},
+{
+"tyden": "2026-W50",
+"datum": "2026-12-09",
+"c": 26,
+"kolo": 3,
+"tema": 6,
+"kat": "hudba",
+"typ": "otevrena",
+"q": "Napište jméno kapely a písně,...",
+"a": "Depeche Mode; Walking in My Shoes",
+"uspesnost": 61.78,
+"taktika": false,
+"hodnota": 0.6949090909090909
 },
 {
 "tyden": "2026-W19",
@@ -121016,6 +121156,20 @@
 "hodnota": 0.6470909090909092
 },
 {
+"tyden": "2026-W50",
+"datum": "2026-12-09",
+"c": 29,
+"kolo": 3,
+"tema": 6,
+"kat": "hudba",
+"typ": "otevrena",
+"q": "Jak si říká rapper z následují...",
+"a": "Leo / Leo Beránek",
+"uspesnost": 25.58,
+"taktika": false,
+"hodnota": 0.6469090909090909
+},
+{
 "tyden": "2026-W48",
 "datum": "2026-11-26",
 "c": 49,
@@ -121856,6 +122010,20 @@
 "hodnota": 0.6174545454545455
 },
 {
+"tyden": "2026-W50",
+"datum": "2026-12-09",
+"c": 42,
+"kolo": 5,
+"tema": 9,
+"kat": "jidlo",
+"typ": "otevrena",
+"q": "Budova pražského pivovaru Bran...",
+"a": "Moucha",
+"uspesnost": 23.92,
+"taktika": false,
+"hodnota": 0.6167272727272728
+},
+{
 "tyden": "2026-W41",
 "datum": "2026-10-06",
 "c": 17,
@@ -122650,6 +122818,20 @@
 "q": "Ve třetí otázce hádejte příslo...",
 "a": "Láska hory přenáší.",
 "uspesnost": 96.85,
+"taktika": false,
+"hodnota": 0.6
+},
+{
+"tyden": "2026-W50",
+"datum": "2026-12-09",
+"c": 17,
+"kolo": 2,
+"tema": 4,
+"kat": "historie",
+"typ": "otevrena",
+"q": "Na dvoře kterého českého krále...",
+"a": "Rudolfa II.",
+"uspesnost": 98.64,
 "taktika": false,
 "hodnota": 0.6
 },
@@ -123942,6 +124124,20 @@
 "hodnota": 0.5314545454545455
 },
 {
+"tyden": "2026-W50",
+"datum": "2026-12-09",
+"c": 35,
+"kolo": 4,
+"tema": 7,
+"kat": "mix",
+"typ": "otevrena",
+"q": "María Juana, v překladu do ang...",
+"a": "Inter Miami CF",
+"uspesnost": 70.78,
+"taktika": false,
+"hodnota": 0.5312727272727272
+},
+{
 "tyden": "2026-W19",
 "datum": "2026-05-07",
 "c": 28,
@@ -124276,6 +124472,20 @@
 "uspesnost": 71.55,
 "taktika": false,
 "hodnota": 0.5172727272727273
+},
+{
+"tyden": "2026-W50",
+"datum": "2026-12-09",
+"c": 23,
+"kolo": 3,
+"tema": 5,
+"kat": "historie",
+"typ": "otevrena",
+"q": "S pamětí jdou ruku v ruce i mn...",
+"a": "Ivan (či jiné jméno začínající na I); římské číslice",
+"uspesnost": 71.57,
+"taktika": false,
+"hodnota": 0.516909090909091
 },
 {
 "tyden": "2026-W10",
@@ -126504,6 +126714,20 @@
 "hodnota": 0.44600000000000006
 },
 {
+"tyden": "2026-W50",
+"datum": "2026-12-09",
+"c": 33,
+"kolo": 4,
+"tema": 7,
+"kat": "film",
+"typ": "otevrena",
+"q": "Mary Jane je postava, která se...",
+"a": "Watson",
+"uspesnost": 75.49,
+"taktika": false,
+"hodnota": 0.4456363636363637
+},
+{
 "tyden": "2026-W05",
 "datum": "2026-01-29",
 "c": 15,
@@ -126768,6 +126992,20 @@
 "uspesnost": 76.38,
 "taktika": false,
 "hodnota": 0.42945454545454553
+},
+{
+"tyden": "2026-W50",
+"datum": "2026-12-09",
+"c": 11,
+"kolo": 2,
+"tema": 3,
+"kat": "hadanky",
+"typ": "otevrena",
+"q": "Budete hledat slova, v nichž s...",
+"a": "Agricola",
+"uspesnost": 76.42,
+"taktika": false,
+"hodnota": 0.42872727272727273
 },
 {
 "tyden": "2026-W15",
@@ -127146,6 +127384,20 @@
 "uspesnost": 77.32,
 "taktika": false,
 "hodnota": 0.4123636363636365
+},
+{
+"tyden": "2026-W50",
+"datum": "2026-12-09",
+"c": 47,
+"kolo": 5,
+"tema": 10,
+"kat": "priroda",
+"typ": "obrazek",
+"q": "V tomto komiksovém obrázku jsm...",
+"a": "ptakopysk; ptakořitní",
+"uspesnost": 12.68,
+"taktika": false,
+"hodnota": 0.4123636363636364
 },
 {
 "tyden": "2026-W45",
@@ -127792,6 +128044,20 @@
 "hodnota": 0.38363636363636366
 },
 {
+"tyden": "2026-W50",
+"datum": "2026-12-09",
+"c": 36,
+"kolo": 4,
+"tema": 8,
+"kat": "veda",
+"typ": "otevrena",
+"q": "Tato technologie bývala běžnou...",
+"a": "infračervený port / IrDA",
+"uspesnost": 78.9,
+"taktika": false,
+"hodnota": 0.38363636363636355
+},
+{
 "tyden": "2026-W47",
 "datum": "2026-11-19",
 "c": 41,
@@ -128002,6 +128268,20 @@
 "hodnota": 0.3761818181818182
 },
 {
+"tyden": "2026-W50",
+"datum": "2026-12-09",
+"c": 43,
+"kolo": 5,
+"tema": 9,
+"kat": "mix",
+"typ": "otevrena",
+"q": "Minipivovary se snaží zaujmout...",
+"a": "koriandr",
+"uspesnost": 79.33,
+"taktika": false,
+"hodnota": 0.37581818181818183
+},
+{
 "tyden": "2026-W06",
 "datum": "2026-02-05",
 "c": 28,
@@ -128100,6 +128380,20 @@
 "hodnota": 0.36545454545454537
 },
 {
+"tyden": "2026-W50",
+"datum": "2026-12-09",
+"c": 14,
+"kolo": 2,
+"tema": 3,
+"kat": "priroda",
+"typ": "otevrena",
+"q": "Jistý název druhu ořechu v sob...",
+"a": "makadamie",
+"uspesnost": 80.11,
+"taktika": false,
+"hodnota": 0.36163636363636364
+},
+{
 "tyden": "2026-W07",
 "datum": "2026-02-12",
 "c": 34,
@@ -128168,6 +128462,20 @@
 "uspesnost": 80.33,
 "taktika": false,
 "hodnota": 0.35763636363636364
+},
+{
+"tyden": "2026-W50",
+"datum": "2026-12-09",
+"c": 28,
+"kolo": 3,
+"tema": 6,
+"kat": "hadanky",
+"typ": "otevrena",
+"q": "Doplňte 6 slov, která následuj...",
+"a": "sednem do kočáru ty a já",
+"uspesnost": 80.47,
+"taktika": false,
+"hodnota": 0.3550909090909091
 },
 {
 "tyden": "2025-W34",
@@ -128742,6 +129050,20 @@
 "uspesnost": 81.91,
 "taktika": false,
 "hodnota": 0.32890909090909093
+},
+{
+"tyden": "2026-W50",
+"datum": "2026-12-09",
+"c": 49,
+"kolo": 5,
+"tema": 10,
+"kat": "priroda",
+"typ": "otevrena",
+"q": "Ke které události v českých dě...",
+"a": "Atentát na Heydricha; 1942",
+"uspesnost": 81.93,
+"taktika": false,
+"hodnota": 0.3285454545454545
 },
 {
 "tyden": "2026-W34",
@@ -129416,6 +129738,20 @@
 "hodnota": 0.2976363636363637
 },
 {
+"tyden": "2026-W50",
+"datum": "2026-12-09",
+"c": 9,
+"kolo": 1,
+"tema": 2,
+"kat": "mix",
+"typ": "obrazek",
+"q": "Teď uvidíte ukázku z krimináln...",
+"a": "Metoda Markovič: Hojer",
+"uspesnost": 83.65,
+"taktika": false,
+"hodnota": 0.29727272727272713
+},
+{
 "tyden": "2025-W46",
 "datum": "2025-11-11",
 "c": 26,
@@ -129456,6 +129792,20 @@
 "uspesnost": 83.69,
 "taktika": false,
 "hodnota": 0.29654545454545456
+},
+{
+"tyden": "2026-W50",
+"datum": "2026-12-09",
+"c": 48,
+"kolo": 5,
+"tema": 10,
+"kat": "priroda",
+"typ": "otevrena",
+"q": "Tentokrát vás půlbodem odměním...",
+"a": "G. J. Mendel; základní zákony dědičnosti",
+"uspesnost": 83.8,
+"taktika": false,
+"hodnota": 0.29454545454545455
 },
 {
 "tyden": "2026-W38",
@@ -129806,6 +130156,20 @@
 "uspesnost": 84.62,
 "taktika": false,
 "hodnota": 0.27963636363636357
+},
+{
+"tyden": "2026-W50",
+"datum": "2026-12-09",
+"c": 38,
+"kolo": 4,
+"tema": 8,
+"kat": "mix",
+"typ": "otevrena",
+"q": "Jak se jmenoval předchůdce dne...",
+"a": "Paegas",
+"uspesnost": 84.63,
+"taktika": false,
+"hodnota": 0.2794545454545455
 },
 {
 "tyden": "2026-W45",
