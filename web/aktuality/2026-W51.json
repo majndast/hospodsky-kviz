@@ -1,0 +1,554 @@
+{
+ "tyden": "2026-W51",
+ "od": "2026-12-14",
+ "do": "2026-12-20",
+ "vytvoreno": "2026-12-21T13:20+01:00",
+ "zpusob": "titulky",
+ "otazky": [
+  {
+   "q": "Doplňte titulek z minulého týdne: „Ostrava bude mít příští rok vyšší rozpočet než letos, _____“",
+   "a": "B",
+   "alt": [],
+   "info": "Novinky.cz, 16. 12.",
+   "odkaz": "https://www.novinky.cz/clanek/ekonomika-ostrava-bude-mit-pristi-rok-vyssi-rozpocet-nez-letos-176-miliardy-40614264",
+   "moznosti": [
+    "5,5 miliardy",
+    "17,6 miliardy",
+    "703,2 milionu",
+    "7,5 miliardy"
+   ],
+   "id": "akt-d6190113",
+   "kat": "aktuality"
+  },
+  {
+   "q": "Doplňte titulek z minulého týdne: „Potvrzeno. Světový šampionát hokejistek do _____ bude v Ostravě bez Rusek“",
+   "a": "18 let",
+   "alt": [],
+   "info": "iDNES Sport, 16. 12.",
+   "odkaz": "https://www.idnes.cz/hokej/reprezentace/potvrzeno-svetovy-sampionat-hokejistek-do-18-let-bude-v-ostrave-bez-rusek.A261216_170958_reprezentace_tit#utm_source=rss&utm_medium=feed&utm_campaign=sport&utm_content=main",
+   "id": "akt-08fffccf",
+   "kat": "aktuality"
+  },
+  {
+   "q": "Doplňte titulek z minulého týdne: „O kompetenční žalobě prezidenta by _____ soud mohl rozhodnout v lednu, řekl Baxa“",
+   "a": "D",
+   "alt": [],
+   "info": "iROZHLAS, 20. 12.",
+   "odkaz": "https://www.irozhlas.cz/zpravy-domov/o-kompetencni-zalobe-prezidenta-ustavni-soud-mohl-rozhodnout-v-lednu-rekl-baxa_2612202035_bod",
+   "moznosti": [
+    "Výtoni",
+    "Antarktidě",
+    "Ostravě",
+    "Ústavní"
+   ],
+   "id": "akt-357e90e0",
+   "kat": "aktuality"
+  },
+  {
+   "q": "Doplňte titulek z minulého týdne: „Škodu za více než _____ korun způsobil noční požár kamionů v Pardubicích“",
+   "a": "100 milionů",
+   "alt": [],
+   "info": "Seznam Zprávy, 20. 12.",
+   "odkaz": "https://www.seznamzpravy.cz/clanek/domaci-zivot-v-cesku-skodu-za-vice-nez-100-milionu-korun-zpusobil-nocni-pozar-kamionu-v-pardubicich-323439",
+   "id": "akt-74c02827",
+   "kat": "aktuality"
+  },
+  {
+   "q": "Doplňte titulek z minulého týdne: „Druhý útok za tři dny. Ukrajina znovu udeřila na _____ most, doprava stojí“",
+   "a": "D",
+   "alt": [],
+   "info": "Aktuálně.cz, 20. 12.",
+   "odkaz": "https://zpravy.aktualne.cz/zahranici/druhy-utok-za-tri-dny-ukrajina-znovu-uderila-na-krymsky-most-doprava-stoji/r~aaa29e99edb596b024eb678dfd6df6fe/",
+   "moznosti": [
+    "Vánoci",
+    "Neptunem",
+    "Bělorusku",
+    "Krymský"
+   ],
+   "id": "akt-4bfcb81b",
+   "kat": "aktuality"
+  },
+  {
+   "q": "Doplňte titulek z minulého týdne: „Protivládní demonstrace v izraelském _____ se zúčastnilo přes osm tisíc lidí. Zasahovala policie“",
+   "a": "Tel Avivu",
+   "alt": [],
+   "info": "iROZHLAS, 20. 12.",
+   "odkaz": "https://www.irozhlas.cz/zpravy-svet/protivladni-demonstrace-v-izraelskem-tel-avivu-se-zucastnilo-pres-osm-tisic-lidi_2612200721_tez",
+   "id": "akt-7b054fa8",
+   "kat": "aktuality"
+  },
+  {
+   "q": "Doplňte titulek z minulého týdne: „Mangione dostal za zastřelení šéfa pojišťovny UnitedHealthcare trest víc než _____“",
+   "a": "B",
+   "alt": [],
+   "info": "Seznam Zprávy, 18. 12.",
+   "odkaz": "https://www.seznamzpravy.cz/clanek/zahranicni-mangione-si-zaslouzi-dozivoti-uvedla-manzelka-zastreleneho-sefa-unitedhealthcare-323370",
+   "moznosti": [
+    "84 let",
+    "35 let",
+    "22 let",
+    "12 let"
+   ],
+   "id": "akt-ab429b12",
+   "kat": "aktuality"
+  },
+  {
+   "q": "Doplňte titulek z minulého týdne: „Brno dalo Plzni šanci, pak ale zabralo. Měsíc se bude muset obejít bez _____“",
+   "a": "Křivánka",
+   "alt": [],
+   "info": "iDNES Sport, 18. 12.",
+   "odkaz": "https://www.idnes.cz/sport/basket/nbl-brno-plzen-17-kolo-zpravodajstvi.A261218_202848_sport-basket_kazdt#utm_source=rss&utm_medium=feed&utm_campaign=sport&utm_content=main",
+   "id": "akt-bf3ceb84",
+   "kat": "aktuality"
+  },
+  {
+   "q": "Doplňte titulek z minulého týdne: „Ve válce přišel o obě ruce, na protézy se mu složili Češi. Ukrajinec _____ chce být znovu samostatný“",
+   "a": "B",
+   "alt": [],
+   "info": "iROZHLAS, 17. 12.",
+   "odkaz": "https://www.irozhlas.cz/zpravy-domov/ve-valce-prisel-o-obe-ruce-na-protezy-se-mu-slozili-cesi-ukrajinec-artem-chce_2612170805_mst",
+   "moznosti": [
+    "Verdunu",
+    "Artem",
+    "Drastil",
+    "Neobvyklý"
+   ],
+   "id": "akt-1d109047",
+   "kat": "aktuality"
+  },
+  {
+   "q": "Doplňte titulek z minulého týdne: „Zastupováním Macinky jsem se pokusil spojit společnost, tvrdí _____“",
+   "a": "Cyril Svoboda",
+   "alt": [],
+   "info": "Seznam Zprávy, 16. 12.",
+   "odkaz": "https://www.seznamzpravy.cz/clanek/domaci-politika-cyril-svoboda-vstupoval-jsem-do-jine-kdu-csl-at-se-grolich-chova-jako-premier-323052",
+   "id": "akt-94b06bb1",
+   "kat": "aktuality"
+  },
+  {
+   "q": "Doplňte titulek z minulého týdne: „Není jasné, kdo stojí za kyberútokem na vnitro, ale lze to tušit, řekl _____“",
+   "a": "C",
+   "alt": [],
+   "info": "ČT24, 15. 12.",
+   "odkaz": "https://ct24.ceskatelevize.cz/clanek/domaci/bezpecnostni-rada-statu-projedna-okolnosti-kyberutoku-na-ministerstvo-vnitra-380482",
+   "moznosti": [
+    "Zlínsku",
+    "Středozemi",
+    "Babiš",
+    "Alpách"
+   ],
+   "id": "akt-5486a398",
+   "kat": "aktuality"
+  },
+  {
+   "q": "Doplňte titulek z minulého týdne: „I _____ se dá porazit. Cyril Svoboda o možné kandidatuře na Hrad i o Rusku“",
+   "a": "Petr Pavel",
+   "alt": [],
+   "info": "iDNES Zprávy, 20. 12.",
+   "odkaz": "https://www.idnes.cz/zpravy/domaci/i-petr-pavel-se-da-porazit-cyril-svoboda-o-mozne-kandidature-na-hrad-i-o-rusku.A261220_191449_domaci_bury#utm_source=rss&utm_medium=feed&utm_campaign=zpravodaj&utm_content=main",
+   "id": "akt-26e94c76",
+   "kat": "aktuality"
+  },
+  {
+   "q": "Doplňte titulek z minulého týdne: „Z cizinců sousedé. Německé _____ naděje slaví deset let, stále budí pochybnosti“",
+   "a": "A",
+   "alt": [],
+   "info": "iDNES Zprávy, 20. 12.",
+   "odkaz": "https://www.idnes.cz/zpravy/zahranicni/z-cizincu-sousede-nemecke-domy-nadeje-slavi-deset-let-stale-budi-pochybnosti.A261210_131717_zahranicni_bro#utm_source=rss&utm_medium=feed&utm_campaign=zpravodaj&utm_content=main",
+   "moznosti": [
+    "Domy",
+    "Moskva",
+    "Sněmovně",
+    "Pinocchio"
+   ],
+   "id": "akt-62ec8d31",
+   "kat": "aktuality"
+  },
+  {
+   "q": "Doplňte titulek z minulého týdne: „Protest proti okupaci Československa ho dostal do vězení. V divadle mě vítali jako hrdinu, vzpomíná _____“",
+   "a": "Andrzej Seweryn",
+   "alt": [],
+   "info": "Novinky.cz, 20. 12.",
+   "odkaz": "https://www.novinky.cz/clanek/kultura-filmy-serialy-protest-proti-okupaci-ceskoslovenska-ho-dostal-do-vezeni-v-divadle-me-vitali-jako-hrdinu-vzpomina-andrzej-seweryn-40613473",
+   "id": "akt-f7188d34",
+   "kat": "aktuality"
+  },
+  {
+   "q": "Doplňte titulek z minulého týdne: „Orlen po kybernetickém útoku obnovil provoz všech _____ čerpacích stanic v Litvě“",
+   "a": "C",
+   "alt": [],
+   "info": "Seznam Zprávy, 19. 12.",
+   "odkaz": "https://www.seznamzpravy.cz/clanek/zahranicni-orlen-po-kybernetickem-utoku-obnovil-provoz-vsech-30-cerpacich-stanic-v-litve-323393",
+   "moznosti": [
+    "50",
+    "2026.",
+    "30",
+    "36."
+   ],
+   "id": "akt-172b0862",
+   "kat": "aktuality"
+  }
+ ],
+ "prehled": [
+  {
+   "titulek": "Ostrava bude mít příští rok vyšší rozpočet než letos, 17,6 miliardy",
+   "zdroj": "Novinky.cz",
+   "odkaz": "https://www.novinky.cz/clanek/ekonomika-ostrava-bude-mit-pristi-rok-vyssi-rozpocet-nez-letos-176-miliardy-40614264",
+   "cas": "2026-12-16T19:46+00:00"
+  },
+  {
+   "titulek": "Potvrzeno. Světový šampionát hokejistek do 18 let bude v Ostravě bez Rusek",
+   "zdroj": "iDNES Sport",
+   "odkaz": "https://www.idnes.cz/hokej/reprezentace/potvrzeno-svetovy-sampionat-hokejistek-do-18-let-bude-v-ostrave-bez-rusek.A261216_170958_reprezentace_tit#utm_source=rss&utm_medium=feed&utm_campaign=sport&utm_content=main",
+   "cas": "2026-12-16T18:03+00:00"
+  },
+  {
+   "titulek": "O kompetenční žalobě prezidenta by Ústavní soud mohl rozhodnout v lednu, řekl Baxa",
+   "zdroj": "iROZHLAS",
+   "odkaz": "https://www.irozhlas.cz/zpravy-domov/o-kompetencni-zalobe-prezidenta-ustavni-soud-mohl-rozhodnout-v-lednu-rekl-baxa_2612202035_bod",
+   "cas": "2026-12-20T19:35+00:00"
+  },
+  {
+   "titulek": "Škodu za více než 100 milionů korun způsobil noční požár kamionů v Pardubicích",
+   "zdroj": "Seznam Zprávy",
+   "odkaz": "https://www.seznamzpravy.cz/clanek/domaci-zivot-v-cesku-skodu-za-vice-nez-100-milionu-korun-zpusobil-nocni-pozar-kamionu-v-pardubicich-323439",
+   "cas": "2026-12-20T13:35+00:00"
+  },
+  {
+   "titulek": "Druhý útok za tři dny. Ukrajina znovu udeřila na Krymský most, doprava stojí",
+   "zdroj": "Aktuálně.cz",
+   "odkaz": "https://zpravy.aktualne.cz/zahranici/druhy-utok-za-tri-dny-ukrajina-znovu-uderila-na-krymsky-most-doprava-stoji/r~aaa29e99edb596b024eb678dfd6df6fe/",
+   "cas": "2026-12-20T07:02+00:00"
+  },
+  {
+   "titulek": "Protivládní demonstrace v izraelském Tel Avivu se zúčastnilo přes osm tisíc lidí. Zasahovala policie",
+   "zdroj": "iROZHLAS",
+   "odkaz": "https://www.irozhlas.cz/zpravy-svet/protivladni-demonstrace-v-izraelskem-tel-avivu-se-zucastnilo-pres-osm-tisic-lidi_2612200721_tez",
+   "cas": "2026-12-20T06:21+00:00"
+  },
+  {
+   "titulek": "Mangione dostal za zastřelení šéfa pojišťovny UnitedHealthcare trest víc než 35 let",
+   "zdroj": "Seznam Zprávy",
+   "odkaz": "https://www.seznamzpravy.cz/clanek/zahranicni-mangione-si-zaslouzi-dozivoti-uvedla-manzelka-zastreleneho-sefa-unitedhealthcare-323370",
+   "cas": "2026-12-18T20:50+00:00"
+  },
+  {
+   "titulek": "Brno dalo Plzni šanci, pak ale zabralo. Měsíc se bude muset obejít bez Křivánka",
+   "zdroj": "iDNES Sport",
+   "odkaz": "https://www.idnes.cz/sport/basket/nbl-brno-plzen-17-kolo-zpravodajstvi.A261218_202848_sport-basket_kazdt#utm_source=rss&utm_medium=feed&utm_campaign=sport&utm_content=main",
+   "cas": "2026-12-18T19:47+00:00"
+  },
+  {
+   "titulek": "Ve válce přišel o obě ruce, na protézy se mu složili Češi. Ukrajinec Artem chce být znovu samostatný",
+   "zdroj": "iROZHLAS",
+   "odkaz": "https://www.irozhlas.cz/zpravy-domov/ve-valce-prisel-o-obe-ruce-na-protezy-se-mu-slozili-cesi-ukrajinec-artem-chce_2612170805_mst",
+   "cas": "2026-12-17T07:05+00:00"
+  },
+  {
+   "titulek": "Až deset let vězení za neoprávněné podání návykových látek jinému bez jeho vědomí",
+   "zdroj": "Lidovky",
+   "odkaz": "https://www.lidovky.cz/domov/neopravnene-podani-navykovych-latek-jinemu-clovek-bez-jeho-vedomi-bude-trestne.A261216_193841_ln_domov_lkar#utm_source=rss&utm_medium=feed&utm_campaign=ln_domov&utm_content=main",
+   "cas": "2026-12-16T18:38+00:00"
+  },
+  {
+   "titulek": "Svoboda opustil KDU-ČSL. Prakticky mě vyhodili, chtěl jsem urychlit proces, řekl",
+   "zdroj": "iDNES Zprávy",
+   "odkaz": "https://www.idnes.cz/zpravy/domaci/byvaly-sef-kdu-csl-a-exministr-zahranici-cyril-svoboda-vystoupil-ze-strany.A261216_175540_domaci_ijan#utm_source=rss&utm_medium=feed&utm_campaign=zpravodaj&utm_content=main",
+   "cas": "2026-12-16T18:05+00:00"
+  },
+  {
+   "titulek": "Zastupováním Macinky jsem se pokusil spojit společnost, tvrdí Cyril Svoboda",
+   "zdroj": "Seznam Zprávy",
+   "odkaz": "https://www.seznamzpravy.cz/clanek/domaci-politika-cyril-svoboda-vstupoval-jsem-do-jine-kdu-csl-at-se-grolich-chova-jako-premier-323052",
+   "cas": "2026-12-16T11:02+00:00"
+  },
+  {
+   "titulek": "Pavel oznámí, zda bude znovu kandidovat na prezidenta, v polovině příštího roku",
+   "zdroj": "Seznam Zprávy",
+   "odkaz": "https://www.seznamzpravy.cz/clanek/domaci-politika-pavel-oznami-zda-bude-znovu-kandidovat-na-prezidenta-v-polovine-pristiho-roku-323034",
+   "cas": "2026-12-15T18:41+00:00"
+  },
+  {
+   "titulek": "Není jasné, kdo stojí za kyberútokem na vnitro, ale lze to tušit, řekl Babiš",
+   "zdroj": "ČT24",
+   "odkaz": "https://ct24.ceskatelevize.cz/clanek/domaci/bezpecnostni-rada-statu-projedna-okolnosti-kyberutoku-na-ministerstvo-vnitra-380482",
+   "cas": "2026-12-15T04:43+00:00"
+  },
+  {
+   "titulek": "I Petr Pavel se dá porazit. Cyril Svoboda o možné kandidatuře na Hrad i o Rusku",
+   "zdroj": "iDNES Zprávy",
+   "odkaz": "https://www.idnes.cz/zpravy/domaci/i-petr-pavel-se-da-porazit-cyril-svoboda-o-mozne-kandidature-na-hrad-i-o-rusku.A261220_191449_domaci_bury#utm_source=rss&utm_medium=feed&utm_campaign=zpravodaj&utm_content=main",
+   "cas": "2026-12-20T19:07+00:00"
+  },
+  {
+   "titulek": "Z cizinců sousedé. Německé Domy naděje slaví deset let, stále budí pochybnosti",
+   "zdroj": "iDNES Zprávy",
+   "odkaz": "https://www.idnes.cz/zpravy/zahranicni/z-cizincu-sousede-nemecke-domy-nadeje-slavi-deset-let-stale-budi-pochybnosti.A261210_131717_zahranicni_bro#utm_source=rss&utm_medium=feed&utm_campaign=zpravodaj&utm_content=main",
+   "cas": "2026-12-20T13:20+00:00"
+  },
+  {
+   "titulek": "Protest proti okupaci Československa ho dostal do vězení. V divadle mě vítali jako hrdinu, vzpomíná Andrzej Seweryn",
+   "zdroj": "Novinky.cz",
+   "odkaz": "https://www.novinky.cz/clanek/kultura-filmy-serialy-protest-proti-okupaci-ceskoslovenska-ho-dostal-do-vezeni-v-divadle-me-vitali-jako-hrdinu-vzpomina-andrzej-seweryn-40613473",
+   "cas": "2026-12-20T05:19+00:00"
+  },
+  {
+   "titulek": "Slavia dostala od UEFA pokutu téměř půl milionu korun",
+   "zdroj": "Seznam Zprávy",
+   "odkaz": "https://www.seznamzpravy.cz/clanek/sport-slavia-dostala-od-uefa-pokutu-temer-pul-milionu-korun-323402",
+   "cas": "2026-12-19T13:49+00:00"
+  },
+  {
+   "titulek": "Orlen po kybernetickém útoku obnovil provoz všech 30 čerpacích stanic v Litvě",
+   "zdroj": "Seznam Zprávy",
+   "odkaz": "https://www.seznamzpravy.cz/clanek/zahranicni-orlen-po-kybernetickem-utoku-obnovil-provoz-vsech-30-cerpacich-stanic-v-litve-323393",
+   "cas": "2026-12-19T12:06+00:00"
+  },
+  {
+   "titulek": "Dopustil se „jen“ podvodu. Soud rozhodl o vojákovi, který si vsadil na únos Madura",
+   "zdroj": "iDNES Zprávy",
+   "odkaz": "https://www.idnes.cz/zpravy/zahranicni/dopustil-se-podvodu-soud-rozhodl-o-vojakovi-ktery-si-vsadil-na-unos-madura.A261219_071742_zahranicni_svm#utm_source=rss&utm_medium=feed&utm_campaign=zpravodaj&utm_content=main",
+   "cas": "2026-12-19T06:17+00:00"
+  },
+  {
+   "titulek": "Americká vláda odsouhlasila prodej zbraní Izraeli za několik miliard dolarů",
+   "zdroj": "Novinky.cz",
+   "odkaz": "https://www.novinky.cz/clanek/zahranicni-amerika-americka-vlada-odsouhlasila-prodej-zbrani-za-nekolik-miliard-dolaru-izraeli-40614722",
+   "cas": "2026-12-19T05:58+00:00"
+  },
+  {
+   "titulek": "Až 38 let vězení pro chilské hasiče, kteří naschvál zapálili les. Zemřelo 138 lidí",
+   "zdroj": "iDNES Zprávy",
+   "odkaz": "https://www.idnes.cz/zpravy/zahranicni/v-chile-dostalo-sedm-hasicu-20-az-38-let-vezeni-za-lesni-pozary-se-138-obetmi.A261218_215953_zahranicni_iluj#utm_source=rss&utm_medium=feed&utm_campaign=zpravodaj&utm_content=main",
+   "cas": "2026-12-18T21:16+00:00"
+  },
+  {
+   "titulek": "Budějčandu sledují desítky tisíc lidí, ale její tvář neznají. Prozradily ji nehty",
+   "zdroj": "iDNES Zprávy",
+   "odkaz": "https://www.idnes.cz/ceske-budejovice/zpravy/budejcanda-influencerka-socialni-site-ceske-budejovice.A261217_123737_budejovice-zpravy_mrl#utm_source=rss&utm_medium=feed&utm_campaign=zpravodaj&utm_content=main",
+   "cas": "2026-12-18T19:00+00:00"
+  },
+  {
+   "titulek": "Trump aktivně prodlužuje válku na Ukrajině, řekla expertka na Rusko Applebaumová",
+   "zdroj": "Novinky.cz",
+   "odkaz": "https://www.novinky.cz/clanek/valka-na-ukrajine-trump-aktivne-prodluzuje-valku-na-ukrajine-rekla-expertka-na-rusko-applebaumova-40614353",
+   "cas": "2026-12-18T18:12+00:00"
+  },
+  {
+   "titulek": "Dárky potěší více než 500 chudých dětí na Ukrajině. Pravidelně je tam posílá olomoucká charita",
+   "zdroj": "iROZHLAS",
+   "odkaz": "https://www.irozhlas.cz/zivotni-styl/spolecnost/darky-potesi-vice-nez-500-chudych-deti-na-ukrajine-pravidelne-je-tam-posila_2612181742_jos",
+   "cas": "2026-12-18T16:42+00:00"
+  },
+  {
+   "titulek": "Potrvá týdny až měsíce, než se obnoví vnitřní systémy vnitra, řekl Metnar",
+   "zdroj": "Novinky.cz",
+   "odkaz": "https://www.novinky.cz/clanek/domaci-potrva-tydny-az-mesice-nez-se-obnovi-vnitrni-systemy-vnitra-rekl-metnar-40614541",
+   "cas": "2026-12-18T08:28+00:00"
+  },
+  {
+   "titulek": "ONLINE: Krymský most se opět stal cílem útoku. Nejezdí po něm příměstské vlaky",
+   "zdroj": "iROZHLAS",
+   "odkaz": "https://www.irozhlas.cz/zpravy-svet/online-krymsky-most-se-zrejme-opet-stal-cilem-utoku-nejezdi-po-nem-primestske_2612180713_mst",
+   "cas": "2026-12-18T06:13+00:00"
+  },
+  {
+   "titulek": "Chainalysis: Hodnota ukradených kryptoměn se letos více než zdvojnásobila",
+   "zdroj": "Seznam Zprávy",
+   "odkaz": "https://www.seznamzpravy.cz/clanek/ekonomika-chainalysis-hodnota-ukradenych-kryptomen-se-letos-vice-nez-zdvojnasobila-323274",
+   "cas": "2026-12-18T05:32+00:00"
+  },
+  {
+   "titulek": "Patnáct let bez Havla. Česko si připomíná dramatika, disidenta a prezidenta",
+   "zdroj": "ČT24",
+   "odkaz": "https://ct24.ceskatelevize.cz/clanek/domaci/patnact-let-bez-havla-cesko-si-pripomina-dramatika-disidenta-a-prezidenta-380578",
+   "cas": "2026-12-18T03:14+00:00"
+  },
+  {
+   "titulek": "Nepovolený průjezd vlaku zastavil provoz u hlavního nádraží v Praze",
+   "zdroj": "Novinky.cz",
+   "odkaz": "https://www.novinky.cz/clanek/krimi-nepovoleny-prujezd-vlaku-zastavil-provoz-u-hlavniho-nadrazi-v-praze-40614518",
+   "cas": "2026-12-17T20:00+00:00"
+  },
+  {
+   "titulek": "Někteří ministři by mohli pracovat lépe, řekl Babiš. Na Macinku s Okamurou nemá čas",
+   "zdroj": "Lidovky",
+   "odkaz": "https://www.lidovky.cz/domov/babis-radiozurnal-rozhovor-ministri-spokojenost.A261217_174944_ln_domov_lvot#utm_source=rss&utm_medium=feed&utm_campaign=ln_domov&utm_content=main",
+   "cas": "2026-12-17T16:49+00:00"
+  },
+  {
+   "titulek": "Výši příjmů ČT a ČRo od státu určí premiér Babiš, uvedl ministr kultury Klempíř",
+   "zdroj": "Deník.cz",
+   "odkaz": "https://www.denik.cz/cesko/vysi-prijmu-ct-a-cro-od-statu-urci-premier-babis-uvedl-ministr-kultury-klempir/?utm_source=rss&utm_medium=feed-vse&utm_campaign=www.denik.cz&utm_content=cesko",
+   "cas": "2026-12-17T16:27+00:00"
+  },
+  {
+   "titulek": "Vojtěch chce rychle sloučit dvě velké pojišťovny. Změna ovlivní přes milion lidí",
+   "zdroj": "Deník.cz",
+   "odkaz": "https://www.denik.cz/zdravotnictvi/adam-vojtech-slouceni-pojistoven-zpmv-vozp-dopady-pojistenci/?utm_source=rss&utm_medium=feed-vse&utm_campaign=www.denik.cz&utm_content=zdravotnictvi",
+   "cas": "2026-12-17T16:00+00:00"
+  },
+  {
+   "titulek": "Pavel podepsal zákon o státním rozpočtu na rok 2027. Vláda podle něj porušila slib",
+   "zdroj": "Lidovky",
+   "odkaz": "https://www.lidovky.cz/domov/prezident-petr-pavel-zakon-o-statnim-rozpoctu-2027-vlada.A261217_164502_ln_domov_lvot#utm_source=rss&utm_medium=feed&utm_campaign=ln_domov&utm_content=main",
+   "cas": "2026-12-17T15:45+00:00"
+  },
+  {
+   "titulek": "Sněhové zásoby v Česku jsou více než dvojnásobné. Sucho odeznívá",
+   "zdroj": "Novinky.cz",
+   "odkaz": "https://www.novinky.cz/clanek/pocasi-snehove-zasoby-v-cesku-jsou-vice-nez-dvojnasobne-sucho-odezniva-40614110",
+   "cas": "2026-12-17T09:10+00:00"
+  },
+  {
+   "titulek": "Před 30 lety měl premiéru první snímek hororové série Vřískot. Celosvětově vydělala přes miliardu dolarů",
+   "zdroj": "Aktuálně.cz",
+   "odkaz": "https://magazin.aktualne.cz/kultura/film/pred-30-lety-mel-premieru-prvni-snimek-hororove-serie-vriskot-celosvetove-vydelala-pres-miliardu-dolaru/r~aaa29c1e36efb61bb193bafd73839f3c/",
+   "cas": "2026-12-17T09:01+00:00"
+  },
+  {
+   "titulek": "Pražská nábytková banka pomohla více než 680 rodinám. Využilo ji o třetinu více domácností než loni",
+   "zdroj": "iROZHLAS",
+   "odkaz": "https://www.irozhlas.cz/zpravy-domov/prazska-nabytkova-banka-pomohla-vice-nez-680-rodinam-vyuzilo-ji-o-tretinu-vice_2612170600_aha",
+   "cas": "2026-12-17T08:55+00:00"
+  },
+  {
+   "titulek": "Trump vetoval zákon o zveřejnění Epsteinových spisů. Kongres ho chce zvrátit",
+   "zdroj": "Deník.cz",
+   "odkaz": "https://www.denik.cz/svet/trump-vetoval-zakon-o-zverejneni-epsteinovych-spisu-kongres-ho-chce-zvratit/?utm_source=rss&utm_medium=feed-vse&utm_campaign=www.denik.cz&utm_content=svet",
+   "cas": "2026-12-17T06:52+00:00"
+  },
+  {
+   "titulek": "Žantovský: Putinovo vystoupení na summitu G20 bylo skandální. K ukončení války stačí, aby přestal útočit",
+   "zdroj": "iROZHLAS",
+   "odkaz": "https://www.irozhlas.cz/zpravy-svet/zantovsky-putinovo-vystoupeni-na-summitu-g20-bylo-skandalni-k-ukonceni-valky_2612162053_jor",
+   "cas": "2026-12-16T19:53+00:00"
+  },
+  {
+   "titulek": "Lidovci ho chtěli vyhodit, Svoboda je předběhl. Ze strany vystoupil sám",
+   "zdroj": "Aktuálně.cz",
+   "odkaz": "https://zpravy.aktualne.cz/domaci/cyril-svoboda-odchazi-ze-strany-lidovci-pritom-chteli-jednat-o-jeho-vylouceni/r~aaa291b1f321a07cf9e659d90c652a68/",
+   "cas": "2026-12-16T16:59+00:00"
+  },
+  {
+   "titulek": "Sněmovna schválila zákaz lovu lišek norováním",
+   "zdroj": "Seznam Zprávy",
+   "odkaz": "https://www.seznamzpravy.cz/clanek/domaci-politika-snemovna-schvalila-zakaz-lovu-lisek-norovanim-323138",
+   "cas": "2026-12-16T16:12+00:00"
+  },
+  {
+   "titulek": "Česko je nejhorší v NATO. Rutte v dopise Babišovi zkritizoval výdaje na obranu",
+   "zdroj": "Deník.cz",
+   "odkaz": "https://www.denik.cz/cesko/cesko-je-nejhorsi-v-nato-mark-rutte-v-dopise-babisovi-zkritizoval-ceske-vydaje-na-obranu/?utm_source=rss&utm_medium=feed-vse&utm_campaign=www.denik.cz&utm_content=cesko",
+   "cas": "2026-12-16T14:41+00:00"
+  },
+  {
+   "titulek": "Trump slibuje Číně přístup k čipům, obchází tak vlastní administrativu, říká expert",
+   "zdroj": "iROZHLAS",
+   "odkaz": "https://www.irozhlas.cz/ekonomika/trump-slibuje-cine-pristup-k-cipum-obchazi-tak-vlastni-administrativu-rika_2612161540_elev",
+   "cas": "2026-12-16T14:40+00:00"
+  },
+  {
+   "titulek": "Máme šanci tu pohádku ještě protáhnout, říká Kozel před bojem o historické jaro",
+   "zdroj": "Deník.cz",
+   "odkaz": "https://jablonecky.denik.cz/ostatni-fotbal/jablonec-iberia-tbilisi-tiskova-konference-kozel-postup-jaro/?utm_source=rss&utm_medium=feed-vse&utm_campaign=www.denik.cz&utm_content=ostatni-fotbal",
+   "cas": "2026-12-16T14:39+00:00"
+  },
+  {
+   "titulek": "Prezident Pavel se nečekaně objevil jako figurka betlému v pražském kostele",
+   "zdroj": "iDNES Zprávy",
+   "odkaz": "https://www.idnes.cz/praha/zpravy/praha-prezident-petr-pavel-betlem-podobizna.A261216_122154_praha-zpravy_pluh#utm_source=rss&utm_medium=feed&utm_campaign=zpravodaj&utm_content=main",
+   "cas": "2026-12-16T13:07+00:00"
+  },
+  {
+   "titulek": "Sněmovna: Za týrání zvířat a blízkých bude nově hrozit nejméně rok vězení",
+   "zdroj": "Seznam Zprávy",
+   "odkaz": "https://www.seznamzpravy.cz/clanek/domaci-zivot-v-cesku-snemovna-za-tyrani-zvirat-a-blizkych-bude-nove-hrozit-nejmene-rok-vezeni-323085",
+   "cas": "2026-12-16T11:46+00:00"
+  },
+  {
+   "titulek": "Trump po summitu G20: Putin chce mír, Zelenskyj má odstoupit a vypsat volby",
+   "zdroj": "iDNES Zprávy",
+   "odkaz": "https://www.idnes.cz/zpravy/zahranicni/trump-po-summitu-g20-putin-chce-mir-zelenskyj-ma-odstoupit-a-vypsat-volby.A261216_002737_zahranicni_air#utm_source=rss&utm_medium=feed&utm_campaign=zpravodaj&utm_content=main",
+   "cas": "2026-12-15T23:49+00:00"
+  },
+  {
+   "titulek": "Politolog Petr Just: První rok koalice ANO, SPD a Motoristů? Navenek funguje, Babiš je ale opět mikromanažerem",
+   "zdroj": "iROZHLAS",
+   "odkaz": "https://www.irozhlas.cz/zpravy-domov/politolog-petr-just-prvni-rok-koalice-ano-spd-a-motoristu-navenek-funguje-babis_2612152109_cen",
+   "cas": "2026-12-15T20:09+00:00"
+  },
+  {
+   "titulek": "Sněmovna schválila plán zahraničních misí. Počet vojáků na obranu východního křídla NATO klesne",
+   "zdroj": "iROZHLAS",
+   "odkaz": "https://www.irozhlas.cz/zpravy-domov/snemovna-schvalila-plan-zahranicnich-misi-pocet-vojaku-na-obranu-vychodniho_2612152014_elv",
+   "cas": "2026-12-15T19:14+00:00"
+  },
+  {
+   "titulek": "Venezuelská prezidentka dala milost více než tisícovce vězňů",
+   "zdroj": "Seznam Zprávy",
+   "odkaz": "https://www.seznamzpravy.cz/clanek/zahranicni-venezuelska-prezidentka-dala-milost-vic-nez-tisicovce-veznu-322948",
+   "cas": "2026-12-15T06:34+00:00"
+  },
+  {
+   "titulek": "Vnitro odhalilo detaily kyberútoku. Přišel přes aplikaci odborů, oprava potrvá týdny",
+   "zdroj": "iDNES Zprávy",
+   "odkaz": "https://www.idnes.cz/zpravy/domaci/ministerstvo-metnar-babis-bezpecnost-utok-systemy-hacker-sit.A261214_184836_domaci_sahu#utm_source=rss&utm_medium=feed&utm_campaign=zpravodaj&utm_content=main",
+   "cas": "2026-12-14T18:25+00:00"
+  },
+  {
+   "titulek": "Může se to stát komukoliv, říká Britka, kterou bez jejího vědomí roky znásilňoval manžel",
+   "zdroj": "iROZHLAS",
+   "odkaz": "https://www.irozhlas.cz/zivotni-styl/muze-se-stat-komukoliv-rika-britka-kterou-bez-jejiho-vedomi-roky-znasilnoval_2612141728_elev",
+   "cas": "2026-12-14T16:28+00:00"
+  },
+  {
+   "titulek": "Kvůli střetu zájmů má Česko vrátit 412 milionů korun. Ministerstvo podá žalobu",
+   "zdroj": "Seznam Zprávy",
+   "odkaz": "https://www.seznamzpravy.cz/clanek/domaci-kauzy-kvuli-stretu-zajmu-ma-cesko-vratit-412-milionu-korun-ministerstvo-poda-zalobu-322906",
+   "cas": "2026-12-14T14:18+00:00"
+  },
+  {
+   "titulek": "Byli jsme hodiny od totální paralýzy, řekl Babiš ke kybernetickému útoku",
+   "zdroj": "Lidovky",
+   "odkaz": "https://www.lidovky.cz/domov/byli-jsme-hodiny-od-totalni-paralyzy-rekl-babis-ke-kybernetickemu-utoku.A261214_133336_ln_domov_lkar#utm_source=rss&utm_medium=feed&utm_campaign=ln_domov&utm_content=main",
+   "cas": "2026-12-14T14:03+00:00"
+  },
+  {
+   "titulek": "Vondráčková skončila v nemocnici. Vánoční koncert v Lucerně odložila",
+   "zdroj": "iDNES Zprávy",
+   "odkaz": "https://www.idnes.cz/kultura/hudba/helena-vondrackova-v-nemocnici-vanocni-koncert-v-lucerne.A261220_180335_show_aktual_balu#utm_source=rss&utm_medium=feed&utm_campaign=zpravodaj&utm_content=main",
+   "cas": "2026-12-20T18:09+00:00"
+  },
+  {
+   "titulek": "Petr Nováček pracoval do posledních dnů. Politikou žil, ale opojit se jí nenechal, vzpomíná Šabata",
+   "zdroj": "iROZHLAS",
+   "odkaz": "https://www.irozhlas.cz/zivotni-styl/spolecnost/petr-novacek-pracoval-do-poslednich-dnu-politikou-zil-ale-opojit-se-ji-nenechal_2612201317_nob",
+   "cas": "2026-12-20T14:17+00:00"
+  },
+  {
+   "titulek": "Zelenskyj: Ruské útoky zabily v Záporoží čtyři lidi, 65 osob utrpělo zranění",
+   "zdroj": "Seznam Zprávy",
+   "odkaz": "https://www.seznamzpravy.cz/clanek/zahranicni-zelenskyj-ruske-utok-zabily-v-zaporozi-ctyri-lidi-65-osob-utrpelo-zraneni-323430",
+   "cas": "2026-12-20T13:50+00:00"
+  },
+  {
+   "titulek": "Zemřel dlouholetý komentátor Českého rozhlasu Petr Nováček, bylo mu 80 let",
+   "zdroj": "Deník.cz",
+   "odkaz": "https://www.denik.cz/cesko/zemrel-dlouholety-komentator-ceskeho-rozhlasu-petr-novacek-bylo-mu-80-let/?utm_source=rss&utm_medium=feed-vse&utm_campaign=www.denik.cz&utm_content=cesko",
+   "cas": "2026-12-20T11:54+00:00"
+  },
+  {
+   "titulek": "Hasiči likvidovali požár rodinného domu na Prostějovsku, škoda jde do milionů",
+   "zdroj": "iDNES Zprávy",
+   "odkaz": "https://www.idnes.cz/olomouc/zpravy/hasici-pozar-rodinny-dum-kladky-prostejovsko-ohen.A261220_115516_olomouc-zpravy_lysa#utm_source=rss&utm_medium=feed&utm_campaign=zpravodaj&utm_content=main",
+   "cas": "2026-12-20T11:15+00:00"
+  },
+  {
+   "titulek": "Babiš v pondělí představí koalici pozměňovací návrh k poplatkům za ČT a ČRo",
+   "zdroj": "Seznam Zprávy",
+   "odkaz": "https://www.seznamzpravy.cz/clanek/domaci-politika-babis-v-pondeli-predstavi-koalici-pozmenovaci-navrh-k-poplatkum-za-ct-a-cro-323427",
+   "cas": "2026-12-20T10:09+00:00"
+  }
+ ]
+}
