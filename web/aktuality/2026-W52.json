@@ -1,0 +1,554 @@
+{
+ "tyden": "2026-W52",
+ "od": "2026-12-21",
+ "do": "2026-12-27",
+ "vytvoreno": "2026-12-28T14:41+01:00",
+ "zpusob": "titulky",
+ "otazky": [
+  {
+   "q": "Doplňte titulek z minulého týdne: „Policie obvinila z vraždy muže, podle ní útočil nožem na Štědrý den v _____“",
+   "a": "A",
+   "alt": [],
+   "info": "iROZHLAS, 26. 12.",
+   "odkaz": "https://www.irozhlas.cz/zpravy-domov/policie-obvinila-z-vrazdy-muze-podle-ni-utocil-nozem-na-stedry-den-v-plzenci_2612261833_mkm",
+   "moznosti": [
+    "Plzenci",
+    "Chrudimsku",
+    "Ukrajinec",
+    "Anthropicu"
+   ],
+   "id": "akt-46d62faf",
+   "kat": "aktuality"
+  },
+  {
+   "q": "Doplňte titulek z minulého týdne: „Tragédie na Štědrý den. Ve _____ech zemřel jihoafrický rekordman Muyai“",
+   "a": "28 let",
+   "alt": [],
+   "info": "Deník.cz, 25. 12.",
+   "odkaz": "https://www.denik.cz/atletika/tragedie-na-stedry-den-ve-28-letech-zemrel-jihoafricky-rekordman-muyai/?utm_source=rss&utm_medium=feed-vse&utm_campaign=www.denik.cz&utm_content=atletika",
+   "id": "akt-2c47f364",
+   "kat": "aktuality"
+  },
+  {
+   "q": "Doplňte titulek z minulého týdne: „Letošní Štědrý den byl podle hasičů klidnější. Celkem měli _____ výjezdů, o 127 méně než před rokem“",
+   "a": "C",
+   "alt": [],
+   "info": "iROZHLAS, 25. 12.",
+   "odkaz": "https://www.irozhlas.cz/zpravy-domov/letosni-stedry-den-byl-podle-hasicu-klidnejsi-celkem-meli-393-vyjezdu-o-127-mene_2612251017_tez",
+   "moznosti": [
+    "37",
+    "22",
+    "393",
+    "1."
+   ],
+   "id": "akt-49b7cd54",
+   "kat": "aktuality"
+  },
+  {
+   "q": "Doplňte titulek z minulého týdne: „Hrdina z Prahy, legenda i olympijský vítěz. Kdo slaví narozeniny na _____ den“",
+   "a": "Štědrý",
+   "alt": [],
+   "info": "Deník.cz, 24. 12.",
+   "odkaz": "https://www.denik.cz/ostatni-sporty/stedry-den-vanoce-24-prosinec-narozeniny-jakub-flek-marie-horackova-hokej-theodor-gebre-selassie-fotbal/?utm_source=rss&utm_medium=feed-vse&utm_campaign=www.denik.cz&utm_content=ostatni-sporty",
+   "id": "akt-5fd665b4",
+   "kat": "aktuality"
+  },
+  {
+   "q": "Doplňte titulek z minulého týdne: „Vítězka _____ stráví Štědrý den v Česku. Do Austrálie jí babička zkouší balit cukroví“",
+   "a": "D",
+   "alt": [],
+   "info": "iROZHLAS, 24. 12.",
+   "odkaz": "https://www.irozhlas.cz/sport/tenis/vitezka-wimbledonu-linda-noskova-stravi-stedry-den-v-cesku-do-australie-ji_2612241254_lbl",
+   "moznosti": [
+    "Metrostavu Infrastructure",
+    "Litvínova Reichela",
+    "Riu Braathenovi",
+    "Wimbledonu Linda Nosková"
+   ],
+   "id": "akt-5b76388c",
+   "kat": "aktuality"
+  },
+  {
+   "q": "Doplňte titulek z minulého týdne: „Frajer, drsňák, stará škola. Zesnulý _____ byl mnohem víc než jen nemluvný kovboj“",
+   "a": "Clint Eastwood",
+   "alt": [],
+   "info": "Aktuálně.cz, 23. 12.",
+   "odkaz": "https://magazin.aktualne.cz/kultura/film/frajer-drsnak-stara-skola-zesnuly-clint-eastwood-byl-mnohem-vic-nez-jen-nemluvny-kovboj/r~aaa2949720c4fc4a25128da9985bd9f1/",
+   "id": "akt-43aaeeb5",
+   "kat": "aktuality"
+  },
+  {
+   "q": "Doplňte titulek z minulého týdne: „Určitě lepší soupeř než _____, varuje kouč hokejové dvacítky před Lotyši. Ti přivezli nejmladší tým turnaje“",
+   "a": "B",
+   "alt": [],
+   "info": "iROZHLAS, 27. 12.",
+   "odkaz": "https://www.irozhlas.cz/sport/hokej/hokej-mistrovstvi-sveta-do-20-let-cesko-lotyssko_2612271111_lbk",
+   "moznosti": [
+    "Adams",
+    "Norsko",
+    "Francii",
+    "Patrioty"
+   ],
+   "id": "akt-4858f670",
+   "kat": "aktuality"
+  },
+  {
+   "q": "Doplňte titulek z minulého týdne: „Babiš pronesl smířlivý vánoční projev. Z _____ chce mít nejlepší místo pro život na planetě“",
+   "a": "Česka",
+   "alt": [],
+   "info": "iROZHLAS, 26. 12.",
+   "odkaz": "https://www.irozhlas.cz/zpravy-domov/babis-pronesl-smirlivy-vanocni-projev-z-ceska-chce-mit-nejlepsi-misto-pro-zivot_2612262008_vdv",
+   "id": "akt-a44aa3a0",
+   "kat": "aktuality"
+  },
+  {
+   "q": "Doplňte titulek z minulého týdne: „Na Žďársku vede jako přísada jablko. V _____ ochutnávali na Štědrý den bramborové saláty“",
+   "a": "D",
+   "alt": [],
+   "info": "iROZHLAS, 25. 12.",
+   "odkaz": "https://www.irozhlas.cz/zivotni-styl/spolecnost/na-zdarsku-vede-jako-prisada-jablko-v-krizanove-ochutnavali-na-stedry-den_2612251840_jos",
+   "moznosti": [
+    "Čajkovského",
+    "Slafkovský",
+    "Brno",
+    "Křižanově"
+   ],
+   "id": "akt-fe18cc35",
+   "kat": "aktuality"
+  },
+  {
+   "q": "Doplňte titulek z minulého týdne: „Na Štědrý den pohltily plameny halu na _____“",
+   "a": "Rýmařovsku",
+   "alt": [],
+   "info": "Novinky.cz, 25. 12.",
+   "odkaz": "https://www.novinky.cz/clanek/krimi-na-stedry-den-pohltily-plameny-halu-na-rymarovsku-40615465",
+   "id": "akt-a1f1833a",
+   "kat": "aktuality"
+  },
+  {
+   "q": "Doplňte titulek z minulého týdne: „Standu zneužívala vlastní matka. Na _____ den se pokusil vzít si život“",
+   "a": "D",
+   "alt": [],
+   "info": "Deník.cz, 25. 12.",
+   "odkaz": "https://www.denik.cz/spolecnost/dite-sexualni-zneuzivani-klokanek/?utm_source=rss&utm_medium=feed-vse&utm_campaign=www.denik.cz&utm_content=spolecnost",
+   "moznosti": [
+    "Anglii",
+    "Duranta",
+    "Královéhradeckém",
+    "Štědrý"
+   ],
+   "id": "akt-09260350",
+   "kat": "aktuality"
+  },
+  {
+   "q": "Doplňte titulek z minulého týdne: „Štědrý den ovládl _____. Nová pohádka přilákala téměř tři miliony diváků“",
+   "a": "Krakonoš",
+   "alt": [],
+   "info": "iDNES Zprávy, 25. 12.",
+   "odkaz": "https://www.idnes.cz/kultura/film-televize/stedry-den-ovladl-krakonos-nova-pohadka-prilakala-temer-tri-miliony-divaku.A261225_104206_filmvideo_nh#utm_source=rss&utm_medium=feed&utm_campaign=zpravodaj&utm_content=main",
+   "id": "akt-b85bf769",
+   "kat": "aktuality"
+  },
+  {
+   "q": "Doplňte titulek z minulého týdne: „Ostravská zoo se raduje. Na _____ den se narodil šimpanz, orlosupi snesli vejce“",
+   "a": "A",
+   "alt": [],
+   "info": "iDNES Zprávy, 25. 12.",
+   "odkaz": "https://www.idnes.cz/ostrava/zpravy/zoo-ostrava-stedry-den-mlade-simpanz-orlosup-vejce.A261225_090107_ostrava-zpravy_hock#utm_source=rss&utm_medium=feed&utm_campaign=zpravodaj&utm_content=main",
+   "moznosti": [
+    "Štědrý",
+    "Vltavy",
+    "Havel",
+    "Litvínova"
+   ],
+   "id": "akt-25cbcdfa",
+   "kat": "aktuality"
+  },
+  {
+   "q": "Doplňte titulek z minulého týdne: „Krvavý Štědrý den na _____. Konflikt dvou mužů skončil smrtí jednoho z nich“",
+   "a": "Plzeňsku",
+   "alt": [],
+   "info": "Novinky.cz, 24. 12.",
+   "odkaz": "https://www.novinky.cz/clanek/krimi-krvavy-stedry-den-na-plzensku-konflikt-dvou-muzu-skoncil-smrti-jednoho-z-nich-40615423",
+   "id": "akt-03daf112",
+   "kat": "aktuality"
+  },
+  {
+   "q": "Doplňte titulek z minulého týdne: „Rusko hrozí další zemi. Varuje před scénářem, jaký zažila _____“",
+   "a": "A",
+   "alt": [],
+   "info": "Deník.cz, 24. 12.",
+   "odkaz": "https://www.denik.cz/svet/rusko-hrozi-dalsi-zemi-armenie-valka-na-ukrajine/?utm_source=rss&utm_medium=feed-vse&utm_campaign=www.denik.cz&utm_content=svet",
+   "moznosti": [
+    "Ukrajina",
+    "Natálka",
+    "Nizozemec",
+    "Ukrajinský"
+   ],
+   "id": "akt-c60b913f",
+   "kat": "aktuality"
+  }
+ ],
+ "prehled": [
+  {
+   "titulek": "Policie obvinila z vraždy muže, podle ní útočil nožem na Štědrý den v Plzenci",
+   "zdroj": "iROZHLAS",
+   "odkaz": "https://www.irozhlas.cz/zpravy-domov/policie-obvinila-z-vrazdy-muze-podle-ni-utocil-nozem-na-stedry-den-v-plzenci_2612261833_mkm",
+   "cas": "2026-12-26T17:33+00:00"
+  },
+  {
+   "titulek": "Tragédie na Štědrý den. Ve 28 letech zemřel jihoafrický rekordman Muyai",
+   "zdroj": "Deník.cz",
+   "odkaz": "https://www.denik.cz/atletika/tragedie-na-stedry-den-ve-28-letech-zemrel-jihoafricky-rekordman-muyai/?utm_source=rss&utm_medium=feed-vse&utm_campaign=www.denik.cz&utm_content=atletika",
+   "cas": "2026-12-25T12:57+00:00"
+  },
+  {
+   "titulek": "Letošní Štědrý den byl podle hasičů klidnější. Celkem měli 393 výjezdů, o 127 méně než před rokem",
+   "zdroj": "iROZHLAS",
+   "odkaz": "https://www.irozhlas.cz/zpravy-domov/letosni-stedry-den-byl-podle-hasicu-klidnejsi-celkem-meli-393-vyjezdu-o-127-mene_2612251017_tez",
+   "cas": "2026-12-25T09:17+00:00"
+  },
+  {
+   "titulek": "Hrdina z Prahy, legenda i olympijský vítěz. Kdo slaví narozeniny na Štědrý den",
+   "zdroj": "Deník.cz",
+   "odkaz": "https://www.denik.cz/ostatni-sporty/stedry-den-vanoce-24-prosinec-narozeniny-jakub-flek-marie-horackova-hokej-theodor-gebre-selassie-fotbal/?utm_source=rss&utm_medium=feed-vse&utm_campaign=www.denik.cz&utm_content=ostatni-sporty",
+   "cas": "2026-12-24T19:00+00:00"
+  },
+  {
+   "titulek": "Vítězka Wimbledonu Linda Nosková stráví Štědrý den v Česku. Do Austrálie jí babička zkouší balit cukroví",
+   "zdroj": "iROZHLAS",
+   "odkaz": "https://www.irozhlas.cz/sport/tenis/vitezka-wimbledonu-linda-noskova-stravi-stedry-den-v-cesku-do-australie-ji_2612241254_lbl",
+   "cas": "2026-12-24T14:54+00:00"
+  },
+  {
+   "titulek": "Frajer, drsňák, stará škola. Zesnulý Clint Eastwood byl mnohem víc než jen nemluvný kovboj",
+   "zdroj": "Aktuálně.cz",
+   "odkaz": "https://magazin.aktualne.cz/kultura/film/frajer-drsnak-stara-skola-zesnuly-clint-eastwood-byl-mnohem-vic-nez-jen-nemluvny-kovboj/r~aaa2949720c4fc4a25128da9985bd9f1/",
+   "cas": "2026-12-23T07:18+00:00"
+  },
+  {
+   "titulek": "Na nedostatečně oddělené sítě vnitra jsem ministry upozorňoval, říká odvolaný ředitel NÚKIB",
+   "zdroj": "iROZHLAS",
+   "odkaz": "https://www.irozhlas.cz/zpravy-domov/na-nedostatecne-oddelene-site-vnitra-jsem-ministry-upozornoval-rika-odvolany_2612211814_jor",
+   "cas": "2026-12-21T18:14+00:00"
+  },
+  {
+   "titulek": "Určitě lepší soupeř než Norsko, varuje kouč hokejové dvacítky před Lotyši. Ti přivezli nejmladší tým turnaje",
+   "zdroj": "iROZHLAS",
+   "odkaz": "https://www.irozhlas.cz/sport/hokej/hokej-mistrovstvi-sveta-do-20-let-cesko-lotyssko_2612271111_lbk",
+   "cas": "2026-12-27T10:11+00:00"
+  },
+  {
+   "titulek": "Babiš pronesl smířlivý vánoční projev. Z Česka chce mít nejlepší místo pro život na planetě",
+   "zdroj": "iROZHLAS",
+   "odkaz": "https://www.irozhlas.cz/zpravy-domov/babis-pronesl-smirlivy-vanocni-projev-z-ceska-chce-mit-nejlepsi-misto-pro-zivot_2612262008_vdv",
+   "cas": "2026-12-26T19:07+00:00"
+  },
+  {
+   "titulek": "Na Žďársku vede jako přísada jablko. V Křižanově ochutnávali na Štědrý den bramborové saláty",
+   "zdroj": "iROZHLAS",
+   "odkaz": "https://www.irozhlas.cz/zivotni-styl/spolecnost/na-zdarsku-vede-jako-prisada-jablko-v-krizanove-ochutnavali-na-stedry-den_2612251840_jos",
+   "cas": "2026-12-25T17:40+00:00"
+  },
+  {
+   "titulek": "Na Štědrý den pohltily plameny halu na Rýmařovsku",
+   "zdroj": "Novinky.cz",
+   "odkaz": "https://www.novinky.cz/clanek/krimi-na-stedry-den-pohltily-plameny-halu-na-rymarovsku-40615465",
+   "cas": "2026-12-25T16:56+00:00"
+  },
+  {
+   "titulek": "Standu zneužívala vlastní matka. Na Štědrý den se pokusil vzít si život",
+   "zdroj": "Deník.cz",
+   "odkaz": "https://www.denik.cz/spolecnost/dite-sexualni-zneuzivani-klokanek/?utm_source=rss&utm_medium=feed-vse&utm_campaign=www.denik.cz&utm_content=spolecnost",
+   "cas": "2026-12-25T14:00+00:00"
+  },
+  {
+   "titulek": "Štědrý den ovládl Krakonoš. Nová pohádka přilákala téměř tři miliony diváků",
+   "zdroj": "iDNES Zprávy",
+   "odkaz": "https://www.idnes.cz/kultura/film-televize/stedry-den-ovladl-krakonos-nova-pohadka-prilakala-temer-tri-miliony-divaku.A261225_104206_filmvideo_nh#utm_source=rss&utm_medium=feed&utm_campaign=zpravodaj&utm_content=main",
+   "cas": "2026-12-25T10:04+00:00"
+  },
+  {
+   "titulek": "Ostravská zoo se raduje. Na Štědrý den se narodil šimpanz, orlosupi snesli vejce",
+   "zdroj": "iDNES Zprávy",
+   "odkaz": "https://www.idnes.cz/ostrava/zpravy/zoo-ostrava-stedry-den-mlade-simpanz-orlosup-vejce.A261225_090107_ostrava-zpravy_hock#utm_source=rss&utm_medium=feed&utm_campaign=zpravodaj&utm_content=main",
+   "cas": "2026-12-25T08:37+00:00"
+  },
+  {
+   "titulek": "Krvavý Štědrý den na Plzeňsku. Konflikt dvou mužů skončil smrtí jednoho z nich",
+   "zdroj": "Novinky.cz",
+   "odkaz": "https://www.novinky.cz/clanek/krimi-krvavy-stedry-den-na-plzensku-konflikt-dvou-muzu-skoncil-smrti-jednoho-z-nich-40615423",
+   "cas": "2026-12-24T15:00+00:00"
+  },
+  {
+   "titulek": "Rusko hrozí další zemi. Varuje před scénářem, jaký zažila Ukrajina",
+   "zdroj": "Deník.cz",
+   "odkaz": "https://www.denik.cz/svet/rusko-hrozi-dalsi-zemi-armenie-valka-na-ukrajine/?utm_source=rss&utm_medium=feed-vse&utm_campaign=www.denik.cz&utm_content=svet",
+   "cas": "2026-12-24T14:45+00:00"
+  },
+  {
+   "titulek": "Maminky jsou nakonec rády, že mají na Štědrý den malé Ježíšky",
+   "zdroj": "Novinky.cz",
+   "odkaz": "https://www.novinky.cz/clanek/lifestyle-maminky-jsou-nakonec-rady-ze-maji-na-stedry-den-male-jezisky-40615410",
+   "cas": "2026-12-24T13:52+00:00"
+  },
+  {
+   "titulek": "Vánoce v Česku budou většinou deštivé a větrné, sněžit bude jen na horách",
+   "zdroj": "Aktuálně.cz",
+   "odkaz": "https://zpravy.aktualne.cz/domaci/vanoce-v-cesku-budou-vetsinou-destive-a-vetrne-snezit-bude-jen-na-horach/r~aaa29ddebd6570fba52cfbddfa0a7755/",
+   "cas": "2026-12-24T08:15+00:00"
+  },
+  {
+   "titulek": "Kdy o Vánocích vyrazit na hory? Jeden den bude výletům přát víc než ostatní",
+   "zdroj": "Lidovky",
+   "odkaz": "https://www.lidovky.cz/domov/kdy-o-vanocich-vyrazit-na-hory-jeden-den-bude-vyletum-prat-vic-nez-ostatni.A261224_080706_ln_domov_lvot#utm_source=rss&utm_medium=feed&utm_campaign=ln_domov&utm_content=main",
+   "cas": "2026-12-24T07:07+00:00"
+  },
+  {
+   "titulek": "Kapr, vánočka a kilowatty: Štědrý den žene spotřebu elektřiny na maximum",
+   "zdroj": "iDNES Zprávy",
+   "odkaz": "https://www.idnes.cz/ekonomika/domaci/kapr-vanocka-a-kilowatty-stedry-den-zene-spotrebu-elektriny-na-maximum.A261223_101808_ekonomika_hyk#utm_source=rss&utm_medium=feed&utm_campaign=zpravodaj&utm_content=main",
+   "cas": "2026-12-23T23:00+00:00"
+  },
+  {
+   "titulek": "Na Štědrý den se rozfouká. Meteorologové vydali výstrahu",
+   "zdroj": "Novinky.cz",
+   "odkaz": "https://www.novinky.cz/clanek/pocasi-na-stedry-den-se-rozfouka-meteorologove-vydali-vystrahu-40615302",
+   "cas": "2026-12-23T09:08+00:00"
+  },
+  {
+   "titulek": "Vánoční superúplněk ozvláštní Štědrý den. Další bude až v roce 2159",
+   "zdroj": "Seznam Zprávy",
+   "odkaz": "https://www.seznamzpravy.cz/clanek/magazin-zivotni-styl-superuplnek-vanoce-2026-323444",
+   "cas": "2026-12-22T12:00+00:00"
+  },
+  {
+   "titulek": "Zemřel bývalý ministr obrany a ústavní soudce Miloslav Výborný",
+   "zdroj": "Lidovky",
+   "odkaz": "https://www.lidovky.cz/domov/ve-veku-74-let-zemrel-nekdejsi-ministr-obrany-a-byvaly-soudce-ustavniho-soudu-a-nejvyssiho-spravniho.A261222_125806_ln_domov_lvot#utm_source=rss&utm_medium=feed&utm_campaign=ln_domov&utm_content=main",
+   "cas": "2026-12-22T11:58+00:00"
+  },
+  {
+   "titulek": "‚Otevřeno bude celé Vánoce.‘ Chata na vrcholu jihočeské hory Kleť zve turisty na sváteční výšlap",
+   "zdroj": "iROZHLAS",
+   "odkaz": "https://www.irozhlas.cz/zpravy-domov/otevreno-bude-cele-vanoce-chata-na-vrcholu-jihoceske-hory-klet-zve-turisty-na_2612221153_vaa",
+   "cas": "2026-12-22T10:53+00:00"
+  },
+  {
+   "titulek": "Zpět k projevu. Co myslel Babiš „solidárním balíčkem“",
+   "zdroj": "Seznam Zprávy",
+   "odkaz": "https://www.seznamzpravy.cz/clanek/ekonomika-zpet-k-projevu-co-myslel-babis-solidarnim-balickem-323770",
+   "cas": "2026-12-27T14:18+00:00"
+  },
+  {
+   "titulek": "Zemřel bývalý ruský trojskokan Adams. Kvůli dopingu přišel o titul mistra světa",
+   "zdroj": "iDNES Sport",
+   "odkaz": "https://www.idnes.cz/sport/atletika/zemrel-byvaly-rusky-trojskokan-adams-kvuli-dopingu-prisel-o-titul-mistra-sveta.A261227_142258_atletika_isva#utm_source=rss&utm_medium=feed&utm_campaign=sport&utm_content=main",
+   "cas": "2026-12-27T13:25+00:00"
+  },
+  {
+   "titulek": "Požárů bylo o Vánocích nejméně za tři roky. Hasiči také méně vyjížděli",
+   "zdroj": "Lidovky",
+   "odkaz": "https://www.lidovky.cz/domov/vyjezdy-hasicu-vanoce-zasahy-udalosti.A261227_124811_ln_domov_lkar#utm_source=rss&utm_medium=feed&utm_campaign=ln_domov&utm_content=main",
+   "cas": "2026-12-27T11:48+00:00"
+  },
+  {
+   "titulek": "PRŮZKUM: Většina Čechů nevěří, že válka na Ukrajině skončí příští rok. Nejoptimističtější jsou voliči SPD",
+   "zdroj": "iROZHLAS",
+   "odkaz": "https://www.irozhlas.cz/zpravy-domov/pruzkum-vetsina-cechu-neveri-ze-valka-na-ukrajine-skonci-pristi-rok_2612270900_ako",
+   "cas": "2026-12-27T08:00+00:00"
+  },
+  {
+   "titulek": "Druhá tragédie za dva dny. Při tlačenici o vánoční dárky v Nigérii zemřelo 20 lidí",
+   "zdroj": "iDNES Zprávy",
+   "odkaz": "https://www.idnes.cz/zpravy/zahranicni/nigerie-nehoda-umrti-tlacenice-dary-potraviny-bauchi.A261226_153609_zahranicni_dtt#utm_source=rss&utm_medium=feed&utm_campaign=zpravodaj&utm_content=main",
+   "cas": "2026-12-26T22:00+00:00"
+  },
+  {
+   "titulek": "Dokument: Vánoční projev premiéra Andreje Babiše",
+   "zdroj": "Seznam Zprávy",
+   "odkaz": "https://www.seznamzpravy.cz/clanek/domaci-politika-dokument-vanocni-projev-premiera-andreje-babise-323751",
+   "cas": "2026-12-26T19:32+00:00"
+  },
+  {
+   "titulek": "Zelenskyj po konci vánočního příměří varuje před novými masivními útoky Ruska",
+   "zdroj": "iDNES Zprávy",
+   "odkaz": "https://www.idnes.cz/zpravy/zahranicni/zelenskyj-varuje-pred-rozsahlymi-ruskymi-utoky-novy-rok.A261226_172016_zahranicni_sahu#utm_source=rss&utm_medium=feed&utm_campaign=zpravodaj&utm_content=main",
+   "cas": "2026-12-26T18:30+00:00"
+  },
+  {
+   "titulek": "Antické velkoměsto přikryla vesnice. Aquileia nabízí víc než pražský poklad",
+   "zdroj": "Novinky.cz",
+   "odkaz": "https://www.novinky.cz/clanek/kultura-anticke-velkomesto-prikryla-vesnice-aquileia-nabizi-vic-nez-prazsky-poklad-40597829",
+   "cas": "2026-12-26T09:59+00:00"
+  },
+  {
+   "titulek": "Nečekejte na nový rok. Tyto tři drobné změny vám mohou přidat roky života navíc",
+   "zdroj": "Novinky.cz",
+   "odkaz": "https://www.novinky.cz/clanek/zdravi-necekejte-na-novy-rok-tyto-tri-drobne-zmeny-vam-mohou-pridat-roky-zivota-navic-40612675",
+   "cas": "2026-12-26T08:47+00:00"
+  },
+  {
+   "titulek": "Evropsko-ukrajinský systém Freyja má nahradit Patrioty. Projekt slibuje levnější obranu proti balistickým raketám",
+   "zdroj": "Aktuálně.cz",
+   "odkaz": "https://zpravy.aktualne.cz/zahranici/evropsko-ukrajinsky-system-freyja-ma-nahradit-patrioty-projekt-slibuje-levnejsi-obranu-proti-balistickym-raketam/r~aaa2983d91da1a0f697d33f26911236f/",
+   "cas": "2026-12-26T04:30+00:00"
+  },
+  {
+   "titulek": "Klid zbraní skončil. Během příměří ustaly na Ukrajině útoky na dálku",
+   "zdroj": "Seznam Zprávy",
+   "odkaz": "https://www.seznamzpravy.cz/clanek/zahranicni-od-zacatku-primeri-ustaly-na-ukrajine-utoky-na-dalku-klid-zbrani-ted-skonci-323728",
+   "cas": "2026-12-25T19:03+00:00"
+  },
+  {
+   "titulek": "Nesmí potlačit světlo lidstva. Karel III. ve vánočním projevu varoval před umělou inteligencí",
+   "zdroj": "Novinky.cz",
+   "odkaz": "https://www.novinky.cz/clanek/zahranicni-nesmi-potlacit-svetlo-lidstva-karel-iii-ve-vanocnim-projevu-varoval-pred-umelou-inteligenci-40615464",
+   "cas": "2026-12-25T16:50+00:00"
+  },
+  {
+   "titulek": "Útok nožem v Žatci. Muž a žena skončili v nemocnici, policie dopadla podezřelého",
+   "zdroj": "Deník.cz",
+   "odkaz": "https://zatecky.denik.cz/krimi/zatec-utok-nuz-policie-zraneni-nemocnice-bozi-hod/?utm_source=rss&utm_medium=feed-vse&utm_campaign=www.denik.cz&utm_content=krimi",
+   "cas": "2026-12-25T14:30+00:00"
+  },
+  {
+   "titulek": "Do katedrály sv. Víta dorazily na půlnoční mši stovky lidí. Pro nové varhany se jednalo o vánoční premiéru",
+   "zdroj": "iROZHLAS",
+   "odkaz": "https://www.irozhlas.cz/zpravy-domov/do-katedraly-sv-vita-dorazily-na-pulnocni-msi-stovky-lidi-pro-nove-varhany-se_2612251119_vsn",
+   "cas": "2026-12-25T10:19+00:00"
+  },
+  {
+   "titulek": "Na Boží hod vánoční se nesmělo uklízet ani stlát postele. Některé tradice vás možná překvapí",
+   "zdroj": "Novinky.cz",
+   "odkaz": "https://www.novinky.cz/clanek/lifestyle-na-bozi-hod-vanocni-se-nesmelo-uklizet-ani-stlat-postele-nektere-tradice-vas-mozna-prekvapi-40614841",
+   "cas": "2026-12-25T07:31+00:00"
+  },
+  {
+   "titulek": "Sběratel dal 206 milionů za formuli. Dostane ji až za tři roky",
+   "zdroj": "Novinky.cz",
+   "odkaz": "https://www.novinky.cz/clanek/auto-sberatel-dal-206-milionu-za-formuli-dostane-ji-az-za-tri-roky-40614844",
+   "cas": "2026-12-25T05:42+00:00"
+  },
+  {
+   "titulek": "Bramborový salát se smaženými závitky? Nic zvláštního. Tak čeští Vietnamci slaví Vánoce",
+   "zdroj": "Aktuálně.cz",
+   "odkaz": "https://zpravy.aktualne.cz/domaci/bramborovy-salat-se-smazenymi-zavitky-nic-zvlastniho-tak-cesti-vietnamci-slavi-vanoce/r~aaa2994471e584696df360e8f5bf1840/",
+   "cas": "2026-12-24T12:49+00:00"
+  },
+  {
+   "titulek": "Jsem optimista. Zkusil bych usmířit Babiše a Rakušana, říká známý mediátor",
+   "zdroj": "Seznam Zprávy",
+   "odkaz": "https://www.seznamzpravy.cz/clanek/domaci-zivot-v-cesku-jsem-optimista-zkusil-bych-usmirit-babise-a-rakusana-rika-znamy-mediator-323504",
+   "cas": "2026-12-24T10:16+00:00"
+  },
+  {
+   "titulek": "Vánoční Praha zaujala miliony lidí po celém světě. Podívejte se, proč",
+   "zdroj": "Seznam Zprávy",
+   "odkaz": "https://www.seznamzpravy.cz/clanek/domaci-zivot-v-cesku-vanocni-praha-zaujala-miliony-lidi-po-celem-svete-podivejte-se-proc-323680",
+   "cas": "2026-12-24T09:02+00:00"
+  },
+  {
+   "titulek": "Čínu neviňte. My jim zadáváme práci, my to kupujeme, říká výrobce vánočních ozdob",
+   "zdroj": "iDNES Zprávy",
+   "odkaz": "https://www.idnes.cz/liberec/zpravy/vanocni-ozdoby-jablonec-nad-nisou-muzeum-cina-propaganda.A261218_161757_liberec-zpravy_makl#utm_source=rss&utm_medium=feed&utm_campaign=zpravodaj&utm_content=main",
+   "cas": "2026-12-23T17:00+00:00"
+  },
+  {
+   "titulek": "Kapři ve vaně ne, ale bez Popelky ani ránu. Jak generace Z slaví Vánoce",
+   "zdroj": "Seznam Zprávy",
+   "odkaz": "https://www.seznamzpravy.cz/clanek/magazin-vanoce-kapri-ve-vane-ne-ale-bez-popelky-ani-ranu-jak-generace-z-slavi-vanoce-323497",
+   "cas": "2026-12-23T14:29+00:00"
+  },
+  {
+   "titulek": "Armádu čekají od nového roku personální změny. Novým velitelem kybernetických sil bude Mahr",
+   "zdroj": "iROZHLAS",
+   "odkaz": "https://www.irozhlas.cz/zpravy-domov/armadu-cekaji-od-noveho-roku-personalni-zmeny-novym-velitelem-kybernetickych-sil_2612231020_kvr",
+   "cas": "2026-12-23T09:20+00:00"
+  },
+  {
+   "titulek": "Pět set let vlády Habsburků. Čechům změnili život víc, než si uvědomujeme",
+   "zdroj": "Deník.cz",
+   "odkaz": "https://www.denik.cz/historie/pet-set-let-vlady-habsburku-cechum-zmenili-zivot-vic-nez-si-uvedomujeme/?utm_source=rss&utm_medium=feed-vse&utm_campaign=www.denik.cz&utm_content=historie",
+   "cas": "2026-12-23T04:00+00:00"
+  },
+  {
+   "titulek": "Zemřel Clint Eastwood. Hollywoodské legendě bylo 96 let",
+   "zdroj": "Deník.cz",
+   "odkaz": "https://www.denik.cz/kultura/zemrel-herec-clint-eastwood-bylo-mu-96-let/?utm_source=rss&utm_medium=feed-vse&utm_campaign=www.denik.cz&utm_content=kultura",
+   "cas": "2026-12-23T03:16+00:00"
+  },
+  {
+   "titulek": "ONLINE: Ukrajina podle Zelenského zasáhla ruský vojenský cíl vlastní balistickou raketou",
+   "zdroj": "iROZHLAS",
+   "odkaz": "https://www.irozhlas.cz/zpravy-svet/online-ukrajina-podle-zelenskeho-zasahla-rusky-vojensky-cil-vlastni-balistickou_2612222210_zfr",
+   "cas": "2026-12-22T21:10+00:00"
+  },
+  {
+   "titulek": "Až deset let vězení za smrt Maradony. Rozsudek není pravomocný a odsouzení zůstavají na svobodě",
+   "zdroj": "iROZHLAS",
+   "odkaz": "https://www.irozhlas.cz/sport/fotbal/rozsudek-soud-diego-maradona-fotbal_2612222039_ssi",
+   "cas": "2026-12-22T19:39+00:00"
+  },
+  {
+   "titulek": "Babiš chce financovat ČT a ČRo z daní firem. Jižní Moravu to ročně může stát 100 milionů, říká Grolich",
+   "zdroj": "iROZHLAS",
+   "odkaz": "https://www.irozhlas.cz/zpravy-domov/babis-chce-financovat-ct-a-cro-z-dani-firem-jizni-moravu-rocne-muze-stat-100_2612222027_zfr",
+   "cas": "2026-12-22T19:27+00:00"
+  },
+  {
+   "titulek": "ANO chce vyhrát sněmovní volby, ty prezidentské neřeším, řekl premiér Babiš",
+   "zdroj": "Deník.cz",
+   "odkaz": "https://www.denik.cz/cesko/premier-andrej-babis-kyberutok-ceska-televize-odvolany-sef-nukib/?utm_source=rss&utm_medium=feed-vse&utm_campaign=www.denik.cz&utm_content=cesko",
+   "cas": "2026-12-22T15:17+00:00"
+  },
+  {
+   "titulek": "Renovace před třicítkou. V Česku mě přijali víc než v rodné zemi, těší Edlingerovou",
+   "zdroj": "iDNES Sport",
+   "odkaz": "https://www.idnes.cz/sport/biatlon/renovace-pred-tricitkou-v-cesku-me-prijali-vic-nez-v-rodne-zemi-tesi-edlingerovou.A261222_080938_biatlon_pls#utm_source=rss&utm_medium=feed&utm_campaign=sport&utm_content=main",
+   "cas": "2026-12-22T14:22+00:00"
+  },
+  {
+   "titulek": "Babiš znervóznil obce. Financování ČT a rozhlasu nesmí ohrozit naše příjmy, uvedly",
+   "zdroj": "Lidovky",
+   "odkaz": "https://www.lidovky.cz/domov/sdruzeni-samosprav-zada-aby-kvuli-financovani-ct-a-cro-neklesly-prijmy-obci.A261222_135752_ln_domov_lvot#utm_source=rss&utm_medium=feed&utm_campaign=ln_domov&utm_content=main",
+   "cas": "2026-12-22T12:57+00:00"
+  },
+  {
+   "titulek": "NÚKIB dostane lidi i stovky milionů, je to absolutní priorita vlády, řekl Babiš",
+   "zdroj": "Deník.cz",
+   "odkaz": "https://www.denik.cz/cesko/premier-andrej-babis-nukib-dostane-stovky-milionu-kyberneticky-utok-hrozba-cesko/?utm_source=rss&utm_medium=feed-vse&utm_campaign=www.denik.cz&utm_content=cesko",
+   "cas": "2026-12-22T11:59+00:00"
+  },
+  {
+   "titulek": "Bojoval za Rusko. Bývalý biatlonový šampion Balandin padl ve válce na Ukrajině",
+   "zdroj": "Deník.cz",
+   "odkaz": "https://www.denik.cz/zimni-sporty/byvaly-rusky-biatlonista-a-dvojnasobny-mistr-evropy-balandin-padl-na-ukrajine/?utm_source=rss&utm_medium=feed-vse&utm_campaign=www.denik.cz&utm_content=zimni-sporty",
+   "cas": "2026-12-22T10:07+00:00"
+  },
+  {
+   "titulek": "Juchelka odvolal ředitele Úřadu práce ČR Romana Chlopčíka. Kvůli superdávce",
+   "zdroj": "Deník.cz",
+   "odkaz": "https://www.denik.cz/cesko/juchelka-odvolal-reditele-uradu-prace-cr-romana-chlopcika-kvuli-superdavce/?utm_source=rss&utm_medium=feed-vse&utm_campaign=www.denik.cz&utm_content=cesko",
+   "cas": "2026-12-22T08:12+00:00"
+  },
+  {
+   "titulek": "Rekordních 18 milionů odbavených lidí. Pražské letiště překonalo rok 2019",
+   "zdroj": "iDNES Zprávy",
+   "odkaz": "https://www.idnes.cz/ekonomika/doprava/letiste-praha-hranice-odbavenych-cestujicich-rekord-miliony.A261221_213049_ekonomika_fohl#utm_source=rss&utm_medium=feed&utm_campaign=zpravodaj&utm_content=main",
+   "cas": "2026-12-21T20:47+00:00"
+  },
+  {
+   "titulek": "Čína po jedenácti letech hlásí první případ MERS. Kvůli nákaze zemřela žena",
+   "zdroj": "Deník.cz",
+   "odkaz": "https://www.denik.cz/svet/koronavirus-mers-cina-nakaza/?utm_source=rss&utm_medium=feed-vse&utm_campaign=www.denik.cz&utm_content=svet",
+   "cas": "2026-12-21T17:15+00:00"
+  },
+  {
+   "titulek": "Tři roky od střelby na Filozofické fakultě. Oběti připomněl koncert i svíčky",
+   "zdroj": "Aktuálně.cz",
+   "odkaz": "https://zpravy.aktualne.cz/domaci/tri-roky-od-strelby-na-filozoficke-fakulte-obeti-pripomnel-koncert-i-svicky/r~aaa29946ae63ee39849cc7e318035b25/",
+   "cas": "2026-12-21T17:00+00:00"
+  }
+ ]
+}
