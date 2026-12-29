@@ -5938,6 +5938,20 @@
 {
 "tyden": "2022-W16",
 "datum": "2022-04-21",
+"c": 29,
+"kolo": 3,
+"tema": 6,
+"kat": "film",
+"typ": "otevrena",
+"q": "Jak zní název animáku, v němž...",
+"a": "Coco",
+"uspesnost": null,
+"taktika": false,
+"hodnota": 2.5
+},
+{
+"tyden": "2022-W16",
+"datum": "2022-04-21",
 "c": 48,
 "kolo": 5,
 "tema": 10,
@@ -6706,6 +6720,20 @@
 "hodnota": 2.5
 },
 {
+"tyden": "2023-W42",
+"datum": "2023-10-18",
+"c": 27,
+"kolo": 3,
+"tema": 6,
+"kat": "film",
+"typ": "otevrena",
+"q": "Ve které animované pohádce zaz...",
+"a": "Coco",
+"uspesnost": null,
+"taktika": false,
+"hodnota": 2.5
+},
+{
 "tyden": "2023-W44",
 "datum": "2023-11-02",
 "c": 44,
@@ -7009,6 +7037,20 @@
 "typ": "otevrena",
 "q": "Která evropská metropole má te...",
 "a": "Athény",
+"uspesnost": null,
+"taktika": false,
+"hodnota": 2.5
+},
+{
+"tyden": "2024-W23",
+"datum": "2024-06-04",
+"c": 30,
+"kolo": 3,
+"tema": 6,
+"kat": "hudba",
+"typ": "otevrena",
+"q": "Poslední dnešní píseň dokonce...",
+"a": "Coco",
 "uspesnost": null,
 "taktika": false,
 "hodnota": 2.5
@@ -10290,20 +10332,6 @@
 "hodnota": 2.0
 },
 {
-"tyden": "2022-W16",
-"datum": "2022-04-21",
-"c": 29,
-"kolo": 3,
-"tema": 6,
-"kat": "film",
-"typ": "otevrena",
-"q": "Jak zní název animáku, v němž...",
-"a": "Coco",
-"uspesnost": null,
-"taktika": false,
-"hodnota": 2.0
-},
-{
 "tyden": "2022-W17",
 "datum": "2022-04-27",
 "c": 49,
@@ -11998,20 +12026,6 @@
 "hodnota": 2.0
 },
 {
-"tyden": "2023-W42",
-"datum": "2023-10-18",
-"c": 27,
-"kolo": 3,
-"tema": 6,
-"kat": "film",
-"typ": "otevrena",
-"q": "Ve které animované pohádce zaz...",
-"a": "Coco",
-"uspesnost": null,
-"taktika": false,
-"hodnota": 2.0
-},
-{
 "tyden": "2023-W43",
 "datum": "2023-10-26",
 "c": 31,
@@ -12735,20 +12749,6 @@
 "typ": "otevrena",
 "q": "Ve filmu Někdo to rád horké se...",
 "a": "Manhattan",
-"uspesnost": null,
-"taktika": false,
-"hodnota": 2.0
-},
-{
-"tyden": "2024-W23",
-"datum": "2024-06-04",
-"c": 30,
-"kolo": 3,
-"tema": 6,
-"kat": "hudba",
-"typ": "otevrena",
-"q": "Poslední dnešní píseň dokonce...",
-"a": "Coco",
 "uspesnost": null,
 "taktika": false,
 "hodnota": 2.0
@@ -14278,6 +14278,20 @@
 "uspesnost": 55.87,
 "taktika": false,
 "hodnota": 1.8023636363636364
+},
+{
+"tyden": "2026-W51",
+"datum": "2026-12-16",
+"c": 49,
+"kolo": 5,
+"tema": 10,
+"kat": "film",
+"typ": "otevrena",
+"q": "Ve kterém animovaném filmu se...",
+"a": "Coco",
+"uspesnost": 84.65,
+"taktika": false,
+"hodnota": 1.7790909090909088
 },
 {
 "tyden": "2026-W45",
@@ -23788,6 +23802,20 @@
 {
 "tyden": "2022-W45",
 "datum": "2022-11-09",
+"c": 33,
+"kolo": 4,
+"tema": 7,
+"kat": "film",
+"typ": "otevrena",
+"q": "Paolo Villaggio byl italský sp...",
+"a": "Fantozzi",
+"uspesnost": null,
+"taktika": false,
+"hodnota": 1.5
+},
+{
+"tyden": "2022-W45",
+"datum": "2022-11-09",
 "c": 43,
 "kolo": 5,
 "tema": 9,
@@ -25790,6 +25818,20 @@
 {
 "tyden": "2023-W29",
 "datum": "2023-07-17",
+"c": 29,
+"kolo": 3,
+"tema": 6,
+"kat": "film",
+"typ": "otevrena",
+"q": "Jak se jmenuje muž, kterého ny...",
+"a": "Will Smith",
+"uspesnost": null,
+"taktika": false,
+"hodnota": 1.5
+},
+{
+"tyden": "2023-W29",
+"datum": "2023-07-17",
 "c": 31,
 "kolo": 4,
 "tema": 7,
@@ -26889,6 +26931,20 @@
 "typ": "otevrena",
 "q": "Která nadnárodní společnost po...",
 "a": "KFC",
+"uspesnost": null,
+"taktika": false,
+"hodnota": 1.5
+},
+{
+"tyden": "2023-W43",
+"datum": "2023-10-26",
+"c": 40,
+"kolo": 4,
+"tema": 8,
+"kat": "spolecnost",
+"typ": "otevrena",
+"q": "Některé reklamy nezestárly dob...",
+"a": "kravaty",
 "uspesnost": null,
 "taktika": false,
 "hodnota": 1.5
@@ -32212,6 +32268,20 @@
 "uspesnost": 46.1,
 "taktika": false,
 "hodnota": 1.48
+},
+{
+"tyden": "2026-W51",
+"datum": "2026-12-16",
+"c": 11,
+"kolo": 2,
+"tema": 3,
+"kat": "mix",
+"typ": "otevrena",
+"q": "Večerníčkové téma otevřeme otá...",
+"a": "kráva",
+"uspesnost": 46.28,
+"taktika": false,
+"hodnota": 1.4767272727272727
 },
 {
 "tyden": "2026-W46",
@@ -73656,20 +73726,6 @@
 {
 "tyden": "2022-W45",
 "datum": "2022-11-09",
-"c": 33,
-"kolo": 4,
-"tema": 7,
-"kat": "film",
-"typ": "otevrena",
-"q": "Paolo Villaggio byl italský sp...",
-"a": "Fantozzi",
-"uspesnost": null,
-"taktika": false,
-"hodnota": 1.0
-},
-{
-"tyden": "2022-W45",
-"datum": "2022-11-09",
 "c": 35,
 "kolo": 4,
 "tema": 7,
@@ -83456,20 +83512,6 @@
 {
 "tyden": "2023-W29",
 "datum": "2023-07-17",
-"c": 29,
-"kolo": 3,
-"tema": 6,
-"kat": "film",
-"typ": "otevrena",
-"q": "Jak se jmenuje muž, kterého ny...",
-"a": "Will Smith",
-"uspesnost": null,
-"taktika": false,
-"hodnota": 1.0
-},
-{
-"tyden": "2023-W29",
-"datum": "2023-07-17",
 "c": 30,
 "kolo": 3,
 "tema": 6,
@@ -87537,20 +87579,6 @@
 "typ": "otevrena",
 "q": "„A tati? A bude mít ty ___ ___...",
 "a": "velký zahnutý",
-"uspesnost": null,
-"taktika": false,
-"hodnota": 1.0
-},
-{
-"tyden": "2023-W43",
-"datum": "2023-10-26",
-"c": 40,
-"kolo": 4,
-"tema": 8,
-"kat": "spolecnost",
-"typ": "otevrena",
-"q": "Některé reklamy nezestárly dob...",
-"a": "kravaty",
 "uspesnost": null,
 "taktika": false,
 "hodnota": 1.0
@@ -110964,6 +110992,20 @@
 "hodnota": 0.9949090909090909
 },
 {
+"tyden": "2026-W51",
+"datum": "2026-12-16",
+"c": 23,
+"kolo": 3,
+"tema": 5,
+"kat": "film",
+"typ": "otevrena",
+"q": "Co je tajnou ingrediencí v nud...",
+"a": "žádná není",
+"uspesnost": 45.29,
+"taktika": false,
+"hodnota": 0.9947272727272728
+},
+{
 "tyden": "2026-W02",
 "datum": "2026-01-08",
 "c": 47,
@@ -115458,6 +115500,20 @@
 "hodnota": 0.8445454545454546
 },
 {
+"tyden": "2026-W51",
+"datum": "2026-12-16",
+"c": 17,
+"kolo": 2,
+"tema": 4,
+"kat": "film",
+"typ": "otevrena",
+"q": "Podle pohádky Aladin ze sbírky...",
+"a": "Will Smith",
+"uspesnost": 81.09,
+"taktika": false,
+"hodnota": 0.8438181818181818
+},
+{
 "tyden": "2025-W45",
 "datum": "2025-11-06",
 "c": 17,
@@ -116144,6 +116200,20 @@
 "hodnota": 0.816
 },
 {
+"tyden": "2026-W51",
+"datum": "2026-12-16",
+"c": 15,
+"kolo": 2,
+"tema": 3,
+"kat": "film",
+"typ": "otevrena",
+"q": "Který večerníčkový seriál znaj...",
+"a": "Pat a Mat",
+"uspesnost": 55.2,
+"taktika": false,
+"hodnota": 0.8145454545454545
+},
+{
 "tyden": "2025-W41",
 "datum": "2025-10-08",
 "c": 24,
@@ -116634,6 +116704,20 @@
 "hodnota": 0.8010909090909091
 },
 {
+"tyden": "2026-W51",
+"datum": "2026-12-16",
+"c": 6,
+"kolo": 1,
+"tema": 2,
+"kat": "film",
+"typ": "otevrena",
+"q": "Začneme zlým čarodějem Mrakomo...",
+"a": "všemu nečasu",
+"uspesnost": 34.06,
+"taktika": false,
+"hodnota": 0.8010909090909091
+},
+{
 "tyden": "2026-W07",
 "datum": "2026-02-12",
 "c": 31,
@@ -116914,6 +116998,20 @@
 "hodnota": 0.7901818181818182
 },
 {
+"tyden": "2026-W51",
+"datum": "2026-12-16",
+"c": 9,
+"kolo": 1,
+"tema": 2,
+"kat": "film",
+"typ": "otevrena",
+"q": "Teď budete hádat jméno postavy...",
+"a": "RumplCimprCampr",
+"uspesnost": 56.56,
+"taktika": false,
+"hodnota": 0.7898181818181818
+},
+{
 "tyden": "2025-W39",
 "datum": "2025-09-24",
 "c": 24,
@@ -117080,6 +117178,34 @@
 "uspesnost": 56.84,
 "taktika": false,
 "hodnota": 0.7847272727272727
+},
+{
+"tyden": "2026-W51",
+"datum": "2026-12-16",
+"c": 45,
+"kolo": 5,
+"tema": 9,
+"kat": "film",
+"typ": "otevrena",
+"q": "Podíváme se také na zeleného m...",
+"a": "Max",
+"uspesnost": 56.85,
+"taktika": false,
+"hodnota": 0.7845454545454545
+},
+{
+"tyden": "2026-W51",
+"datum": "2026-12-16",
+"c": 38,
+"kolo": 4,
+"tema": 8,
+"kat": "hadanky",
+"typ": "otevrena",
+"q": "Doplňte tři slova následující...",
+"a": "pobíječ much, flyboy (flájbój)",
+"uspesnost": 56.88,
+"taktika": false,
+"hodnota": 0.7839999999999999
 },
 {
 "tyden": "2025-W35",
@@ -117416,6 +117542,20 @@
 "uspesnost": 84.95,
 "taktika": false,
 "hodnota": 0.7736363636363636
+},
+{
+"tyden": "2026-W51",
+"datum": "2026-12-16",
+"c": 19,
+"kolo": 2,
+"tema": 4,
+"kat": "film",
+"typ": "otevrena",
+"q": "Na základě tohoto fiktivního o...",
+"a": "Hrnečku, vař!",
+"uspesnost": 57.46,
+"taktika": false,
+"hodnota": 0.7734545454545454
 },
 {
 "tyden": "2026-W38",
@@ -119026,6 +119166,20 @@
 "uspesnost": 60.37,
 "taktika": false,
 "hodnota": 0.7205454545454546
+},
+{
+"tyden": "2026-W51",
+"datum": "2026-12-16",
+"c": 27,
+"kolo": 3,
+"tema": 6,
+"kat": "film",
+"typ": "otevrena",
+"q": "Ve které pohádce zazněla tato...",
+"a": "Toy Story: Příběh hraček; Pavel Bobek",
+"uspesnost": 60.38,
+"taktika": false,
+"hodnota": 0.7203636363636363
 },
 {
 "tyden": "2026-W18",
@@ -120820,6 +120974,20 @@
 "hodnota": 0.6592727272727272
 },
 {
+"tyden": "2026-W51",
+"datum": "2026-12-16",
+"c": 35,
+"kolo": 4,
+"tema": 7,
+"kat": "film",
+"typ": "otevrena",
+"q": "Upravili jsme obrázek postavy,...",
+"a": "Rango; chameleon",
+"uspesnost": 63.74,
+"taktika": false,
+"hodnota": 0.6592727272727272
+},
+{
 "tyden": "2025-W42",
 "datum": "2025-10-15",
 "c": 23,
@@ -122290,6 +122458,20 @@
 "hodnota": 0.6070909090909091
 },
 {
+"tyden": "2026-W51",
+"datum": "2026-12-16",
+"c": 41,
+"kolo": 5,
+"tema": 9,
+"kat": "film",
+"typ": "otevrena",
+"q": "V českém televizním pohádkovém...",
+"a": "Fantomas",
+"uspesnost": 94.12,
+"taktika": false,
+"hodnota": 0.6069090909090908
+},
+{
 "tyden": "2026-W29",
 "datum": "2026-07-16",
 "c": 19,
@@ -122918,6 +123100,20 @@
 "uspesnost": 22.76,
 "taktika": false,
 "hodnota": 0.5956363636363637
+},
+{
+"tyden": "2026-W51",
+"datum": "2026-12-16",
+"c": 30,
+"kolo": 3,
+"tema": 6,
+"kat": "film",
+"typ": "otevrena",
+"q": "Jak zní křestní jména postav,...",
+"a": "Ferenc; Lorenc",
+"uspesnost": 67.25,
+"taktika": false,
+"hodnota": 0.5954545454545455
 },
 {
 "tyden": "2026-W03",
@@ -123830,6 +124026,20 @@
 "hodnota": 0.5554545454545454
 },
 {
+"tyden": "2026-W51",
+"datum": "2026-12-16",
+"c": 47,
+"kolo": 5,
+"tema": 10,
+"kat": "film",
+"typ": "otevrena",
+"q": "Pozorně se dívejte na následuj...",
+"a": "C) pračlověk měl vidličku v pravé a nůž v levé ruce",
+"uspesnost": 69.45,
+"taktika": false,
+"hodnota": 0.5554545454545454
+},
+{
 "tyden": "2026-W02",
 "datum": "2026-01-08",
 "c": 34,
@@ -123942,6 +124152,20 @@
 "hodnota": 0.5512727272727271
 },
 {
+"tyden": "2026-W51",
+"datum": "2026-12-16",
+"c": 20,
+"kolo": 2,
+"tema": 4,
+"kat": "film",
+"typ": "otevrena",
+"q": "Mach a Šebestová dostanou kouz...",
+"a": "našli mu brýle",
+"uspesnost": 69.68,
+"taktika": false,
+"hodnota": 0.5512727272727271
+},
+{
 "tyden": "2026-W27",
 "datum": "2026-06-29",
 "c": 30,
@@ -123996,6 +124220,20 @@
 "uspesnost": 69.87,
 "taktika": false,
 "hodnota": 0.5478181818181818
+},
+{
+"tyden": "2026-W51",
+"datum": "2026-12-16",
+"c": 36,
+"kolo": 4,
+"tema": 8,
+"kat": "film",
+"typ": "otevrena",
+"q": "V pohádce Šíleně smutná prince...",
+"a": "„Protože by nám mohl bejt ukradenej.“",
+"uspesnost": 69.88,
+"taktika": false,
+"hodnota": 0.5476363636363637
 },
 {
 "tyden": "2026-W13",
@@ -124066,6 +124304,20 @@
 "uspesnost": 19.43,
 "taktika": false,
 "hodnota": 0.5350909090909091
+},
+{
+"tyden": "2026-W51",
+"datum": "2026-12-16",
+"c": 48,
+"kolo": 5,
+"tema": 10,
+"kat": "film",
+"typ": "otevrena",
+"q": "Nyní se díváte do očí pětice h...",
+"a": "Třetí princ; ve skutečnosti vidíme oči tří osob",
+"uspesnost": 70.61,
+"taktika": false,
+"hodnota": 0.5343636363636364
 },
 {
 "tyden": "2026-W05",
@@ -124610,6 +124862,20 @@
 "q": "V následující ukázce uslyšíme...",
 "a": "Kygo; Stole The Show",
 "uspesnost": 18.03,
+"taktika": false,
+"hodnota": 0.5096363636363637
+},
+{
+"tyden": "2026-W51",
+"datum": "2026-12-16",
+"c": 32,
+"kolo": 4,
+"tema": 7,
+"kat": "film",
+"typ": "otevrena",
+"q": "Nyní se dostáváme k pohádce z...",
+"a": "Jiřík; Petr Štěpánek",
+"uspesnost": 71.97,
 "taktika": false,
 "hodnota": 0.5096363636363637
 },
@@ -125872,6 +126138,20 @@
 "uspesnost": 72.91,
 "taktika": false,
 "hodnota": 0.4925454545454546
+},
+{
+"tyden": "2026-W51",
+"datum": "2026-12-16",
+"c": 33,
+"kolo": 4,
+"tema": 7,
+"kat": "jidlo",
+"typ": "otevrena",
+"q": "Má rád jídlo a svého psa. Nejč...",
+"a": "Shaggy",
+"uspesnost": 72.92,
+"taktika": false,
+"hodnota": 0.49236363636363634
 },
 {
 "tyden": "2026-W19",
@@ -127386,6 +127666,20 @@
 "hodnota": 0.4123636363636365
 },
 {
+"tyden": "2026-W51",
+"datum": "2026-12-16",
+"c": 21,
+"kolo": 3,
+"tema": 5,
+"kat": "film",
+"typ": "otevrena",
+"q": "Ze které animované pohádky poc...",
+"a": "Auta",
+"uspesnost": 77.32,
+"taktika": false,
+"hodnota": 0.4123636363636365
+},
+{
 "tyden": "2026-W50",
 "datum": "2026-12-09",
 "c": 47,
@@ -127974,6 +128268,20 @@
 "hodnota": 0.39
 },
 {
+"tyden": "2026-W51",
+"datum": "2026-12-16",
+"c": 10,
+"kolo": 1,
+"tema": 2,
+"kat": "film",
+"typ": "otevrena",
+"q": "Jak se jmenuje tato pohádková...",
+"a": "Zvonilka (Zvoněnka, Tinker Bell); Země Nezemě (Neverland)",
+"uspesnost": 78.57,
+"taktika": false,
+"hodnota": 0.3896363636363638
+},
+{
 "tyden": "2026-W44",
 "datum": "2026-10-29",
 "c": 20,
@@ -128448,6 +128756,20 @@
 "uspesnost": 80.15,
 "taktika": false,
 "hodnota": 0.36090909090909085
+},
+{
+"tyden": "2026-W51",
+"datum": "2026-12-16",
+"c": 8,
+"kolo": 1,
+"tema": 2,
+"kat": "film",
+"typ": "otevrena",
+"q": "Hlavní hrdina Kristoff z pohád...",
+"a": "o trolly",
+"uspesnost": 80.16,
+"taktika": false,
+"hodnota": 0.3607272727272728
 },
 {
 "tyden": "2026-W21",
@@ -130410,6 +130732,20 @@
 "hodnota": 0.2614545454545454
 },
 {
+"tyden": "2026-W51",
+"datum": "2026-12-16",
+"c": 25,
+"kolo": 3,
+"tema": 5,
+"kat": "film",
+"typ": "otevrena",
+"q": "K animákům neodmyslitelně patř...",
+"a": "mistr Tříska (Master Splinter)",
+"uspesnost": 85.69,
+"taktika": false,
+"hodnota": 0.2601818181818182
+},
+{
 "tyden": "2025-W24",
 "datum": "2025-06-11",
 "c": 18,
@@ -132216,6 +132552,34 @@
 "hodnota": 0.18872727272727263
 },
 {
+"tyden": "2026-W51",
+"datum": "2026-12-16",
+"c": 18,
+"kolo": 2,
+"tema": 4,
+"kat": "film",
+"typ": "poslech",
+"q": "V ukázce nyní uslyšíte polskou...",
+"a": "o hopsinkové šťávě",
+"uspesnost": 89.63,
+"taktika": false,
+"hodnota": 0.18854545454545468
+},
+{
+"tyden": "2026-W51",
+"datum": "2026-12-16",
+"c": 26,
+"kolo": 3,
+"tema": 6,
+"kat": "film",
+"typ": "otevrena",
+"q": "Ze které pohádky pochází násle...",
+"a": "Princové jsou na draka; Jan Čenský",
+"uspesnost": 89.66,
+"taktika": false,
+"hodnota": 0.18800000000000006
+},
+{
 "tyden": "2026-W41",
 "datum": "2026-10-06",
 "c": 38,
@@ -132914,6 +133278,20 @@
 "uspesnost": 91.79,
 "taktika": false,
 "hodnota": 0.1492727272727271
+},
+{
+"tyden": "2026-W51",
+"datum": "2026-12-16",
+"c": 44,
+"kolo": 5,
+"tema": 9,
+"kat": "film",
+"typ": "otevrena",
+"q": "V Krkonošských pohádkách vystu...",
+"a": "krucajs element",
+"uspesnost": 91.8,
+"taktika": false,
+"hodnota": 0.14909090909090916
 },
 {
 "tyden": "2026-W45",
@@ -135138,6 +135516,34 @@
 "q": "A které přísloví vyjadřuje ten...",
 "a": "Zadarmo ani kuře nehrabe.",
 "uspesnost": 98.25,
+"taktika": false,
+"hodnota": 0.1
+},
+{
+"tyden": "2026-W51",
+"datum": "2026-12-16",
+"c": 12,
+"kolo": 2,
+"tema": 3,
+"kat": "historie",
+"typ": "otevrena",
+"q": "V této otázce vám přehrajeme č...",
+"a": "král",
+"uspesnost": 95.34,
+"taktika": false,
+"hodnota": 0.1
+},
+{
+"tyden": "2026-W51",
+"datum": "2026-12-16",
+"c": 31,
+"kolo": 4,
+"tema": 7,
+"kat": "film",
+"typ": "otevrena",
+"q": "V pohádce Honza málem králem v...",
+"a": "sekyrková",
+"uspesnost": 97.22,
 "taktika": false,
 "hodnota": 0.1
 },
